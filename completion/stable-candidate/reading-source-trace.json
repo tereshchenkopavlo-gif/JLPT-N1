@@ -1,0 +1,557 @@
+{
+  "source_commit": "99f42f7fbe6386e943b112e31dda5aa6b51a8600",
+  "source_files": 26,
+  "entries": [
+    {
+      "id": "m-c12-20261119-01",
+      "level": "medium",
+      "title": "点検を省いた代償",
+      "sources": []
+    },
+    {
+      "id": "m-c12-20261119-02",
+      "level": "medium",
+      "title": "川の変化を記録する",
+      "sources": []
+    },
+    {
+      "id": "m-c12-20261120-03",
+      "level": "medium",
+      "title": "警告を見慣れるという危険",
+      "sources": [
+        {
+          "path": "completion/c12-batch2/drafts.json",
+          "file_sha256": "888e6fd72b2c0c86fd534dd486e26059b34bd745e4a674d7ba59f7861548d361",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261120-04",
+      "level": "medium",
+      "title": "取り消せない公開",
+      "sources": [
+        {
+          "path": "completion/c12-batch2/drafts.json",
+          "file_sha256": "888e6fd72b2c0c86fd534dd486e26059b34bd745e4a674d7ba59f7861548d361",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-05",
+      "level": "medium",
+      "title": "使われない手引き",
+      "sources": [
+        {
+          "path": "completion/c12-batch5/drafts.json",
+          "file_sha256": "d8b85813efd832099869d12368dfbc469d3c4ec8bf007349727da4fdc5918cad",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-06",
+      "level": "medium",
+      "title": "残しておく失敗の記録",
+      "sources": [
+        {
+          "path": "completion/c12-batch5/drafts.json",
+          "file_sha256": "d8b85813efd832099869d12368dfbc469d3c4ec8bf007349727da4fdc5918cad",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-09",
+      "level": "medium",
+      "title": "少し遠い帰り道",
+      "sources": [
+        {
+          "path": "completion/c12-batch7/drafts.json",
+          "file_sha256": "f4ea20a6ec91fae91985452e9221cc1c8ac08343b1c3d6e68f185fc8dfda33fd",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-10",
+      "level": "medium",
+      "title": "写真の外にいた人",
+      "sources": [
+        {
+          "path": "completion/c12-batch7/drafts.json",
+          "file_sha256": "f4ea20a6ec91fae91985452e9221cc1c8ac08343b1c3d6e68f185fc8dfda33fd",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-11",
+      "level": "medium",
+      "title": "余白のある本",
+      "sources": [
+        {
+          "path": "completion/c12-batch7/drafts.json",
+          "file_sha256": "f4ea20a6ec91fae91985452e9221cc1c8ac08343b1c3d6e68f185fc8dfda33fd",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261121-12",
+      "level": "medium",
+      "title": "窓辺の鉢",
+      "sources": [
+        {
+          "path": "completion/c12-batch7/drafts.json",
+          "file_sha256": "f4ea20a6ec91fae91985452e9221cc1c8ac08343b1c3d6e68f185fc8dfda33fd",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261122-15",
+      "level": "medium",
+      "title": "幕が上がるまで",
+      "sources": [
+        {
+          "path": "completion/c12-batch9/drafts.json",
+          "file_sha256": "2dbd07b7f7fcbdc3b88ff6fa38a46baae186f4776b1050a896b58f19e4ef9ec6",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261122-16",
+      "level": "medium",
+      "title": "通りの変化を測る",
+      "sources": [
+        {
+          "path": "completion/c12-batch9/drafts.json",
+          "file_sha256": "2dbd07b7f7fcbdc3b88ff6fa38a46baae186f4776b1050a896b58f19e4ef9ec6",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261122-17",
+      "level": "medium",
+      "title": "案内に使う時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch9/drafts.json",
+          "file_sha256": "2dbd07b7f7fcbdc3b88ff6fa38a46baae186f4776b1050a896b58f19e4ef9ec6",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261123-22",
+      "level": "medium",
+      "title": "伝えない時間をつくる",
+      "sources": [
+        {
+          "path": "completion/c12-batch14/drafts.json",
+          "file_sha256": "c6bb4ddfa1aa82803f071a30a42bf7f266de3733dd26521c36b5316f069a5ae0",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261123-23",
+      "level": "medium",
+      "title": "雨のあとだけ見える道",
+      "sources": [
+        {
+          "path": "completion/c12-batch14/drafts.json",
+          "file_sha256": "c6bb4ddfa1aa82803f071a30a42bf7f266de3733dd26521c36b5316f069a5ae0",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": false
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261123-24",
+      "level": "medium",
+      "title": "戻す前の本棚",
+      "sources": [
+        {
+          "path": "completion/c12-batch15/drafts.json",
+          "file_sha256": "f277ba797db01ee863a05489ab8c2c5ac1558a9f359775042008a25be6309054",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261123-25",
+      "level": "medium",
+      "title": "色では分からないこと",
+      "sources": [
+        {
+          "path": "completion/c12-batch15/drafts.json",
+          "file_sha256": "f277ba797db01ee863a05489ab8c2c5ac1558a9f359775042008a25be6309054",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261124-26",
+      "level": "medium",
+      "title": "直す前に残す文",
+      "sources": [
+        {
+          "path": "completion/c12-batch16/drafts.json",
+          "file_sha256": "38f7db399e5d116a6c5a346dbfe3a6ce29ab39816b48f66233435dca1c6d349c",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261124-27",
+      "level": "medium",
+      "title": "読みやすさの外にある声",
+      "sources": [
+        {
+          "path": "completion/c12-batch16/drafts.json",
+          "file_sha256": "38f7db399e5d116a6c5a346dbfe3a6ce29ab39816b48f66233435dca1c6d349c",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261124-28",
+      "level": "medium",
+      "title": "返却台から見えること",
+      "sources": [
+        {
+          "path": "completion/c12-batch17/drafts.json",
+          "file_sha256": "52072b59660a5c3553009b05ad8c0a851607b6efc7b5295e1131be6a8290967e",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "m-c12-20261124-29",
+      "level": "medium",
+      "title": "同じ場所を測り続ける",
+      "sources": [
+        {
+          "path": "completion/c12-batch17/drafts.json",
+          "file_sha256": "52072b59660a5c3553009b05ad8c0a851607b6efc7b5295e1131be6a8290967e",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261120-01",
+      "level": "long",
+      "title": "参加者の数だけでは見えないもの",
+      "sources": [
+        {
+          "path": "completion/c12-batch3/drafts.json",
+          "file_sha256": "c22cee148706a8a7f5ac4692be8e23cb39a0c52c29ea5fba57221327b8dfd6e7",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-02",
+      "level": "long",
+      "title": "地図を作り直す時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch4/drafts.json",
+          "file_sha256": "e11083c68c4115198176a126e85b6356929329b367be69491710f425f4446015",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-07",
+      "level": "long",
+      "title": "読み直した手紙",
+      "sources": [
+        {
+          "path": "completion/c12-batch6/drafts.json",
+          "file_sha256": "5b089a9c4d64422e316bd65df2515c4ef54bb8badd0de11ddc3e90203b0adc28",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-08",
+      "level": "long",
+      "title": "音を待つ時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch6/drafts.json",
+          "file_sha256": "5b089a9c4d64422e316bd65df2515c4ef54bb8badd0de11ddc3e90203b0adc28",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-13",
+      "level": "long",
+      "title": "直す前に残すもの",
+      "sources": [
+        {
+          "path": "completion/c12-batch8/drafts.json",
+          "file_sha256": "64d92564f8839f2023be25235db6306bcba1da23e20b42eee05d6e29f8a61001",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": false
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-14",
+      "level": "long",
+      "title": "静かな会議の役割",
+      "sources": [
+        {
+          "path": "completion/c12-batch8/drafts.json",
+          "file_sha256": "64d92564f8839f2023be25235db6306bcba1da23e20b42eee05d6e29f8a61001",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261122-18",
+      "level": "long",
+      "title": "時計の下で待つ",
+      "sources": [
+        {
+          "path": "completion/c12-batch10/drafts.json",
+          "file_sha256": "d3a102e55a3c67d25f9532bedcc191810065a87b8795891820188178c2ede9fa",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261122-19",
+      "level": "long",
+      "title": "写真に残った問い",
+      "sources": [
+        {
+          "path": "completion/c12-batch11/drafts.json",
+          "file_sha256": "570caf8fb912df811e6c131ea79737c5851fcc4481a1d57b27df20c95d9a96ac",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261122-20",
+      "level": "long",
+      "title": "答えられる質問",
+      "sources": [
+        {
+          "path": "completion/c12-batch12/drafts.json",
+          "file_sha256": "f7c50ed0a1c1bd62e7ed682e492f423e2db03b7c7051912f33558c19c1de0bab",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261122-21",
+      "level": "long",
+      "title": "舞台袖で止まる時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch13/drafts.json",
+          "file_sha256": "aef312303f479513ff659c10c8b00b670bb6b65bce79397c398ae2d3f33e6039",
+          "japanese_exact": true,
+          "ukrainian_exact": false,
+          "questions_exact": true
+        },
+        {
+          "path": "completion/c12-ir17/drafts.json",
+          "file_sha256": "706eac72c05e6c7d997cbb49b1b26a34ad49e445eb69a1df9129f020c8dc933c",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261124-30",
+      "level": "long",
+      "title": "修理記録に残らない時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch18/drafts.json",
+          "file_sha256": "2e02f4167c5957a33948c5867f2f94335d976356f1795d8c6e8f7bf8280b3474",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261124-31",
+      "level": "long",
+      "title": "説明が変える文章の重点",
+      "sources": [
+        {
+          "path": "completion/c12-batch19/drafts.json",
+          "file_sha256": "060de58793a84650e2c9bc0dc2e2d16ebffd4fd4cd155f576aa276b20fae98cb",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261125-32",
+      "level": "long",
+      "title": "返却箱から棚までの時間",
+      "sources": [
+        {
+          "path": "completion/c12-batch20/drafts.json",
+          "file_sha256": "fd868f537057a5e865934efd768f80397e33f85884ca6d3cf0747ca47df9ef02",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261125-33",
+      "level": "long",
+      "title": "書き込める場所を変える",
+      "sources": [
+        {
+          "path": "completion/c12-batch21/drafts.json",
+          "file_sha256": "816906034e3e383a45616347dd65f8cf086c5baaf2593a162e0487e16633efc3",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261125-34",
+      "level": "long",
+      "title": "直す前に残すもの",
+      "sources": [
+        {
+          "path": "completion/c12-batch22/drafts.json",
+          "file_sha256": "31d2082b73e75fc23ec209478a113ca02da13a07a03827ce5fa92e417bdcd391",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261125-35",
+      "level": "long",
+      "title": "空席のまま残す窓口",
+      "sources": [
+        {
+          "path": "completion/c12-batch23/drafts.json",
+          "file_sha256": "6b23ff44c1618358f84af2f517d2aeee111aaf91a0e3263f74c0a61603ba7d07",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261126-36",
+      "level": "long",
+      "title": "合わせない色が伝えること",
+      "sources": [
+        {
+          "path": "completion/c12-batch24/drafts.json",
+          "file_sha256": "b04eb37eea897a99af4e11ac4d568f0c723160f3a2af33133093d0abaf3ddeab",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261126-37",
+      "level": "long",
+      "title": "音のしない時間を記録する",
+      "sources": [
+        {
+          "path": "completion/c12-batch25/drafts.json",
+          "file_sha256": "43e97b6aaeeb6c9df0831b749149e3cea8e9cd205775f21fbf270c0651855572",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261126-38",
+      "level": "long",
+      "title": "見本ができるまで",
+      "sources": [
+        {
+          "path": "completion/c12-batch26/drafts.json",
+          "file_sha256": "342a77a79d011cf6ed59bdd572b9864808c6f35f35877dcf76653aed562181c0",
+          "japanese_exact": true,
+          "ukrainian_exact": true,
+          "questions_exact": true
+        }
+      ]
+    }
+  ]
+}
