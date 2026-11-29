@@ -1,0 +1,40 @@
+{
+  "package_id": "IR-20261129-37",
+  "review_commit": "eeb2c3bbbb49b2618b318982eb8f3052521938b4",
+  "review_sha256": "e71c2d747a2de55f689fe2cebc52d52dce6535b3025ffbb1705e738cb4031a98",
+  "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
+  "receipt_validation": "pass",
+  "passed_fields": {
+    "v_407": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1026": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1074": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1088": [
+      "details.t",
+      "details.usage",
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ],
+    "v_1889": [
+      "details.exampleTranslations[1]"
+    ],
+    "v_3670": [
+      "details.exampleTranslations[0]"
+    ]
+  },
+  "open_fields": [
+    {
+      "case_id": "v_2119",
+      "path": "details.exampleTranslations[0]",
+      "status": "needs_evidence",
+      "reason": "Рецензент цитує приклад [1] поза scope. Потрібна незалежна звірка прикладу [0].",
+      "actual_ja": "この神社は、千年以上の由緒を持つ古社として知られている。",
+      "actual_uk": "Цей синтоїстський храм відомий своєю понад тисячолітньою історією."
+    }
+  ]
+}
