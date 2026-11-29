@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261129-37",
+  "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
+  "reviewer": {
+    "system": "ChatGPT",
+    "session": "independent-cultural-20261130-IR37",
+    "reviewed_at": "2026-11-30",
+    "participated_in_authoring": false
+  },
+  "cases": [
+    {
+      "case_id": "v_407",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[1]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "case_id": "v_1026",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[1]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "case_id": "v_1074",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[1]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "case_id": "v_1088",
+      "checked_fields": [
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[0]",
+        "details.exampleTranslations[1]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples"
+      ],
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "case_id": "v_1889",
+      "checked_fields": [
+        "details.exampleTranslations[1]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[0]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "case_id": "v_2119",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[1]"
+      ],
+      "verdict": "issues",
+      "findings": [
+        {
+          "field_path": "details.exampleTranslations[0]",
+          "severity": "minor",
+          "confidence": "medium",
+          "claim": "«Старовинний заїзд» звучить архаїчно та не передає виразно специфіку японського 旅館, хоча загальний зміст речення залишається зрозумілим.",
+          "evidence": "由緒ある旅館の暖簾を守り続けることが、彼の使命だった。 → «Він вважав покликанням берегти добре ім’я старовинного заїзду».",
+          "sources": [],
+          "proposed_change": "«Він вважав своїм покликанням берегти добре ім’я старовинного традиційного японського готелю». Можливий коротший варіант «...старовинного японського готелю»; обрати за стилем картки."
+        }
+      ]
+    },
+    {
+      "case_id": "v_3670",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.examples",
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[1]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}
