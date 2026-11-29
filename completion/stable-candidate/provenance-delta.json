@@ -1,0 +1,44 @@
+{
+  "sha256": [
+    "08e016a95f1786f243c29f54289edf5dd65aac4c43c9ff863b25c9f0422f75a3",
+    "06a7d463257c83816b28532a261d0be42728386655722c8c58a2231b28f174c7",
+    "4a5d45d3c6e989feda2eb59127ac7eb8b22e47d63e68ffa514e4597b8c13ac10"
+  ],
+  "published_equals_candidate_sections": true,
+  "historical_to_current": {
+    "DEFAULT_VOCAB": {
+      "historical_count": 3914,
+      "current_count": 3914,
+      "unchanged": 3913,
+      "changed": 1,
+      "added": 0,
+      "removed": 0
+    },
+    "VOCAB_DETAILS_BY_ID": {
+      "historical_count": 3914,
+      "current_count": 3914,
+      "unchanged": 3041,
+      "changed": 873,
+      "added": 0,
+      "removed": 0
+    },
+    "GRAMMAR_DETAILS_BY_ID": {
+      "historical_count": 130,
+      "current_count": 130,
+      "unchanged": 0,
+      "changed": 130,
+      "added": 0,
+      "removed": 0
+    },
+    "medium": {
+      "historical_count": 99,
+      "current_count": 120,
+      "historical_exact_payloads_still_present": 99
+    },
+    "long": {
+      "historical_count": 61,
+      "current_count": 80,
+      "historical_exact_payloads_still_present": 61
+    }
+  }
+}
