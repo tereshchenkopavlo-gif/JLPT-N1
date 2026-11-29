@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261130-38",
+  "instructions": "Перевір точність і природність українського перекладу першого прикладу 由緒, зокрема передачу 神社, 古社 й 千年以上. Японське речення подано як контекст. Перевір лише details.exampleTranslations[0]. Наведи точну цитату з цього прикладу, якщо є зауваження.",
+  "sources_sha256": "c68a6e4cbcdaa25aa29d5885bb40dd9c0d039c32a3f48c5591d33b18911c6494",
+  "scope": {
+    "vocab_ids": [
+      2119
+    ],
+    "meaning_contexts": 0,
+    "readings": 0,
+    "reading_questions": 0
+  },
+  "cases": [
+    {
+      "case_id": "v_2119",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "examples": [
+            "この神社は、千年以上の由緒を持つ古社として知られている。"
+          ],
+          "exampleTranslations": [
+            "Цей синтоїстський храм відомий своєю понад тисячолітньою історією."
+          ]
+        }
+      }
+    }
+  ],
+  "return_template": {
+    "schema_version": 1,
+    "package_id": "IR-20261130-38",
+    "sources_sha256": "c68a6e4cbcdaa25aa29d5885bb40dd9c0d039c32a3f48c5591d33b18911c6494",
+    "reviewer": {
+      "system": "ChatGPT",
+      "session": "",
+      "reviewed_at": "",
+      "participated_in_authoring": false
+    },
+    "cases": [
+      {
+        "case_id": "v_2119",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.examples[0]",
+          "details.exampleTranslations[0]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      }
+    ],
+    "finding_format": {
+      "field_path": "",
+      "severity": "minor|major|critical",
+      "confidence": "high|medium|low",
+      "claim": "",
+      "evidence": "",
+      "sources": [],
+      "proposed_change": ""
+    },
+    "allowed_verdicts": [
+      "pass",
+      "issues",
+      "uncertain",
+      "not_reviewed"
+    ]
+  },
+  "review_scope": {
+    "v_2119": [
+      "details.exampleTranslations[0]"
+    ]
+  },
+  "predecessors": [
+    "IR-20261129-37"
+  ]
+}

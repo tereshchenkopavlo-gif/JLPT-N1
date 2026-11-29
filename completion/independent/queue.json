@@ -1546,6 +1546,34 @@
         }
       ],
       "notes": "Seven vocabulary cards, ten scoped Ukrainian cultural translation fields. Author and Chromium evidence on work/c11-final-audit. No acceptance credit yet."
+    },
+    {
+      "package_id": "IR-20261130-38",
+      "path": "packages/IR-20261130-38.json",
+      "package_sha256": "ffe6ca7e76ac97f24e6b918d9018bb7ab672a568eb06ce75b8d9f2245dc8cdd0",
+      "sources_sha256": "c68a6e4cbcdaa25aa29d5885bb40dd9c0d039c32a3f48c5591d33b18911c6494",
+      "source_commits": [
+        "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+        "82170b33f4727432274fbe56dad5b84dbb232463"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261129-37",
+      "scope": {
+        "vocab_ids": [
+          2119
+        ],
+        "meaning_contexts": 0,
+        "readings": 0,
+        "reading_questions": 0
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "Focused independent recheck of ID2119 exampleTranslations[0]."
     }
   ]
 }
