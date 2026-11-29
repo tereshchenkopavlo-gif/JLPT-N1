@@ -1512,6 +1512,40 @@
         }
       ],
       "notes": "Published ID1510 card fields other than details.t. IR35 remains authoritative for details.t; generated exercises are outside the packet."
+    },
+    {
+      "package_id": "IR-20261129-37",
+      "path": "packages/IR-20261129-37.json",
+      "package_sha256": "73aa8db5896726883e07bd72c82b6649b999a206caaee9e646f97676297f59a1",
+      "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
+      "source_commits": [
+        "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+        "82170b33f4727432274fbe56dad5b84dbb232463"
+      ],
+      "status": "pending_review",
+      "predecessor": null,
+      "scope": {
+        "vocab_ids": [
+          407,
+          1026,
+          1074,
+          1088,
+          1889,
+          2119,
+          3670
+        ],
+        "meaning_contexts": 0,
+        "readings": 0,
+        "reading_questions": 0
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "Seven vocabulary cards, ten scoped Ukrainian cultural translation fields. Author and Chromium evidence on work/c11-final-audit. No acceptance credit yet."
     }
   ]
 }

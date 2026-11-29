@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261129-37",
+  "instructions": "Оціни точність, природність і культурну конкретність українських формулювань лише в полях review_scope. Японське визначення й приклади подано для контексту. Для кожного випадку переліч перевірені й неперевірені поля за шаблоном. Якщо зауважень немає, зазнач pass. Якщо значення залежить від припущення щодо контексту, познач uncertain і поясни, чого бракує. Вправи та решта полів поза scope.",
+  "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
+  "scope": {
+    "vocab_ids": [
+      407,
+      1026,
+      1074,
+      1088,
+      1889,
+      2119,
+      3670
+    ],
+    "meaning_contexts": 0,
+    "readings": 0,
+    "reading_questions": 0
+  },
+  "cases": [
+    {
+      "case_id": "v_407",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "生ける",
+          "m": "花などを、形よく整えて器に挿す。生きたまま植える。",
+          "examples": [
+            "床の間には、季節の花が生けられていた。",
+            "彼女は、庭で摘んだ花を花瓶に生けた。"
+          ],
+          "t": "ставити квіти у вазу, складати квіткову композицію (ікебана)",
+          "usage": "Перехідне 一段: 花を花瓶に生ける; 生けます／生けて. Упорядковувати живі зрізані квіти як композицію. 飾る — прикрашати загалом, 挿す — вставляти стебло чи інший предмет. Не плутайте 生ける（いける）з 生かす（いかす）.",
+          "exampleTranslations": [
+            "У декоративній ніші кімнати стояла композиція із сезонних квітів.",
+            "Вона склала у вазі композицію з квітів, зірваних у саду."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_1026",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "祈願",
+          "m": "神仏に願い事が叶うように祈ること。",
+          "examples": [
+            "受験生の家族が、合格祈願のために神社へ大勢参拝している。",
+            "工事の安全を祈願して、現場で地鎮祭が執り行われた。"
+          ],
+          "t": "молитовне прохання про здійснення бажання, успіх або захист (祈願する — молитися про щось)",
+          "usage": "Іменник; 合格／安全を祈願する、神仏に祈願する. Молитися про здійснення певного бажання, часто в релігійному обряді. 祈る ширше й повсякденніше. Можлива мета з のために: 合格祈願のために参拝する.",
+          "exampleTranslations": [
+            "Багато родичів тих, хто складає іспити, відвідують синтоїстський храм, щоб помолитися за їхній успіх.",
+            "На будівельному майданчику провели обряд освячення землі, молячись про безпеку робіт."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_1074",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "挙式",
+          "m": "結婚式を行うこと。",
+          "examples": [
+            "二人は、来春に郷里の神社で挙式する予定だと発表した。",
+            "挙式の費用を抑えるため、招待客の人数を減らした。"
+          ],
+          "t": "проведення весільної церемонії (挙式する); стосується обряду, а не всього весілля",
+          "usage": "Іменник; 挙式する、神社で挙式する. Провести весільну церемонію. 披露宴 — святковий прийом після церемонії, не те саме. Загальніше — 式を挙げる; саме 挙式 у сучасному звичайному вживанні переважно про шлюб.",
+          "exampleTranslations": [
+            "Вони оголосили, що планують провести весільну церемонію наступної весни в синтоїстському храмі на батьківщині.",
+            "Щоб зменшити витрати на весільну церемонію, скоротили кількість запрошених."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_1088",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "境内",
+          "m": "神社や寺の敷地の内部。",
+          "examples": [
+            "正月には、多くの参拝客で神社の境内が埋め尽くされる。",
+            "境内の古い杉の大木は、市の天然記念物に指定されている。"
+          ],
+          "t": "територія синтоїстського або буддійського храму",
+          "usage": "Іменник, читання けいだい: 境内に入る、境内を歩く. Територія синтоїстського або буддійського храму; не обов’язково має суцільну фізичну огорожу. 参道 — шлях підходу, який може проходити і поза територією; 構内 — територія установи ширше.",
+          "exampleTranslations": [
+            "На Новий рік територію синтоїстського храму вщерть заповнюють відвідувачі.",
+            "Стара велика криптомерія на території храму має статус природної пам’ятки міста."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_1889",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "繁盛",
+          "m": "商売などが、盛んにはやること。",
+          "examples": [
+            "創業以来、その店は連日大勢の客が訪れて繁盛している。",
+            "商売繁盛を願って、多くの人が神社に参拝した。"
+          ],
+          "t": "успішна торгівля; жваві справи",
+          "usage": "Іменник; 店／商売が繁盛する. Жваві справи, багато клієнтів. 繁栄 ширше про суспільне чи економічне процвітання; для країни звичайніше 繁栄, ніж 繁盛.",
+          "exampleTranslations": [
+            "Від заснування до крамниці щодня приходить багато клієнтів, і справи йдуть добре.",
+            "Багато людей відвідали синтоїстський храм, щоб помолитися за успіх у торгівлі."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_2119",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "由緒",
+          "m": "物事の由来や、歴史。",
+          "examples": [
+            "この神社は、千年以上の由緒を持つ古社として知られている。",
+            "由緒ある旅館の暖簾を守り続けることが、彼の使命だった。"
+          ],
+          "t": "історія (роду), походження, родовід",
+          "usage": "Іменник: 由緒ある建物. Історичне походження з традицією. 由来 нейтральніше про походження будь-чого, зокрема нового.",
+          "exampleTranslations": [
+            "Цей синтоїстський храм відомий своєю понад тисячолітньою історією.",
+            "Він вважав покликанням берегти добре ім’я старовинного заїзду."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_3670",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "c847a354ebbd90f0480464901e2a0e513ab3dd65",
+          "path": "completion/stable-candidate/JLPT_N1_stable_candidate.html"
+        },
+        {
+          "commit": "82170b33f4727432274fbe56dad5b84dbb232463",
+          "path": "completion/uk-cultural-review/edits.py"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "ロケーション",
+          "m": "位置。場所。また、映画などの野外撮影。",
+          "examples": [
+            "この旅館は海を見渡せる最高のロケーションにある。",
+            "映画のロケーション撮影の場所を探して、監督は全国を巡り歩いた。"
+          ],
+          "t": "місцезнаходження, локація; зйомка на натурі",
+          "usage": "ロケーションがよい — вдале розташування; ロケーション — також натурне знімання, скорочено ロケ. Для пошуку місця знімання природне ロケーション撮影の場所.",
+          "exampleTranslations": [
+            "Цей традиційний японський готель має чудове розташування з краєвидом на море.",
+            "Режисер об’їздив країну, шукаючи місце для натурного знімання фільму."
+          ]
+        }
+      }
+    }
+  ],
+  "return_template": {
+    "schema_version": 1,
+    "package_id": "IR-20261129-37",
+    "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
+    "reviewer": {
+      "system": "ChatGPT",
+      "session": "",
+      "reviewed_at": "",
+      "participated_in_authoring": false
+    },
+    "cases": [
+      {
+        "case_id": "v_407",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_1026",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_1074",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_1088",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_1889",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_2119",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_3670",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.examples",
+          "details.t",
+          "details.usage",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      }
+    ],
+    "finding_format": {
+      "field_path": "",
+      "severity": "minor|major|critical",
+      "confidence": "high|medium|low",
+      "claim": "",
+      "evidence": "",
+      "sources": [],
+      "proposed_change": ""
+    },
+    "allowed_verdicts": [
+      "pass",
+      "issues",
+      "uncertain",
+      "not_reviewed"
+    ]
+  },
+  "review_scope": {
+    "v_407": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1026": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1074": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_1088": [
+      "details.t",
+      "details.usage",
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ],
+    "v_1889": [
+      "details.exampleTranslations[1]"
+    ],
+    "v_2119": [
+      "details.exampleTranslations[0]"
+    ],
+    "v_3670": [
+      "details.exampleTranslations[0]"
+    ]
+  }
+}

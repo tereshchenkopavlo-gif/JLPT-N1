@@ -1,6 +1,6 @@
 # Черга незалежного мовного аудиту JLPT N1
 
-Очікує незалежної рецензії [IR-20261128-36](packages/IR-20261128-36.json).
+Очікують незалежної рецензії [IR-20261128-36](packages/IR-20261128-36.json) та [IR-20261129-37](packages/IR-20261129-37.json).
 
 | Пакет | Статус | Обсяг | Рецензії |
 |---|---|---|---|
@@ -40,6 +40,7 @@
 | [IR-20261126-34](packages/IR-20261126-34.json) | review_received | 2 картки, 2 контексти meaning | [JSON](reviews/IR-20261126-34-ChatGPT-20261126.json) |
 | [IR-20261127-35](packages/IR-20261127-35.json) | closed | 1 картка, переклад | [JSON](reviews/IR-20261127-35-ChatGPT-20261127.json) |
 | [IR-20261128-36](packages/IR-20261128-36.json) | pending_review | 1 карток, 0 текстів, 0 питань | — |
+| [IR-20261129-37](packages/IR-20261129-37.json) | pending_review | 7 карток, 10 полів перекладу | — |
 
 Незмінні пакети, SHA джерел, SHA-256 файлів, predecessors і історія станів — [queue.json](queue.json).
 
