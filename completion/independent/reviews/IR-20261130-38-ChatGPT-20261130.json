@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261130-38",
+  "sources_sha256": "c68a6e4cbcdaa25aa29d5885bb40dd9c0d039c32a3f48c5591d33b18911c6494",
+  "reviewer": {
+    "system": "ChatGPT",
+    "session": "independent-20261130-IR38",
+    "reviewed_at": "2026-11-30",
+    "participated_in_authoring": false
+  },
+  "cases": [
+    {
+      "case_id": "v_2119",
+      "checked_fields": [
+        "details.exampleTranslations[0]"
+      ],
+      "unchecked_fields": [
+        "details.examples[0]"
+      ],
+      "verdict": "pass",
+      "findings": []
+    }
+  ]
+}
