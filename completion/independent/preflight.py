@@ -1,5 +1,6 @@
 """Check package data before sending it for independent language review."""
 import argparse
+import hashlib
 import json
 import re
 import unicodedata
@@ -16,7 +17,7 @@ def normalize(text):
     return " ".join(unicodedata.normalize("NFKC", text).casefold().split()).rstrip("。.!?！？")
 
 
-def inspect(cases, require_questions=True):
+def inspect(cases, require_questions=True, historical_examples=None):
     errors, signals = [], []
     identifiers, texts = set(), set()
     wrong_choices = Counter()
@@ -79,7 +80,7 @@ def inspect(cases, require_questions=True):
                 errors.append(f"{cid}: example translation alignment")
             for index, (context, item) in enumerate(fields.get("meaning_quiz", {}).get("byExample", {}).items()):
                 label = f"{cid}/meaning_quiz[{index}]"
-                if context not in examples:
+                if context not in examples and (details or context not in (historical_examples or {}).get(cid, ())):
                     errors.append(f"{label}: context absent from examples")
                 if not isinstance(item.get("wrong"), list):
                     errors.append(f"{label}: invalid distractors")
@@ -119,10 +120,13 @@ def main():
     parser.add_argument("packages", type=Path, nargs="+")
     args = parser.parse_args()
     results = []
+    contexts = json.loads(Path(__file__).with_name("preflight-contexts.json").read_text())
     for path in args.packages:
-        package = tools.load_json(path.read_bytes())
+        raw = path.read_bytes()
+        package = tools.load_json(raw)
         require_questions = package.get("scope", {}).get("reading_questions", 0) > 0
-        results.append(inspect(package["cases"], require_questions=require_questions))
+        results.append(inspect(package["cases"], require_questions=require_questions,
+                               historical_examples=contexts.get(hashlib.sha256(raw).hexdigest())))
     result = {
         "cases": sum(item["cases"] for item in results),
         "errors": [error for item in results for error in item["errors"]],

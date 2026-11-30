@@ -6,6 +6,7 @@ on:
       - 'completion/independent/reviews/*.json'
       - 'completion/independent/packages/*.json'
       - 'completion/independent/*.py'
+      - 'completion/independent/preflight-contexts.json'
       - 'completion/independent/queue.json'
       - 'completion/independent/acceptance-register.json'
       - 'completion/import-independent-review.py'
