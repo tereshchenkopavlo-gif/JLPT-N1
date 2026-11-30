@@ -1,0 +1,20 @@
+name: Study tab mobile regression
+on:
+  push:
+    branches: [work/context-coverage]
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: python completion/context-coverage/rename.py JLPT_N1_ukrainian_reading_v229_C12ab_IR14.html candidate.html
+      - run: node completion/context-coverage/mobile.cjs candidate.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: study-tab-tested-html
+          path: candidate.html
