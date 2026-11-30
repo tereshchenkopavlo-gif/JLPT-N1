@@ -1,0 +1,67 @@
+{
+  "IR-20261128-36": {
+    "review": "reviews/IR-20261128-36-ChatGPT-20261128.json",
+    "review_sha256": "2fda726ce7d6aa869b2c4ceb0821a54eab4762397d4d6e46b1930102f9285d67",
+    "verified_fields": {
+      "1510": [
+        "vocabulary",
+        "details.w",
+        "details.m",
+        "details.s",
+        "details.examples",
+        "details.usage",
+        "details.exampleTranslations"
+      ]
+    },
+    "html_sha256": "06a7d463257c83816b28532a261d0be42728386655722c8c58a2231b28f174c7",
+    "comparison": "published main"
+  },
+  "IR-20261129-37": {
+    "review": "reviews/IR-20261129-37-ChatGPT-20261130.json",
+    "review_sha256": "748af5e370eb5c77c6c5ef684c2e3df31cab3310a579bceb959b4b5fbbec0bfa",
+    "verified_fields": {
+      "407": [
+        "details.exampleTranslations[0]"
+      ],
+      "1026": [
+        "details.exampleTranslations[0]"
+      ],
+      "1074": [
+        "details.exampleTranslations[0]"
+      ],
+      "1088": [
+        "details.t",
+        "details.usage",
+        "details.exampleTranslations[0]",
+        "details.exampleTranslations[1]"
+      ],
+      "1889": [
+        "details.exampleTranslations[1]"
+      ],
+      "2119": [
+        "details.exampleTranslations[0]"
+      ],
+      "3670": [
+        "details.exampleTranslations[0]"
+      ]
+    },
+    "html_sha256": "c9fce426226eb56142588d723d07ef8c8bf7431503b77439b1e1e2a990da83ca",
+    "comparison": "rebuilt stable candidate"
+  },
+  "IR-20261130-38": {
+    "review": "reviews/IR-20261130-38-ChatGPT-20261130.json",
+    "review_sha256": "fbf35702826a44a94f85fd0bdb869c84e72eec0b6bbac2da93b5af163e5c054f",
+    "verified_fields": {
+      "2119": [
+        "details.exampleTranslations[0]"
+      ]
+    },
+    "html_sha256": "c9fce426226eb56142588d723d07ef8c8bf7431503b77439b1e1e2a990da83ca",
+    "comparison": "rebuilt stable candidate"
+  },
+  "decisions": {
+    "ID1510": "IR36 covers listed published language fields. IR35 covers details.t. Generated exercises and session eligibility remain outside this decision.",
+    "ID2119": "IR37 corrected in 3ad85260; IR38 independently confirms the same first translation. Second translation excluded. Original finding is superseded.",
+    "integration": "IR37/38 verified on rebuilt candidate. Awaiting release integration; no whole-card credit added."
+  }
+}
