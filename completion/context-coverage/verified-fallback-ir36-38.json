@@ -1,0 +1,17 @@
+{
+  "sourceSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "example": {
+    "v:1510": [
+      {
+        "package": "IR-20261128-36",
+        "index": 0
+      },
+      {
+        "package": "IR-20261128-36",
+        "index": 1
+      }
+    ]
+  },
+  "exercise": {},
+  "micro": {}
+}
