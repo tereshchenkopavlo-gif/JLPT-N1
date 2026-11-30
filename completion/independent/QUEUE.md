@@ -1,6 +1,6 @@
 # Черга незалежного мовного аудиту JLPT N1
 
-IR36–IR38 отримано й звірено. [Докази за полями](adjudications/20261130/IR36-IR38.json).
+Усі опубліковані пакети мають рецензії.
 
 | Пакет | Статус | Обсяг | Рецензії |
 |---|---|---|---|
@@ -37,11 +37,11 @@ IR36–IR38 отримано й звірено. [Докази за полями]
 | [IR-20261126-31](packages/IR-20261126-31.json) | closed | 0 карток, 1 текстів, 3 питань | [JSON](reviews/IR-20261126-31-ChatGPT-20261126.json) |
 | [IR-20261126-32](packages/IR-20261126-32.json) | closed | 0 карток, 1 текстів, 3 питань | [JSON](reviews/IR-20261126-32-ChatGPT-20261126.json) |
 | [IR-20261126-33](packages/IR-20261126-33.json) | closed | 0 карток, 1 текстів, 3 питань | [JSON](reviews/IR-20261126-33-ChatGPT-20261126.json) |
-| [IR-20261126-34](packages/IR-20261126-34.json) | review_received | 2 картки, 2 контексти meaning | [JSON](reviews/IR-20261126-34-ChatGPT-20261126.json) |
-| [IR-20261127-35](packages/IR-20261127-35.json) | closed | 1 картка, переклад | [JSON](reviews/IR-20261127-35-ChatGPT-20261127.json) |
+| [IR-20261126-34](packages/IR-20261126-34.json) | review_received | 2 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261126-34-ChatGPT-20261126.json) |
+| [IR-20261127-35](packages/IR-20261127-35.json) | closed | 1 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261127-35-ChatGPT-20261127.json) |
 | [IR-20261128-36](packages/IR-20261128-36.json) | review_received | 1 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261128-36-ChatGPT-20261128.json) |
-| [IR-20261129-37](packages/IR-20261129-37.json) | review_received | 7 карток, 10 полів перекладу | [JSON](reviews/IR-20261129-37-ChatGPT-20261130.json) |
-| [IR-20261130-38](packages/IR-20261130-38.json) | review_received | ID2119, перший переклад прикладу | [JSON](reviews/IR-20261130-38-ChatGPT-20261130.json) |
+| [IR-20261129-37](packages/IR-20261129-37.json) | review_received | 7 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261129-37-ChatGPT-20261130.json) |
+| [IR-20261130-38](packages/IR-20261130-38.json) | review_received | 1 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261130-38-ChatGPT-20261130.json) |
 
 Незмінні пакети, SHA джерел, SHA-256 файлів, predecessors і історія станів — [queue.json](queue.json).
 
