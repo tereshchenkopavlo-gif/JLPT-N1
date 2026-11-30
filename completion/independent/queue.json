@@ -1529,8 +1529,8 @@
       "package_sha256": "73aa8db5896726883e07bd72c82b6649b999a206caaee9e646f97676297f59a1",
       "sources_sha256": "6b389ecb676640b5174206ea458db1065c73dd71cdf3307988f7ed3254851f35",
       "source_commits": [
-        "c847a354ebbd90f0480464901e2a0e513ab3dd65",
-        "82170b33f4727432274fbe56dad5b84dbb232463"
+        "82170b33f4727432274fbe56dad5b84dbb232463",
+        "c847a354ebbd90f0480464901e2a0e513ab3dd65"
       ],
       "status": "review_received",
       "predecessor": null,
@@ -1573,8 +1573,8 @@
       "package_sha256": "ffe6ca7e76ac97f24e6b918d9018bb7ab672a568eb06ce75b8d9f2245dc8cdd0",
       "sources_sha256": "c68a6e4cbcdaa25aa29d5885bb40dd9c0d039c32a3f48c5591d33b18911c6494",
       "source_commits": [
-        "c847a354ebbd90f0480464901e2a0e513ab3dd65",
-        "82170b33f4727432274fbe56dad5b84dbb232463"
+        "82170b33f4727432274fbe56dad5b84dbb232463",
+        "c847a354ebbd90f0480464901e2a0e513ab3dd65"
       ],
       "status": "review_received",
       "predecessor": "IR-20261129-37",
