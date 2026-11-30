@@ -1,0 +1,52 @@
+{
+  "main_commit": "99f42f7fbe6386e943b112e31dda5aa6b51a8600",
+  "C12o_commit": "942665bc1126de52728446aa8d6bae673f985cce",
+  "cases": [
+    {
+      "id": "m-c12-20261123-23",
+      "draft": "completion/c12-batch14/drafts.json",
+      "draft_to_main": [
+        "questions"
+      ],
+      "C12o_to_main": [
+        "questions"
+      ],
+      "changed_questions": [
+        {
+          "index": 0,
+          "fields": [
+            "explain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261121-13",
+      "draft": "completion/c12-batch8/drafts.json",
+      "draft_to_main": [
+        "questions"
+      ],
+      "C12o_to_main": [
+        "questions"
+      ],
+      "changed_questions": [
+        {
+          "index": 1,
+          "fields": [
+            "choices",
+            "explain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-c12-20261122-21",
+      "draft": "completion/c12-batch13/drafts.json",
+      "draft_to_main": [
+        "uk"
+      ],
+      "C12o_to_main": [],
+      "changed_questions": []
+    }
+  ]
+}
