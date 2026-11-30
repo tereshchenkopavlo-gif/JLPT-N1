@@ -10,6 +10,7 @@ raw = source.read_bytes()
 assert hashlib.sha256(raw).hexdigest() == "06a7d463257c83816b28532a261d0be42728386655722c8c58a2231b28f174c7"
 html = raw.decode()
 changes = {
+    '.nav-tabs button.active {': '.nav-tabs button[data-view="session"] { min-width: max-content; }\n.nav-tabs button.active {',
     'data-view="session">演習</button>': 'data-view="session">学習・復習</button>',
     'セッションを始める': '学習・復習を始める',
     '次のセッション：': '次の学習・復習：',
