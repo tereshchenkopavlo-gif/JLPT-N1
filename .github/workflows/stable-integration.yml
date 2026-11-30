@@ -1,0 +1,31 @@
+name: Stable integration regression
+on:
+  push:
+    branches: [work/c11-final-audit]
+    paths:
+      - completion/stable-candidate/integrate.py
+      - .github/workflows/stable-integration.yml
+jobs:
+  chromium:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          prefix=https://raw.githubusercontent.com/tereshchenkopavlo-gif/JLPT-N1
+          curl -fsSL "$prefix/e1d94650a1beed0b86c6c2e78f1ffd74018f4b94/JLPT_N1_ukrainian_reading_v229_C12ab_Study.html" -o study.html
+          curl -fsSL "$prefix/49e4047bf34d85e335742c35e7ce0e4bbe53605e/completion/context-coverage/rename.py" -o rename.py
+          curl -fsSL "$prefix/49e4047bf34d85e335742c35e7ce0e4bbe53605e/completion/context-coverage/mobile.cjs" -o mobile.cjs
+          python completion/stable-candidate/integrate.py JLPT_N1_ukrainian_reading_v229_C12ab_IR14.html study.html rename.py integrated.html
+          node mobile.cjs integrated.html
+          node completion/stable-candidate/regression.cjs integrated.html
+          node completion/stable-candidate/full-pools.cjs study.html integrated.html
+          node completion/stable-candidate/backup.cjs study.html integrated.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stable-integration-candidate
+          path: integrated.html
