@@ -2,6 +2,12 @@ name: Study tab mobile regression
 on:
   push:
     branches: [work/context-coverage]
+    paths:
+      - '.github/workflows/study-tab-mobile.yml'
+      - 'completion/context-coverage/rename.py'
+      - 'completion/context-coverage/mobile.cjs'
+      - 'JLPT_N1_ukrainian_reading_v229_C12ab_IR14.html'
+  workflow_dispatch:
 jobs:
   chromium:
     runs-on: ubuntu-24.04
