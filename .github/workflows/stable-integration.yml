@@ -3,8 +3,11 @@ on:
   push:
     branches: [work/c11-final-audit]
     paths:
-      - completion/stable-candidate/integrate.py
+      - 'completion/stable-candidate/*.py'
+      - 'completion/stable-candidate/*.cjs'
+      - 'completion/uk-cultural-review/edits.py'
       - .github/workflows/stable-integration.yml
+  workflow_dispatch:
 jobs:
   chromium:
     runs-on: ubuntu-24.04
