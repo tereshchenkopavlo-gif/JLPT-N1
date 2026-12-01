@@ -44,13 +44,15 @@ for (const [level, rows] of Object.entries(bank)) {
         const key = kind + ':' + card.id;
         if (entry.confirmed[key]) continue;
         if (key === 'g:122') {
-          const match = /[てで]いただ(?:く|き|い[たて]|け|か)/u.exec(row.ja);
-          if (match) {
-            const prefix = row.ja.slice(Math.max(0, match.index - 2), match.index);
-            add('candidates', key, {quote: match[0], index: match.index,
-              basis: 'grammar inflection',
-              contextCheck: /(?:させ|[かがさたなばまらわ]せ)$/u.test(prefix)
-                ? 'possible causative; compare g:121' : 'check recipient and actor'});
+          const occurrences = [...row.ja.matchAll(/[てで]いただ(?:く|き|い[たて]|け|か)/gu)]
+            .map(match => {
+              const prefix = row.ja.slice(Math.max(0, match.index - 2), match.index);
+              return {quote: match[0], index: match.index,
+                contextCheck: /(?:させ|[かがさたなばまらわ]せ)$/u.test(prefix)
+                  ? 'possible causative; compare g:121' : 'check recipient and actor'};
+            });
+          if (occurrences.length) {
+            add('candidates', key, {...occurrences[0], basis: 'grammar inflection', occurrences});
           }
           continue;
         }
