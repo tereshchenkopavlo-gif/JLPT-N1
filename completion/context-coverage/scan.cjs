@@ -58,9 +58,34 @@ for (const [level, rows] of Object.entries(bank)) {
         }
         const form = kind === 'g' ? grammarEnding(card.w) : card.w;
         if (!form) continue;
+        if (kind === 'g') {
+          const parts = card.w.replace(/[①-⑳]/gu, '').split(/[〜～]/u)
+            .map(part => part.trim()).filter(Boolean);
+          const occurrences = [];
+          for (let i = row.ja.indexOf(form); i >= 0; i = row.ja.indexOf(form, i + 1)) {
+            const start = Math.max(0, i - 32);
+            const left = row.ja.slice(start, i);
+            let remaining = left;
+            const precedingFragments = parts.slice(0, -1).reverse().map(part => {
+              const position = remaining.lastIndexOf(part);
+              if (position < 0) return null;
+              remaining = remaining.slice(0, position);
+              return {quote: part, index: start + position};
+            }).reverse().filter(Boolean);
+            occurrences.push({quote: form, index: i, left, right: row.ja.slice(i + form.length, i + form.length + 24),
+              tokenAligned: boundaries.has(i) && boundaries.has(i + form.length), precedingFragments});
+          }
+          if (occurrences.length) {
+            const attachment = /お\s*\/\s*ご/u.test(card.w) ? 'honorific prefix'
+              : parts.length > 1 ? 'multi-part' : 'single fragment';
+            add('candidates', key, {quote: form, index: occurrences[0].index,
+              basis: 'grammar fragment', attachment, occurrences});
+          }
+          continue;
+        }
         for (let i = row.ja.indexOf(form); i >= 0; i = row.ja.indexOf(form, i + 1)) {
-          if (kind === 'v' && !(boundaries.has(i) && boundaries.has(i + form.length))) continue;
-          add('candidates', key, {quote: form, index: i, basis: kind === 'v' ? 'token-aligned surface' : 'grammar fragment'});
+          if (!(boundaries.has(i) && boundaries.has(i + form.length))) continue;
+          add('candidates', key, {quote: form, index: i, basis: 'token-aligned surface'});
           break;
         }
       }
