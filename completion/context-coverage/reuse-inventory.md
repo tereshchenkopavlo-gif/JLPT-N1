@@ -23,3 +23,29 @@
 | m-c12-20261123-23 | IR20, шість полів із винятком для `questions[0].explain`, який покриває IR26 |
 
 Докази додаються до тих самих ID, що й авторське приймання C12 batch14. При зведенні реєстру враховувати кожен текст один раз. Приріст цього проходу — два тексти з підтвердженою переносимістю незалежного приймання. Нових карток, пар приклад–переклад або зв’язків індексу не додано. Наступна партія — інші рішення щодо читання, які містять явні хеші прийнятих полів.
+
+### Пакетна звірка повних текстів C12
+
+На тому самому HTML перевірено 17 записів із п’яти актів приймання. Для кожного тексту SHA-256 канонічного JSON полів `id`, `title`, `ja`, `uk`, `contextNotes`, `questions` збігся з `fields_sha256`. Використано той самий спосіб серіалізації Python, що й вище. У реєстрі повторного використання ці докази прив’язано до наявних ID, щоб авторський та незалежний висновки не подвоювали кількість текстів.
+
+| ID | Пакет | Акт приймання |
+|---|---|---|
+| m-c12-20261123-24 | IR-20261123-21 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| m-c12-20261123-25 | IR-20261123-21 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| m-c12-20261124-26 | IR-20261124-22 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| m-c12-20261124-27 | IR-20261124-22 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| m-c12-20261124-28 | IR-20261124-23 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| m-c12-20261124-29 | IR-20261124-23 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| l-c12-20261124-30 | IR-20261124-24 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| l-c12-20261124-31 | IR-20261124-25 | [IR21-IR25-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR21-IR25-closure.json) |
+| l-c12-20261125-33 | IR-20261125-28 | [IR28-IR29-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR28-IR29-closure.json) |
+| l-c12-20261125-34 | IR-20261125-29 | [IR28-IR29-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261125/IR28-IR29-closure.json) |
+| l-c12-20261125-35 | IR-20261125-30 | [IR30-IR32-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261126/IR30-IR32-closure.json) |
+| l-c12-20261126-36 | IR-20261126-31 | [IR30-IR32-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261126/IR30-IR32-closure.json) |
+| l-c12-20261126-37 | IR-20261126-32 | [IR30-IR32-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261126/IR30-IR32-closure.json) |
+| l-c12-20261126-38 | IR-20261126-33 | [IR33-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261126/IR33-closure.json) |
+| l-c12-20261122-18 | IR-20261122-12 | [IR12-IR13-IR16-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261123/IR12-IR13-IR16-closure.json) |
+| l-c12-20261122-19 | IR-20261122-13 | [IR12-IR13-IR16-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261123/IR12-IR13-IR16-closure.json) |
+| l-c12-20261122-20 | IR-20261122-16 | [IR12-IR13-IR16-closure.json](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/work/independent-queue/completion/independent/adjudications/20261123/IR12-IR13-IR16-closure.json) |
+
+Приріст незалежно підтверджених записів читання в цьому реєстрі — 17, разом із попереднім проходом — 19. Нових зв’язків індексу й карток немає. Далі звірити акти з частковим обсягом перевірки за окремими полями.
