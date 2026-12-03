@@ -1,0 +1,643 @@
+{
+  "hashes": {
+    "v141": "08e016a95f1786f243c29f54289edf5dd65aac4c43c9ff863b25c9f0422f75a3",
+    "v179": "359490152e9d4c7ae86cc746e2b69d132922946767890bc7aa7be6f5cdef2ba8",
+    "published": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+    "integrated": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af"
+  },
+  "rows": {
+    "v_1178": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations",
+          "examples"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations",
+          "examples"
+        ]
+      }
+    },
+    "v_1625": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_1666": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_1682": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_1761": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_1985": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_2408": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t",
+          "usage"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t",
+          "usage"
+        ]
+      }
+    },
+    "v_2717": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m"
+        ]
+      }
+    },
+    "v_2942": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_2954": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_2978": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3076": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations",
+          "usage"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations",
+          "usage"
+        ]
+      }
+    },
+    "v_3084": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3095": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3108": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3158": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3164": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m",
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m",
+          "t"
+        ]
+      }
+    },
+    "v_3191": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_3235": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3292": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3319": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3434": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m",
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "m",
+          "t"
+        ]
+      }
+    },
+    "v_3694": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3701": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3710": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3716": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3723": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3724": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "usage"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "usage"
+        ]
+      }
+    },
+    "v_3725": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3736": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3747": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_3753": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3766": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_3810": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "t"
+        ]
+      }
+    },
+    "v_3812": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3814": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "usage"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "usage"
+        ]
+      }
+    },
+    "v_3828": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3836": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_3900": {
+      "source": "v141",
+      "published": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      },
+      "integrated": {
+        "sameQuiz": true,
+        "changedFields": [
+          "exampleTranslations"
+        ]
+      }
+    },
+    "v_2468": {
+      "source": "v179",
+      "published": {
+        "sameQuiz": false,
+        "changedFields": []
+      },
+      "integrated": {
+        "sameQuiz": false,
+        "changedFields": []
+      }
+    }
+  },
+  "unchangedMeaningPayloadAndInputs": [
+    "v_1625",
+    "v_1666",
+    "v_1682",
+    "v_1761",
+    "v_2954",
+    "v_2978",
+    "v_3084",
+    "v_3095",
+    "v_3108",
+    "v_3158",
+    "v_3235",
+    "v_3292",
+    "v_3319",
+    "v_3694",
+    "v_3701",
+    "v_3710",
+    "v_3716",
+    "v_3723",
+    "v_3725",
+    "v_3736",
+    "v_3753",
+    "v_3812",
+    "v_3828",
+    "v_3836",
+    "v_3900"
+  ]
+}
