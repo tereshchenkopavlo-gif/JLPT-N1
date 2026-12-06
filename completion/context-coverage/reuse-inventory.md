@@ -505,3 +505,37 @@ SHA-256 HTML v140 — `810af1aecf5a71b2fbd39b687e3ec310763317cb3f04821107cdeb983
 | `l132-06` | 3 | `2dce41fe906c766e5016d4631f05d68af06ae56bdb122b984ac57cac89e9c1ac` |
 | `l132-07` | 5 | `380fc9d750f304f4c3900d4cb6b48171e4afe75d77052803a331838c04c9760b` |
 | `l132-08` | 4 | `86b071befbdba233a9582b64177bff23ba6b5253ed707546692e504de7c4717a` |
+
+### Авторський аудит v128 для середніх текстів без HTML-ID — 7 грудня 2026
+
+[Аудит v128](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/JLPT_N1_v128_audit.md) задокументував авторську редактуру 23 середніх текстів, їхніх перекладів і 46 питань. Архівний HTML має SHA-256 `6a8d4694bf18298a382b44f76a6decaead9c9422ec02b3251133a71a18b368c2`, як зазначено в аудиті. Усі записи повністю збіглися з опублікованим HTML та кандидатом 15351173927. Записи зіставлено за рівнем, зовнішнім ключем інвентарю та унікальним SHA-256 японського тексту. Зовнішні ключі не потребують змін у HTML.
+
+До повторного використання перенесено авторські докази для назв, японських текстів, українських перекладів і повних питань цих 23 записів. Для 23 довгих текстів і 69 питань також підтверджено точний збіг із v128. Аудит v128 засвідчує їхню функціональну перевірку. Змістове приймання довгих текстів і перевірка контекстного глосарія лишаються відкритими в C08/C09. Нових щойно створених текстів, незалежних висновків, підтверджених зв’язків і кредиту карток немає.
+
+SHA-256 у таблиці охоплює об’єкт із полями `title`, `ja`, `uk`, `questions` у компактному UTF-8 JSON із відсортованими ключами та `ensure_ascii=False`. Наступна дія — перевірити, чи є в давніших актах придатні поелементні докази для довгих текстів.
+
+| Ключ інвентарю | Питань | SHA-256 полів |
+|---|---:|---|
+| `legacy-medium-01` | 2 | `1f3b9226fcf75fe8c54519884b7dba7c0a680c930bc7ce4d5afec04b782d0737` |
+| `legacy-medium-02` | 2 | `051e2cbd2168cabc487139f842a2bcdf49b001d39a41cb9d89734007279072c8` |
+| `legacy-medium-03` | 2 | `e1bb3c2dbcb8c277543179667d98fe7b7ceaa3af530e5b2a812ff8d21bb2b932` |
+| `legacy-medium-04` | 2 | `c6ec626a74035d953f2a2b1acca3f3e236936cda9b3f61bb9617685876c8a754` |
+| `legacy-medium-05` | 2 | `f4cbf09a8a3284552b2ea78663cbffdb75c9ddb1d740d5d3796846359936d21a` |
+| `legacy-medium-06` | 2 | `55e439fd7174c198dc80dd39f7a4a58a2f9c0da15dd3e1f6efc66911aea57318` |
+| `legacy-medium-07` | 2 | `587fe5e70756cea3557b1b03668ff4c3130c0804592df4df2acd82b01995260e` |
+| `legacy-medium-08` | 2 | `5afcc2e4593944ff1ab927c3450099ff1f2754c96f6dde68db2eebf1d1866edd` |
+| `legacy-medium-09` | 2 | `2825b3d9b7f030b1d2076dd2d5f8e711f4ea487751bd3a846d056ae605db50f8` |
+| `legacy-medium-10` | 2 | `33b015ab95f74f71e2a6c8a678a89ebcd296f316cca4538482e209188d1d27c5` |
+| `legacy-medium-11` | 2 | `88cd2362894cbd7e46f31e0c14a88e1f3272ce7a03c88d65d22f22144c3d2f52` |
+| `legacy-medium-12` | 2 | `61388e4f4673c3a69841e79d271253288dd4fab8f5b7242046326b536bbfa277` |
+| `legacy-medium-13` | 2 | `8d275b4607aec0f5a08621db95874c8c60217efb76edad700e069d24d0d9b929` |
+| `legacy-medium-14` | 2 | `100007bcffb8379377d263fe2f695214d47e21bb917a71ca1a507e2472ea98a8` |
+| `legacy-medium-15` | 2 | `456471fdf3d3758af705e1b571f29dd72d3752e68819aedcc84f15f26ea8e013` |
+| `legacy-medium-16` | 2 | `bae39b95e093820c0367b4376f6e67be30bb955b3803963fab5cc9c28e834fe8` |
+| `legacy-medium-17` | 2 | `894012bcbb185be843cd1c87cf0982e9551e258e146fec522a4735aaaed94a31` |
+| `legacy-medium-18` | 2 | `5440101a3338fc97edd6863efd7fbfab2ffe54bd9ddd2432ac95e9ae96b07b53` |
+| `legacy-medium-19` | 2 | `53063fa744fa62c51bdafd4f51110090d5025f6f9788912a9c1a4bcb5d6b0182` |
+| `legacy-medium-20` | 2 | `7d5ffd89df684af61ef3556cc0ca77db79ee013864a60b49b267a8885aaddf3c` |
+| `legacy-medium-21` | 2 | `aca3eb02968f7fb7bf422a4ac66808c4e09fab7734a3fa7e6b7c5a6f89d31f85` |
+| `legacy-medium-22` | 2 | `68c60d1166b5707f21ccdb87aa13c13ed18d94963d5e428a2d1df18e786d389b` |
+| `legacy-medium-23` | 2 | `7d79e5cb5214c5306893327d83b76f9b5a9cc716c6b1779d68e9ea0b8049b7a3` |
