@@ -325,3 +325,76 @@ SHA-256 HTML v140 — `810af1aecf5a71b2fbd39b687e3ec310763317cb3f04821107cdeb983
 | `l-c12-20261121-13` | C12h | 0, 2 | `731c71b6821c2a99920c19c787d2a9e3e8ca75674513ba75a800bc6304590d49` |
 | `l-c12-20261122-21` | C12n | 0, 1, 2 | `c6c26be523281d76114c7300e97aeac182cdeceb37ca38d0f27310873b738edc` |
 | `m-c12-20261123-23` | C12o | 1 | `f5c70ed469845c7188b84c781726fb9363fb1cdb6e0b72aa7026a84ac276168e` |
+
+### Пакетна звірка решти 35 текстів C12 — 6 грудня 2026
+
+Зіставлено решту записів C12 зі статусом `reviewed` у [реєстрі аудиту](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/review-register.csv). Для кожного з 35 ID знайдено один джерельний HTML із SHA-256, зафіксованим у доказах. У всіх 35 текстах і 87 питаннях поля `id`, `title`, `ja`, `uk`, `contextNotes` та `questions` точно збіглися з опублікованим HTML і кандидатом 15351173927. Для партій 15–18 контрольні суми взято з аудитів публікації. Окремі авторські акти зберігаються у відповідних папках `completion/c12-batch15`–`c12-batch18`.
+
+Разом із попередньою звіркою п’яти записів простежено походження всіх 40 текстів C12. Ці записи мають по одному ID, навіть коли на ті самі поля поширюється окремий незалежний висновок. Звірка підтверджує переносимість авторських доказів. Пул і зв’язки симуляції не змінювалися. Наступний крок — звірити облік текстів за межами C12, зокрема давні записи без стабільних ID.
+
+| Випуск | SHA-256 джерельного HTML | Документ |
+|---|---|---|
+| C12b | `d4d38ebd380cbb054fc97d631abbc455f093808df97e1e24eb6f27a198b1a0c7` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch2/acceptance.md) |
+| C12c | `c9d01743784846592d52c0817f2fc8e2b6bf022165a1e5e4992dcf518108acd9` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch3/acceptance.md) |
+| C12d | `aa6d32ebea71b7a4d321db6799238805ce162d776f203c73a6906f975f432c78` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch4/acceptance.md) |
+| C12e | `28e4e9762e56a356f9cf94678c0debf985e9f30f03404ea0ce16486819d0f259` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch5/acceptance.md) |
+| C12f | `37bdc4ce395dfad7e0331a6fd7629a44a9079d062d6b6206f6b367cbc0db68ee` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch6/acceptance.md) |
+| C12g | `e29d1a68d930ba47f28a22e1fe472d697b907447d2a91a822b1b4e749f4150b8` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch7/acceptance.md) |
+| C12h | `bb0cb72e91204c45b8b57958a15061240f5690c00fc9fdee85b7e8cbeb746c85` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch8/acceptance.md) |
+| C12i | `34b5637d44f1beabf403e3c4d4c4c8e3842736502eab2c58f598784e62aabab2` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch9/acceptance.md) |
+| C12j | `de8efd51733353342741d2f2750f145e72cfcf449a118f33510a20e78a0e35d5` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch10/acceptance.md) |
+| C12k | `409913f3e2a91056e8905cfafe545eba5b6bb142749f0e96f5e5493918147e19` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch11/acceptance.md) |
+| C12l | `c8c640d7f26dcb40cf23c25a0d67dc2287b81bfb00636fd4ace57771e063c45c` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch12/acceptance.md) |
+| C12o | `37b55105d6589a2f6e82118ba389401e028821a071ee52add6d8c478605382fb` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch14/acceptance.md) |
+| C12p | `e6180f61cef6063cd7862edf1881e46addcb2ff38da2ef229bf1732d4453b334` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/JLPT_N1_v229_C12p_audit.md) |
+| C12q | `7c27e3d3dac14c67592158af51a9d6e03e6e5a5655896ca4421e7981be731973` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/JLPT_N1_v229_C12q_audit.md) |
+| C12r | `bb05ce13f08d66d1c341b19a7e88b648fee5c7be279aee1da911459528fac3d2` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/JLPT_N1_v229_C12r_audit.md) |
+| C12s | `d4605e825f2724986ab128930bb010074d3254dcb4e4569cd7632b6da641e1ef` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/JLPT_N1_v229_C12s_audit.md) |
+| C12t | `549436cc572864cc920df3a5ec1ccbe4c15989eb29abd3c54b5386a14a23b69b` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch19/acceptance.md) |
+| C12u | `2b117b144f5691d47e1bed8752bd5aaeebdd0eb1496a27041f841c767d8ce3db` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch20/acceptance.md) |
+| C12w | `8359509e1bb208ff73e170edabaa15e86ee4fee3ccddc57c36e58a182c6949a1` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch21/acceptance.md) |
+| C12x | `ec99afb9fcd2e64463388d5b66ad2c80708d3b731aa7074f41c276bfb2d2e8b3` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch22/acceptance.md) |
+| C12y | `e95c7bac8470d4d5b0689af08bc81189d833a029205b01fee1b092c51f7cd731` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch23/acceptance.md) |
+| C12z | `4ef2dd12ecb254bad6f3173f2b3be5390de06f295fe64a414e45f64c0ee77aed` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch24/acceptance.md) |
+| C12aa | `1bdbe4f7c02384807465edb8141e3602ff4b4481dab884c0732bebe2a8e35195` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch25/acceptance.md) |
+| C12ab | `c76aeb70f628123e35766055c5bcbc3e9f542b1c39f578405f7df32879458707` | [Доказ](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/cc3266ebfe48423fe90caaa0420c4d9e6432b87a/completion/c12-batch26/acceptance.md) |
+
+Хеші записів обчислено за схемою попередньої партії з рядковими індексами питань. У кожному записі охоплено всі питання.
+
+| ID | Випуск | Питань | SHA-256 полів |
+|---|---|---:|---|
+| `m-c12-20261120-03` | C12b | 2 | `3744dd327d2eb82908216bd0e56f2fd397bfaf40819adc68e654794f6404779c` |
+| `m-c12-20261120-04` | C12b | 2 | `28c86e781257df5c7aeeeb50ccc4a5e6728f933e9df4bb06a457cd2f966218d7` |
+| `l-c12-20261120-01` | C12c | 3 | `72349ff6c8016700a7df8f63f528c25751595e1c7d4a1cb40af2458604b1da30` |
+| `l-c12-20261121-02` | C12d | 3 | `d0309d4071e525df4011d2da03b0309edc52c644cce49f4de5a139ad67cce389` |
+| `m-c12-20261121-05` | C12e | 2 | `a426abec947c1f1d50ed5e70c012cf782c18810300345a2acce4ce8af23689a8` |
+| `m-c12-20261121-06` | C12e | 2 | `4e7999b0e14f64041e81ecee88da0fa92a287cbaf68be26e0cef9552dc050e38` |
+| `l-c12-20261121-07` | C12f | 3 | `6745daf13f4a46c855d2438f59ae4139b12b8df6e769a3df6e702fba5c3d29b4` |
+| `l-c12-20261121-08` | C12f | 3 | `f86daeabc4bf2b8877dc8fa6ffb8aed7a44493c875b7af70dac59253d24ab764` |
+| `m-c12-20261121-09` | C12g | 2 | `84a07ecd102e1618ee32256f220cc167bf940929ac62ea35182029115bd8c160` |
+| `m-c12-20261121-10` | C12g | 2 | `9f12f5ae5d44dabd09736fbc4edb415ddc18c1b7fef08a2e77cdb038b9856e2e` |
+| `m-c12-20261121-11` | C12g | 2 | `5c17d32aa4f86b8672f61407f2abbd4aa2d92b74184a3a3ca5fd972962a915ee` |
+| `m-c12-20261121-12` | C12g | 2 | `9585af428d0741852f5b9cc3dbd73e300aa7e0da65c7ebab9bc6d7ddb36bb076` |
+| `l-c12-20261121-14` | C12h | 3 | `9e1ecabe6caa6d63ec8bae7a3de7e6ccac48043ab79da33bb72f5b5d984e7a1e` |
+| `m-c12-20261122-15` | C12i | 2 | `20d61c7611f04743b2338ada244d71fde25fa0df3c5552100d192426c708128e` |
+| `m-c12-20261122-16` | C12i | 2 | `fe7809d2c637c9f6aae5fc4ce3c31ebfeb4c793fa20be199a8f20e1e709f5572` |
+| `m-c12-20261122-17` | C12i | 2 | `c0a6bfb1c31a5e06e397461ab4343bac61bf3802ff68cf211770cb3923c5b2fc` |
+| `l-c12-20261122-18` | C12j | 3 | `dc52910ce5e3482607f3d8f2c24cc8f73d31a5166591d0d940781c9b79c65339` |
+| `l-c12-20261122-19` | C12k | 3 | `bba1858fb21e48e562d558a14d2be72336ec0c392825b37626351eae370e36bb` |
+| `l-c12-20261122-20` | C12l | 3 | `6277cc2b975924be6fecc10739b96b53cd43bfd9fdaae11db0a304bfed9678ea` |
+| `m-c12-20261123-22` | C12o | 2 | `b7b13b6a4c383460beba769594cf266a0358e33dd0b926c759ee3b510442b2b7` |
+| `m-c12-20261123-24` | C12p | 2 | `cddbd25eaf921caeb7f80e2098cc47896f4e9f65fb005ee1c10918a727603849` |
+| `m-c12-20261123-25` | C12p | 2 | `fc7ce11ac23ea4bf37f0cc94f8e5fdd6ea8cc8146d3bfa231bb5bd8ca95718ab` |
+| `m-c12-20261124-26` | C12q | 2 | `cc87cf981250d2d24f79a79827c1b22c327fbeaa5cc2017e0793badb6aed431b` |
+| `m-c12-20261124-27` | C12q | 2 | `0ad0096ac597599fd1046b969a833967b391a95a5b7f811a03cce8962a6b9042` |
+| `m-c12-20261124-28` | C12r | 2 | `33b2f4644fa7ff8b4039d7d27ce1b2674fb0293bcb601695b9983ae742747a0b` |
+| `m-c12-20261124-29` | C12r | 2 | `8c2a49b36ea8f0ef76e624bdd8ee775587884ada373429af374c0ec669301558` |
+| `l-c12-20261124-30` | C12s | 3 | `63969544b0606b07c506ff0323267e1fcb16a14de18d511ba17bf8ad3ef74e74` |
+| `l-c12-20261124-31` | C12t | 3 | `fa7a55e4a3c896f844165c0a640113fe005a4b4126051c6d6b3dc3ec52ddbb32` |
+| `l-c12-20261125-32` | C12u | 3 | `a55e335779fb937c239db491434fbfa977eafa30dfc0d3eacda744f684eeeff6` |
+| `l-c12-20261125-33` | C12w | 3 | `e1024bccade58c61aa5fd95245e5abc9d21f6d50cc5d29d56eb1ead540d51565` |
+| `l-c12-20261125-34` | C12x | 3 | `3bd0408b9f9d2aecfc80f833bc78d4cce98ca2ee302faa42397d1e7a7dd5954a` |
+| `l-c12-20261125-35` | C12y | 3 | `c2e421d1211c5a743adb13bb0b71490fb6a8fc0ad3dbf4d6802d9d635738ebfa` |
+| `l-c12-20261126-36` | C12z | 3 | `a817f770ed9a88486ccfb52944f23045ec6cb9789217a32a2bd127faec359b67` |
+| `l-c12-20261126-37` | C12aa | 3 | `ebff43fddf2e018dcc1a2827e56ed860602cbeffe4907c3619e61463554f82d6` |
+| `l-c12-20261126-38` | C12ab | 3 | `95cbb498f964b2733037ac43f9892c36b299fd5935db34b5f9613028bbc4419e` |
