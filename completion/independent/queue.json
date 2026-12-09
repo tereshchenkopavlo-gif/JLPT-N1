@@ -1604,6 +1604,31 @@
         }
       ],
       "notes": "Focused independent recheck of ID2119 exampleTranslations[0]."
+    },
+    {
+      "package_id": "IR-20261210-39",
+      "path": "packages/IR-20261210-39.json",
+      "package_sha256": "139b5864daf2dd5c5a0c34e9cdb597d008e5af3eb2138f26d3e8a21836991361",
+      "sources_sha256": "81a60deee1ddf30c8d09923b717e808a233e7e1521dd5ec570bfc1a417c3f259",
+      "source_commits": [
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261120-02",
+      "scope": {
+        "vocab_ids": [],
+        "meaning_contexts": 0,
+        "readings": 2,
+        "reading_questions": 4
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-10"
+        }
+      ],
+      "notes": "Four current C12 questions on two texts. Scope is answer choices, key in context, and explanations."
     }
   ]
 }
