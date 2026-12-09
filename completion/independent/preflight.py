@@ -17,7 +17,20 @@ def normalize(text):
     return " ".join(unicodedata.normalize("NFKC", text).casefold().split()).rstrip("。.!?！？")
 
 
-def inspect(cases, require_questions=True, historical_examples=None):
+def questions_only(fields, scope):
+    if not isinstance(scope, list) or not scope:
+        return False
+    try:
+        for path in scope:
+            if not isinstance(path, str) or tools.importer["field_tokens"](path)[0] != "questions":
+                return False
+            tools.importer["resolve_field"](fields, path)
+    except (AssertionError, IndexError, KeyError):
+        return False
+    return True
+
+
+def inspect(cases, require_questions=True, historical_examples=None, review_scope=None):
     errors, signals = [], []
     identifiers, texts = set(), set()
     wrong_choices = Counter()
@@ -64,6 +77,8 @@ def inspect(cases, require_questions=True, historical_examples=None):
                 if not nonempty(quote) or quote not in passage:
                     errors.append(f"{label}: evidence is not an exact passage quote")
                 check_choices(label, question.get("choices"), question.get("answer"), errors, signals, wrong_choices)
+            if "contextNotes" not in fields and questions_only(fields, (review_scope or {}).get(cid)):
+                continue
             notes = fields.get("contextNotes")
             if not isinstance(notes, list):
                 errors.append(f"{cid}: invalid contextNotes")
@@ -126,7 +141,8 @@ def main():
         package = tools.load_json(raw)
         require_questions = package.get("scope", {}).get("reading_questions", 0) > 0
         results.append(inspect(package["cases"], require_questions=require_questions,
-                               historical_examples=contexts.get(hashlib.sha256(raw).hexdigest())))
+                               historical_examples=contexts.get(hashlib.sha256(raw).hexdigest()),
+                               review_scope=package.get("review_scope")))
     result = {
         "cases": sum(item["cases"] for item in results),
         "errors": [error for item in results for error in item["errors"]],
