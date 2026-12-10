@@ -7,3 +7,19 @@
 На фізичних Android і Windows виконайте [три кроки для інтеграційного кандидата](../PHYSICAL_DEVICE_TEST_PLAN.md#мінімальне-фізичне-приймання-інтеграційного-кандидата). Почніть з одного невеликого синтетичного backup в ізольованому сховищі. Зафіксуйте окремий результат на кожному пристрої. Для перевірки імпорту використовуйте [опублікований базовий HTML 学習・復習](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/e1d94650a1beed0b86c6c2e78f1ffd74018f4b94/JLPT_N1_ukrainian_reading_v229_C12ab_Study.html). Спочатку збережіть незмінну резервну копію реального прогресу. Під час перевірки використовуйте окремий профіль або тестову копію. Для кожного пристрою зазначайте версії ОС і браузера, спосіб відкриття файла та фактичний результат кожного сценарію.
 
 У кандидатові 3914 карток у каталозі, 3897 слів у сесіях, 130 граматичних конструкцій і 120/80 текстів. Перевірте, що відкладена картка ID1510 відкривається в каталозі, а її збережена оцінка залишається в експорті. Результати фізичного приймання: Android — not_run, Windows — not_run. Автоматизовані докази попередньої збірки у [backup-results.json](backup-results.json), [full-pools.json](full-pools.json) та [results.json](results.json).
+
+## Відновлення доступу до кандидата · 11 грудня 2026
+
+Якщо адреса завантаження, скопійована раніше, перестала працювати, відкрийте [сторінку прогону](https://github.com/tereshchenkopavlo-gif/JLPT-N1/actions/runs/46363751413) під своїм обліковим записом GitHub і виберіть `stable-integration-candidate` в Artifacts. За метаданими GitHub артефакт 15351173927 ще доступний і має строк зберігання до 28 лютого 2027 року. Цілісність наявного ZIP перевірено через `unzip -t`. Розпакований HTML має SHA-256, зазначений на початку документа.
+
+Якщо артефакт недоступний, точний `integrated.html` відтворюється з GitHub. Виконайте команду з кореня копії репозиторію на [знімку 25e9880](https://github.com/tereshchenkopavlo-gif/JLPT-N1/tree/25e9880157b773b0de16c9235a4d3f252764c498). Потрібні Python і Node.js. Вхідні два HTML і `rename.py` зафіксовано в [командах збірки](https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/25e9880157b773b0de16c9235a4d3f252764c498/.github/workflows/stable-integration.yml).
+
+```sh
+prefix=https://raw.githubusercontent.com/tereshchenkopavlo-gif/JLPT-N1
+curl -fsSL "$prefix/e1d94650a1beed0b86c6c2e78f1ffd74018f4b94/JLPT_N1_ukrainian_reading_v229_C12ab_IR14.html" -o base.html
+curl -fsSL "$prefix/e1d94650a1beed0b86c6c2e78f1ffd74018f4b94/JLPT_N1_ukrainian_reading_v229_C12ab_Study.html" -o study.html
+curl -fsSL "$prefix/49e4047bf34d85e335742c35e7ce0e4bbe53605e/completion/context-coverage/rename.py" -o rename.py
+python completion/stable-candidate/integrate.py base.html study.html rename.py integrated.html
+```
+
+Локальна збірка з тими самими даними та скриптами пройшла перевірку JavaScript. Побайтове порівняння відтвореного `integrated.html` із розпакованим кандидатом пройшло. За відновленої збірки в журналі C16 можна зазначити SHA-256 HTML і знімок джерел. Результати на фізичних Android і Windows ще очікуються.
