@@ -1629,6 +1629,38 @@
         }
       ],
       "notes": "Four current C12 questions on two texts. Scope is answer choices, key in context, and explanations."
+    },
+    {
+      "package_id": "IR-20261210-40",
+      "path": "packages/IR-20261210-40.json",
+      "package_sha256": "571e28fb9dcb35099b35bfb59fe7410b70a102b16a03f33443f8fbf591b5e5e3",
+      "sources_sha256": "71733379fc522e52c2f824b91416a043c2d4166e8bd47a5301f8817f905a4121",
+      "source_commits": [
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261121-03",
+      "predecessors": [
+        "IR-20261121-03",
+        "IR-20261121-05",
+        "IR-20261121-07",
+        "IR-20261121-08",
+        "IR-20261121-09"
+      ],
+      "scope": {
+        "vocab_ids": [],
+        "meaning_contexts": 0,
+        "readings": 5,
+        "reading_questions": 5
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-10"
+        }
+      ],
+      "notes": "Five current C12 questions, one per text. Review is limited to the five full question objects and their fit with the source passages."
     }
   ]
 }
