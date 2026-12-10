@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "sessionSize": 8,
+    "streak": 0,
+    "lastStudyDate": "",
+    "vocabTarget": 2400,
+    "grammarTarget": 78,
+    "font": "gothic",
+    "fontScale": 1
+  },
+  "vp": {
+    "1509": {
+      "status": "G"
+    },
+    "1510": {
+      "status": "S",
+      "due": "2026-12-04"
+    }
+  },
+  "gp": {
+    "1": {
+      "status": "S"
+    }
+  },
+  "backupVersion": 2,
+  "comparisonKeys": [
+    "v_1510",
+    "g_1"
+  ]
+}
