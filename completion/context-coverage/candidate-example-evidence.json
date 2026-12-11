@@ -20,6 +20,72 @@
         "translationField": "details.exampleTranslations[1]",
         "translationAcceptance": "independent"
       }
+    ],
+    "v:407": [
+      {
+        "index": 0,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v153.html",
+        "exampleSourceSha256": "35d68dd5c3ba2c02f0da6881fe33e356439ae53f664038799ac0a1aa74dc120d",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[0]",
+        "translationAcceptance": "independent"
+      }
+    ],
+    "v:1026": [
+      {
+        "index": 0,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v198.html",
+        "exampleSourceSha256": "d158eb7d7a619718e982ad4117f603f208339178d47ec0417c2adeab238c1620",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[0]",
+        "translationAcceptance": "independent"
+      }
+    ],
+    "v:1074": [
+      {
+        "index": 0,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v199.html",
+        "exampleSourceSha256": "32c0bf74d083db74576d53a249ec1858352f20efcea9a72dd3c80daf3a17a39c",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[0]",
+        "translationAcceptance": "independent"
+      }
+    ],
+    "v:1889": [
+      {
+        "index": 1,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v155.html",
+        "exampleSourceSha256": "39a765cc1b0e7e24ac353b06a647218db86fc99a790c99979ca12539b5a6d6d8",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[1]",
+        "translationAcceptance": "independent"
+      }
+    ],
+    "v:2119": [
+      {
+        "index": 0,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v156.html",
+        "exampleSourceSha256": "3621deb634ae96efe49b1f2a48dc4e16f03036bdcae71fa3bcfe3408cd7c2046",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[0]",
+        "translationAcceptance": "independent"
+      }
+    ],
+    "v:3670": [
+      {
+        "index": 0,
+        "exampleSource": "JLPT_N1_ukrainian_reading_v169.html",
+        "exampleSourceSha256": "a11e1c88b621fda52f23cbb008a8f9b42e0f4c3b909334bdefbb4fe31b8fce2d",
+        "exampleAcceptance": "author",
+        "translationSource": "independent-fields-ir37-38.json",
+        "translationField": "details.exampleTranslations[0]",
+        "translationAcceptance": "independent"
+      }
     ]
   }
 }
