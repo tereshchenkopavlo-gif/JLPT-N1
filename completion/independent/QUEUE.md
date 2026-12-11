@@ -44,6 +44,7 @@
 | [IR-20261130-38](packages/IR-20261130-38.json) | review_received | 1 карток, 0 текстів, 0 питань | [JSON](reviews/IR-20261130-38-ChatGPT-20261130.json) |
 | [IR-20261210-39](packages/IR-20261210-39.json) | pending_review | 0 карток, 2 текстів, 4 питань | Очікується |
 | [IR-20261210-40](packages/IR-20261210-40.json) | pending_review | 0 карток, 5 текстів, 5 питань | Очікується |
+| [IR-20261211-41](packages/IR-20261211-41.json) | pending_review | 3 карток, 0 текстів, 0 питань | Очікується |
 
 Незмінні пакети, SHA джерел, SHA-256 файлів, predecessors і історія станів — [queue.json](queue.json).
 
