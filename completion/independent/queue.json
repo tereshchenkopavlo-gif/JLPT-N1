@@ -1661,6 +1661,35 @@
         }
       ],
       "notes": "Five current C12 questions, one per text. Review is limited to the five full question objects and their fit with the source passages."
+    },
+    {
+      "package_id": "IR-20261211-41",
+      "path": "packages/IR-20261211-41.json",
+      "package_sha256": "0206481c3c08b60b28aba4a61d9f1e574b0a6dd5bb5da9df5b331a31b2787146",
+      "sources_sha256": "0d690831898cb7920a6cb6c831b86bcaa0ac38f2818546573634f063ce5728d7",
+      "source_commits": [
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": null,
+      "scope": {
+        "vocab_ids": [
+          1631,
+          2734,
+          3337
+        ],
+        "meaning_contexts": 0,
+        "readings": 0,
+        "reading_questions": 0
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-11"
+        }
+      ],
+      "notes": "Six Ukrainian example translations for three current cards. Japanese sentences are context."
     }
   ]
 }

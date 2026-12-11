@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261211-41",
+  "instructions": "Зістав кожен український переклад з японським реченням тієї самої позиції. Перевір, чи збережено значення цільового слова, логічні зв’язки й зміст речення та чи природно звучить український текст. Визначення й примітки слугують контекстом. Рецензуй лише поля review_scope. Поверни один JSON за return_template, зазначивши фактично перевірені поля та конкретну опору для кожного зауваження.",
+  "sources_sha256": "0d690831898cb7920a6cb6c831b86bcaa0ac38f2818546573634f063ce5728d7",
+  "scope": {
+    "vocab_ids": [
+      1631,
+      2734,
+      3337
+    ],
+    "meaning_contexts": 0,
+    "readings": 0,
+    "reading_questions": 0
+  },
+  "cases": [
+    {
+      "case_id": "v_1631",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+          "path": "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "相応",
+          "m": "つり合っていること。ふさわしいこと。",
+          "t": "відповідність становищу чи можливостям; доречність, співмірність",
+          "usage": "Іменник і な-прикметник; Nに相応する／相応した、年齢相応の行動. Відповідність рівню, можливостям чи становищу. Для точної числової еквівалентності звичайно 相当する; 相応 наголошує на доречності й співмірності.",
+          "examples": [
+            "責任ある立場には、それに相応する覚悟と行動が求められる。",
+            "収入に相応した生活を送ることが、家計を守る基本である。"
+          ],
+          "exampleTranslations": [
+            "Відповідальна посада вимагає відповідної рішучості та вчинків.",
+            "Жити відповідно до своїх доходів — основа ощадливого ведення сімейного бюджету."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_2734",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+          "path": "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "来る",
+          "m": "ここでは「きたる」。日付の前で、次に来るという意味を表す。「来るべき」は将来訪れるという意味。",
+          "t": "майбутній, наступний (перед датою); прийти, настати",
+          "usage": "Тут きたる, не звичайне くる. Перед датою 来る＋дата — «наступного», означальне слово в офіційних оголошеннях. 来るべき＋N — майбутній, той, що має настати. Не змішувати дві вимови у вправі.",
+          "examples": [
+            "来る三月一日に、新本社への移転記念式典が開催される。",
+            "来るべき社会の変化に備え、必要な改革について会議で話し合った。"
+          ],
+          "exampleTranslations": [
+            "Першого березня відбудеться церемонія з нагоди переїзду до нової головної будівлі.",
+            "На нараді обговорили необхідні реформи для підготовки до майбутніх суспільних змін."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_3337",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+          "path": "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "一切",
+          "m": "すべて。全部。(下に否定を伴って)まったく。",
+          "t": "усе, будь-що; (із запереченням) зовсім",
+          "usage": "一切＋заперечення — зовсім нічого; 費用の一切／一切負担する — усе повністю. Позитивне речення не треба штучно заперечувати.",
+          "examples": [
+            "当社は、この件に一切関与しておりません。",
+            "契約に関する費用は、一切こちらで負担いたします。"
+          ],
+          "exampleTranslations": [
+            "Наша компанія взагалі не причетна до цієї справи.",
+            "Усі витрати, пов’язані з договором, ми беремо на себе."
+          ]
+        }
+      }
+    }
+  ],
+  "return_template": {
+    "schema_version": 1,
+    "package_id": "IR-20261211-41",
+    "sources_sha256": "0d690831898cb7920a6cb6c831b86bcaa0ac38f2818546573634f063ce5728d7",
+    "reviewer": {
+      "system": "ChatGPT",
+      "session": "",
+      "reviewed_at": "",
+      "participated_in_authoring": false
+    },
+    "cases": [
+      {
+        "case_id": "v_1631",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.t",
+          "details.usage",
+          "details.examples",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_2734",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.t",
+          "details.usage",
+          "details.examples",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_3337",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.t",
+          "details.usage",
+          "details.examples",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      }
+    ],
+    "finding_format": {
+      "field_path": "",
+      "severity": "minor|major|critical",
+      "confidence": "high|medium|low",
+      "claim": "",
+      "evidence": "",
+      "sources": [],
+      "proposed_change": ""
+    },
+    "allowed_verdicts": [
+      "pass",
+      "issues",
+      "uncertain",
+      "not_reviewed"
+    ]
+  },
+  "review_scope": {
+    "v_1631": [
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ],
+    "v_2734": [
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ],
+    "v_3337": [
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ]
+  }
+}
