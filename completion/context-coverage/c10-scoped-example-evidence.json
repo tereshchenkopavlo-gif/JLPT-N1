@@ -1,0 +1,132 @@
+{
+  "sourceSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "matchingPublishedHtmlSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "example": {
+    "v:544": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#544",
+        "pairSha256": "cf3561957b0925ac444e7c68c9224d175edf91fed06255601613404bd8766f98",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#544",
+        "pairSha256": "7d74adb8ac25c6d3d33291abfd03cb37ffd2437b1bae5d10d967e0b617eaea3b",
+        "acceptance": "author"
+      }
+    ],
+    "v:550": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#550",
+        "pairSha256": "af3f2032e0f93d4038009d0868dc6db78758d822a2248992a6863465eb1a37be",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#550",
+        "pairSha256": "3476298b6b228463f1c8364e56dcc4ad731e3c0e21a22619ddf7328513abd5a1",
+        "acceptance": "author"
+      }
+    ],
+    "v:552": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#552",
+        "pairSha256": "6de4fcd8345f48072bac1f761d2addcba11bf74e1dc21355224649bd15f06c71",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#552",
+        "pairSha256": "b64706a750270861cc00b8fb404d647edfe96aedeb4d644e05744541949873d6",
+        "acceptance": "author"
+      }
+    ],
+    "v:557": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#557",
+        "pairSha256": "44e6e00d417bce2c7f98a120df0940d75af6a229654c2e6fcf020d1841c97717",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v185.html",
+        "snapshotGitBlob": "a255c6ae713fb4c5ef74ef55a4504ada07b53cf8",
+        "registry": "JLPT_N1_v185_audit.md; completion/v185-c10-review.tsv#557",
+        "pairSha256": "f3f4c1549785910caa06f2354ad3e0965558ca81d61d52db156f878f4c49d3a1",
+        "acceptance": "author"
+      }
+    ],
+    "v:588": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v186.html",
+        "snapshotGitBlob": "e1a9f85ea4bc80461c7684fb06c7e933c5bb6f21",
+        "registry": "JLPT_N1_v186_audit.md; completion/v186-c10-review.tsv#588",
+        "pairSha256": "83a5ad98d16fa1a6d7ad2aaa4aaeda1e28d67f040eaa2d519292df4d917c1172",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v186.html",
+        "snapshotGitBlob": "e1a9f85ea4bc80461c7684fb06c7e933c5bb6f21",
+        "registry": "JLPT_N1_v186_audit.md; completion/v186-c10-review.tsv#588",
+        "pairSha256": "fa95e8da0e030a3871a588d39de444f85e1c920035e7d08980992b381dc82ca9",
+        "acceptance": "author"
+      }
+    ],
+    "v:599": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v186.html",
+        "snapshotGitBlob": "e1a9f85ea4bc80461c7684fb06c7e933c5bb6f21",
+        "registry": "JLPT_N1_v186_audit.md; completion/v186-c10-review.tsv#599",
+        "pairSha256": "b919ca812e509089e8358588370758382afc2210dd498830ef125fd3c1a578b7",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v186.html",
+        "snapshotGitBlob": "e1a9f85ea4bc80461c7684fb06c7e933c5bb6f21",
+        "registry": "JLPT_N1_v186_audit.md; completion/v186-c10-review.tsv#599",
+        "pairSha256": "c9a27f92a8d75637f82c06a734a58b7dab7f738d7fd7481538ffbee34367cfd6",
+        "acceptance": "author"
+      }
+    ],
+    "v:663": [
+      {
+        "index": 0,
+        "snapshot": "JLPT_N1_ukrainian_reading_v187.html",
+        "snapshotGitBlob": "cfa5fc16ea106c861f452a8d68229842e6c3d2b2",
+        "registry": "JLPT_N1_v187_audit.md; completion/v187-c10-review.tsv#663",
+        "pairSha256": "2018ee1e6bfe18be45358942443d1bcd1e5a5890d2aabf9b7c0368465a258250",
+        "acceptance": "author"
+      },
+      {
+        "index": 1,
+        "snapshot": "JLPT_N1_ukrainian_reading_v187.html",
+        "snapshotGitBlob": "cfa5fc16ea106c861f452a8d68229842e6c3d2b2",
+        "registry": "JLPT_N1_v187_audit.md; completion/v187-c10-review.tsv#663",
+        "pairSha256": "6a99ca5a37240bd20d82e00853d645566c355d630c953eae607141b6bab41c8a",
+        "acceptance": "author"
+      }
+    ]
+  }
+}
