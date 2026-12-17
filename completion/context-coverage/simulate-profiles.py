@@ -1,6 +1,6 @@
 """Offline evaluation of confirmed links and exact-match fallback evidence.
 
-Usage: simulate-profiles.py eligible-index.json candidate-fallback.json [--exclude-texts ids.json]
+Usage: simulate-profiles.py eligible-index.json candidate-fallback.json [--exclude-texts ids.json] [--session-prereading]
 The index must already exclude deferred cards and include validated links.
 """
 import argparse
@@ -13,6 +13,8 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('index', type=Path)
 parser.add_argument('fallback', type=Path)
 parser.add_argument('--exclude-texts', type=Path, help='JSON array of text IDs to omit from selection')
+parser.add_argument('--session-prereading', action='store_true',
+                    help='include a histogram of eligible texts with pre-reading material per session')
 args = parser.parse_args()
 index = json.loads(args.index.read_text())
 fallback = json.loads(args.fallback.read_text())
@@ -39,6 +41,7 @@ def order(seed, ids):
 
 def simulate(name, mastery, history_size):
     totals, gap_ids, density = Counter(), Counter(), Counter()
+    session_prereading = Counter()
     opportunities = 0
     for i in range(120):
         seed = f'profiles-v1/{i}'
@@ -74,14 +77,21 @@ def simulate(name, mastery, history_size):
             totals[medium] += 1
             if medium == 'gap':
                 gap_ids[card] += 1
+        texts_with_prereading = 0
         for ids in available.values():
             pending = ids - known
+            texts_with_prereading += bool(pending)
             density[f"v{sum(c.startswith('v:') for c in pending)}/g{sum(c.startswith('g:') for c in pending)}"] += 1
+
+        session_prereading[texts_with_prereading] += 1
 
     assert sum(totals[k] for k in ('adapted_text', 'exercise', 'example', 'micro', 'gap')) == 1200
     assert sum(density.values()) == opportunities
-    return dict(profile=name, mastery=mastery, excluded_prior_texts=history_size,
-                study=dict(totals), gaps=dict(sorted(gap_ids.items())), prereading=dict(sorted(density.items())))
+    result = dict(profile=name, mastery=mastery, excluded_prior_texts=history_size,
+                  study=dict(totals), gaps=dict(sorted(gap_ids.items())), prereading=dict(sorted(density.items())))
+    if args.session_prereading:
+        result['session_prereading'] = dict(sorted(session_prereading.items()))
+    return result
 
 
 print(json.dumps({'sourceSha256': index['sourceSha256'], 'results': [
