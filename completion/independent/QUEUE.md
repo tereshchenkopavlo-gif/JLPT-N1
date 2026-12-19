@@ -45,7 +45,7 @@
 | [IR-20261210-39](packages/IR-20261210-39.json) | review_received | 0 карток, 2 текстів, 4 питань | [JSON](reviews/IR-20261210-39-8603fb1b9036ea09.json) |
 | [IR-20261210-40](packages/IR-20261210-40.json) | pending_review | 0 карток, 5 текстів, 5 питань | Очікується |
 | [IR-20261211-41](packages/IR-20261211-41.json) | pending_review | 3 карток, 0 текстів, 0 питань | Очікується |
-| [IR-20261219-42](packages/IR-20261219-42.json) | pending_review | 0 карток, 2 тексти, 3 питання | — |
+| [IR-20261219-42](packages/IR-20261219-42.json) | pending_review | 0 карток, 2 текстів, 3 питань | Очікується |
 
 Незмінні пакети, SHA джерел, SHA-256 файлів, predecessors і історія станів — [queue.json](queue.json).
 
