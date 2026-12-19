@@ -1700,6 +1700,32 @@
         }
       ],
       "notes": "Six Ukrainian example translations for three current cards. Japanese sentences are context."
+    },
+    {
+      "package_id": "IR-20261219-42",
+      "path": "packages/IR-20261219-42.json",
+      "package_sha256": "054ced1825b3ac32e7ccd9047e5286e567de8ad441be5d0d845d6babeb8363e6",
+      "sources_sha256": "2d8c358bd8f9e21dcaf29a4059cfae8ba38bd1e22b7c436adb5e4144fc4f389f",
+      "source_commits": [
+        "a6ab28875498d23e6f60d3f99e560fe1a3321c3a",
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261210-39",
+      "scope": {
+        "vocab_ids": [],
+        "meaning_contexts": 0,
+        "readings": 2,
+        "reading_questions": 3
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-19"
+        }
+      ],
+      "notes": "Three C12 reading questions on two texts. Full question objects are in scope. Other questions and passage fields are context."
     }
   ]
 }
