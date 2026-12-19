@@ -1648,7 +1648,7 @@
       "source_commits": [
         "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
       ],
-      "status": "pending_review",
+      "status": "review_received",
       "predecessor": "IR-20261121-03",
       "predecessors": [
         "IR-20261121-03",
@@ -1663,11 +1663,21 @@
         "readings": 5,
         "reading_questions": 5
       },
-      "reviews": [],
+      "reviews": [
+        {
+          "path": "reviews/IR-20261210-40-e4d790295584387d.json",
+          "sha256": "e4d790295584387d82ffde838b62e3d4e4eba3bb7c553941c65bc9d98535e5a2"
+        }
+      ],
       "history": [
         {
           "status": "pending_review",
           "date": "2026-12-10"
+        },
+        {
+          "status": "review_received",
+          "date": "2026-12-19",
+          "review": "reviews/IR-20261210-40-e4d790295584387d.json"
         }
       ],
       "notes": "Five current C12 questions, one per text. Review is limited to the five full question objects and their fit with the source passages."
