@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "case_id": "m-c12-20261119-01",
+      "checked_fields": [
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain"
+      ],
+      "findings": [
+        {
+          "claim": "Пояснення правильно відкидає хибні відповіді, але не називає відтінок 始末だ, про який запитує завдання.",
+          "confidence": "high",
+          "evidence": "Після збою дійшло до тимчасового виведення глядачів. 始末だ підкреслює небажаний підсумок, а не просто послідовність подій.",
+          "field_path": "questions[1].explain",
+          "proposed_change": "«始末だった» тут означає «дійшло до того, що…» й підкреслює небажаний наслідок: коли освітлення згасло, глядачів довелося тимчасово вивести. Це не було запланованою дією, і вихід глядачів не спричинив збою.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/5b3bf0ddc70fe69db9bb0b06235d5a1248d43d0c/completion/independent/packages/IR-20261210-39.json",
+            "https://kotobank.jp/word/%E5%A7%8B%E6%9C%AB-523696"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[0].prompt",
+        "questions[0].evidence",
+        "questions[1].prompt",
+        "questions[1].evidence"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "m-c12-20261119-02",
+      "checked_fields": [
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain"
+      ],
+      "findings": [
+        {
+          "claim": "Хибні варіанти про нагороди, обов’язкову участь та прибирання лише у верхів’ї надто віддалені від причини зміни обліку. Правильний ключ єдиний, але його можна знайти поверховим зіставленням.",
+          "confidence": "high",
+          "evidence": "Учасник бачить, що сміття знову з’являється в тих самих місцях; пропонує записати його види та місця знахідок. Погода і верхів’я з’являються лише як пізніший результат.",
+          "field_path": "questions[0].choices",
+          "proposed_change": "Залишити варіант 2. Для решти: 1) 集めたごみの量と清掃にかかる時間の関係を調べるため。 3) ごみが多い場所から順に清掃できるようにするため。 4) 雨の翌日に清掃を集中させるため。",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/5b3bf0ddc70fe69db9bb0b06235d5a1248d43d0c/completion/independent/packages/IR-20261210-39.json"
+          ]
+        },
+        {
+          "claim": "Цитата пояснює, чому обліку кількості замало, але сам пошук причини повторення простіше зрозуміти, якщо вказати попереднє речення. Після заміни альтернатив старий перелік заперечень також застаріє.",
+          "confidence": "high",
+          "evidence": "何度片付けても、同じ場所にごみがたまる → 量を比べるだけでは、原因は見えてこない → позначають види й місця знахідок.",
+          "field_path": "questions[0].explain",
+          "proposed_change": "Сміття накопичувалося в тих самих місцях після кожного прибирання. Облік самої кількості не пояснював, чому це відбувалося, тому учасники додали до записів вид і місце знахідки. Зв’язок із дощем помітили вже згодом.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/5b3bf0ddc70fe69db9bb0b06235d5a1248d43d0c/completion/independent/packages/IR-20261210-39.json"
+          ]
+        },
+        {
+          "claim": "Правильний варіант передає причинний зв’язок, але не передає переконаності в неминучості зміни. Це ключовий відтінок конструкції, про яку запитано.",
+          "confidence": "high",
+          "evidence": "Підмет 小さな発見の積み重ね не має власної волі. 変えずにはおかない описує впевненість керівника в наслідку, а не примус з його боку.",
+          "field_path": "questions[1].choices[3]",
+          "proposed_change": "発見を重ねるうちに、住民の川との関わり方は必ず変わっていく。 Залишити ключ 3 (нульова індексація).",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/5b3bf0ddc70fe69db9bb0b06235d5a1248d43d0c/completion/independent/packages/IR-20261210-39.json",
+            "https://www.mie-u.ac.jp/international/news/item/%E7%B4%80%E8%A6%8110%E5%8F%B7.pdf#page=66"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[0].prompt",
+        "questions[0].evidence",
+        "questions[1].prompt",
+        "questions[1].evidence"
+      ],
+      "verdict": "issues"
+    }
+  ],
+  "package_id": "IR-20261210-39",
+  "reviewer": {
+    "participated_in_authoring": false,
+    "reviewed_at": "2026-12-19T01:06:21Z",
+    "session": "heartbeat-separate-review-20261219T010411Z",
+    "system": "ChatGPT"
+  },
+  "schema_version": 1,
+  "sources_sha256": "81a60deee1ddf30c8d09923b717e808a233e7e1521dd5ec570bfc1a417c3f259"
+}
