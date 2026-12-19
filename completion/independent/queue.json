@@ -1736,6 +1736,32 @@
         }
       ],
       "notes": "Three C12 reading questions on two texts. Full question objects are in scope. Other questions and passage fields are context."
+    },
+    {
+      "package_id": "IR-20261220-43",
+      "path": "packages/IR-20261220-43.json",
+      "package_sha256": "359ce38de492490691f650a2c5d4ff69894448286a80b33c7a5b853c52d8ec11",
+      "sources_sha256": "2e3cb72ac154ec0e14bc364dd6bb4275b70215c98252f282b7a6d2cbc895639f",
+      "source_commits": [
+        "c9c588a2ee61f815c7f2e4e8cf458a4e7892438d",
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261210-40",
+      "scope": {
+        "vocab_ids": [],
+        "meaning_contexts": 0,
+        "readings": 5,
+        "reading_questions": 5
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-20"
+        }
+      ],
+      "notes": "Five full C12 question objects. Remaining fields are passage context."
     }
   ]
 }
