@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "case_id": "m-c12-20261120-04",
+      "checked_fields": [
+        "questions[0].prompt",
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[0].evidence"
+      ],
+      "findings": [
+        {
+          "claim": "Два слабкі хибні варіанти.",
+          "confidence": "high",
+          "evidence": "Відсутність цінності й повна заборона явно суперечать тексту.",
+          "field_path": "questions[0].choices",
+          "proposed_change": "Залишити ключ [1]. Варіант [2]: 差出人の名前を伏せれば、そのほかの記述はそのまま公開できると伝えること。 Варіант [3]: 資料の歴史的な価値を保つため、公開の範囲は展示開始後に見直すよう求めること。",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        },
+        {
+          "claim": "Бракує зв’язку між видаленням і копіями.",
+          "confidence": "high",
+          "evidence": "Збережені відвідувачами копії не відкличеш, навіть якщо прибрати оригінал.",
+          "field_path": "questions[0].explain",
+          "proposed_change": "Прибрати матеріал із сайту можна, але відвідувачі вже могли зберегти копії. Тому директор закликає перевірити до публікації, які відомості можна показати. Це не заборона оприлюднювати історичні матеріали.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[1].prompt",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain",
+        "questions[1].evidence"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "m-c12-20261121-05",
+      "checked_fields": [
+        "questions[1].prompt",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain",
+        "questions[1].evidence"
+      ],
+      "findings": [
+        {
+          "claim": "の後で звучить як питання про порядок, не поступку.",
+          "confidence": "medium",
+          "evidence": "試せないまでも вводить обмеження, за якого все ж провели пробу.",
+          "field_path": "questions[1].prompt",
+          "proposed_change": "すべての作業を試せない中で、担当者は手引きの使いやすさをどのように確かめたか。",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        },
+        {
+          "claim": "Запитання формально підказує ключ.",
+          "confidence": "high",
+          "evidence": "Лише ключ перефразовує 試せないまでも як 全ては試せなくても.",
+          "field_path": "questions[1].choices",
+          "proposed_change": "Залишити ключ [3]. Приклад повного набору: [0] よく使う装置を選び、担当者が表示番号から説明を探した。 [1] 質問の多い作業を選び、担当者が本文の記述に誤りがないか調べた。 [2] 作業の種類ごとに新人から質問を集め、索引を使って答えを示した。 [3] 質問の多い三つの作業を選び、新人が手引きだけで進める様子を見た。",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        },
+        {
+          "claim": "Бракує способу перевірки.",
+          "confidence": "medium",
+          "evidence": "Новачки працювали лише з інструкцією; їхні труднощі допомогли уточнити покажчик.",
+          "field_path": "questions[1].explain",
+          "proposed_change": "Для проби обрали три види робіт, про які часто запитували. Новачки користувалися лише інструкцією. Укладач подивився, де вони вагалися, й уточнив формулювання покажчика.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[0].prompt",
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[0].evidence"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "m-c12-20261121-06",
+      "checked_fields": [
+        "questions[0].prompt",
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[0].evidence"
+      ],
+      "findings": [
+        {
+          "claim": "Два варіанти надто далекі від мети.",
+          "confidence": "medium",
+          "evidence": "Самі успіхи й доступ тільки керівнику не пояснюють обидві зміни.",
+          "field_path": "questions[0].choices",
+          "proposed_change": "Залишити ключ [0] і [1]. Ближчі варіанти: [2] 口頭で伝えてきた問題を共有し、次の公演で誰に確認すべきか分かるようにすること。 [3] 記録を読む支配人が準備の遅れを早めに把握し、担当者の配置を変えられるようにすること。 За заміни синхронізувати пояснення.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        },
+        {
+          "claim": "Цитата охоплює лише спосіб запису.",
+          "confidence": "high",
+          "evidence": "Наступне речення підтверджує окреме зберігання.",
+          "field_path": "questions[0].evidence",
+          "proposed_change": "Розширити дослівну опору до «誰が悪かったかではなく、当時どんな情報があり、何を判断できなかったかを書くようにした。個人の評価に使う書類とは、保存先も分けた。». У поясненні пов’язати обидві зміни з побоюванням новачка.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[1].prompt",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain",
+        "questions[1].evidence"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "m-c12-20261121-09",
+      "checked_fields": [
+        "questions[0].prompt",
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[0].evidence"
+      ],
+      "findings": [
+        {
+          "claim": "Ключ виділяється довжиною; альтернативи слабкі.",
+          "confidence": "high",
+          "evidence": "39 знаків проти 25–32; перенесення парку й вивчення всіх шляхів вигадані.",
+          "field_path": "questions[0].choices",
+          "proposed_change": "Залишити ключ [0]. Можливі паралельні варіанти: [0] 地図で場所を知っていても、日々の行動にどう生かせるかまでは分かっていなかったこと。 [1] 遠回りで見つけた道の方が、駅から部屋まで早く帰れること。 [2] 川沿いを毎日の帰り道にすれば、町の様子がよく分かること。 [3] 地図で見つけた場所を一つずつ訪ねることが、町に慣れる近道になること。 За заміни синхронізувати заперечення в поясненні.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[1].prompt",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain",
+        "questions[1].evidence"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "m-c12-20261121-12",
+      "checked_fields": [
+        "questions[1].prompt",
+        "questions[1].choices",
+        "questions[1].answer",
+        "questions[1].explain",
+        "questions[1].evidence"
+      ],
+      "findings": [
+        {
+          "claim": "Ключ має іншу форму закінчення.",
+          "confidence": "high",
+          "evidence": "Лише ключ закінчується на きっかけ, як у тексті; решта на もの.",
+          "field_path": "questions[1].choices",
+          "proposed_change": "Залишити ключ [3] і три чинні альтернативи; ключ привести до спільної форми: 世話をすることと、手を出しすぎずに待つことのバランスを考えさせるもの。",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/6faf1db76a66f65b41bc79102616abef97ce068e/completion/independent/packages/IR-20261210-40.json"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "id",
+        "title",
+        "ja",
+        "uk",
+        "questions[0].prompt",
+        "questions[0].choices",
+        "questions[0].answer",
+        "questions[0].explain",
+        "questions[0].evidence"
+      ],
+      "verdict": "issues"
+    }
+  ],
+  "package_id": "IR-20261210-40",
+  "reviewer": {
+    "participated_in_authoring": false,
+    "reviewed_at": "2026-12-19T13:06:32Z",
+    "session": "heartbeat-separate-review-20261219T130412Z",
+    "system": "ChatGPT"
+  },
+  "schema_version": 1,
+  "sources_sha256": "71733379fc522e52c2f824b91416a043c2d4166e8bd47a5301f8817f905a4121"
+}
