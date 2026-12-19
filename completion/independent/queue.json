@@ -1613,7 +1613,7 @@
       "source_commits": [
         "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
       ],
-      "status": "pending_review",
+      "status": "review_received",
       "predecessor": "IR-20261120-02",
       "scope": {
         "vocab_ids": [],
@@ -1621,11 +1621,21 @@
         "readings": 2,
         "reading_questions": 4
       },
-      "reviews": [],
+      "reviews": [
+        {
+          "path": "reviews/IR-20261210-39-8603fb1b9036ea09.json",
+          "sha256": "8603fb1b9036ea09ca6d9e7f72373b72818364b2d4fcee6096baafda31139a57"
+        }
+      ],
       "history": [
         {
           "status": "pending_review",
           "date": "2026-12-10"
+        },
+        {
+          "status": "review_received",
+          "date": "2026-12-19",
+          "review": "reviews/IR-20261210-39-8603fb1b9036ea09.json"
         }
       ],
       "notes": "Four current C12 questions on two texts. Scope is answer choices, key in context, and explanations."
