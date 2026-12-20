@@ -1690,7 +1690,7 @@
       "source_commits": [
         "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
       ],
-      "status": "pending_review",
+      "status": "review_received",
       "predecessor": null,
       "scope": {
         "vocab_ids": [
@@ -1702,11 +1702,21 @@
         "readings": 0,
         "reading_questions": 0
       },
-      "reviews": [],
+      "reviews": [
+        {
+          "path": "reviews/IR-20261211-41-4d637c2cb5a86a0f.json",
+          "sha256": "4d637c2cb5a86a0fb76281cab20914080fb4084425206b031c2b6612c4287a24"
+        }
+      ],
       "history": [
         {
           "status": "pending_review",
           "date": "2026-12-11"
+        },
+        {
+          "status": "review_received",
+          "date": "2026-12-20",
+          "review": "reviews/IR-20261211-41-4d637c2cb5a86a0f.json"
         }
       ],
       "notes": "Six Ukrainian example translations for three current cards. Japanese sentences are context."
