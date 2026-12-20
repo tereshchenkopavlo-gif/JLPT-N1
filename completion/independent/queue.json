@@ -1772,6 +1772,35 @@
         }
       ],
       "notes": "Five full C12 question objects. Remaining fields are passage context."
+    },
+    {
+      "package_id": "IR-20261220-44",
+      "path": "packages/IR-20261220-44.json",
+      "package_sha256": "ded02857fbed1a59b853c5769b3204097c3428f8d2dad723cb2bda5ec9dab9d9",
+      "sources_sha256": "e49857559909e5413ca9d08ee6ec28ccdf31c2e0794661da55c2a4b9b40b82c0",
+      "source_commits": [
+        "bd36b3a6f3dd0a6d5320e4d33a697329a124b90b",
+        "cc3266ebfe48423fe90caaa0420c4d9e6432b87a"
+      ],
+      "status": "pending_review",
+      "predecessor": "IR-20261211-41",
+      "scope": {
+        "vocab_ids": [
+          1631,
+          2734
+        ],
+        "meaning_contexts": 0,
+        "readings": 0,
+        "reading_questions": 0
+      },
+      "reviews": [],
+      "history": [
+        {
+          "status": "pending_review",
+          "date": "2026-12-20"
+        }
+      ],
+      "notes": "Three Ukrainian example translations for two cards. Japanese examples and remaining fields are context."
     }
   ]
 }

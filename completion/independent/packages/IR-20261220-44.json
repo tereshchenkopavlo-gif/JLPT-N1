@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "package_id": "IR-20261220-44",
+  "instructions": "Зістав кожен український переклад з японським реченням тієї самої позиції. Перевір, чи збережено значення цільового слова, логічні зв’язки й зміст речення та чи природно звучить український текст. Визначення й примітки слугують контекстом. Рецензуй лише поля review_scope. Поверни один JSON за return_template, зазначивши фактично перевірені поля та конкретну опору для кожного зауваження.",
+  "sources_sha256": "e49857559909e5413ca9d08ee6ec28ccdf31c2e0794661da55c2a4b9b40b82c0",
+  "scope": {
+    "vocab_ids": [
+      1631,
+      2734
+    ],
+    "meaning_contexts": 0,
+    "readings": 0,
+    "reading_questions": 0
+  },
+  "cases": [
+    {
+      "case_id": "v_1631",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+          "path": "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html"
+        },
+        {
+          "commit": "bd36b3a6f3dd0a6d5320e4d33a697329a124b90b",
+          "path": "completion/context-coverage/ir41-example-translation-revisions-draft.json"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "相応",
+          "m": "つり合っていること。ふさわしいこと。",
+          "t": "відповідність становищу чи можливостям; доречність, співмірність",
+          "usage": "Іменник і な-прикметник; Nに相応する／相応した、年齢相応の行動. Відповідність рівню, можливостям чи становищу. Для точної числової еквівалентності звичайно 相当する; 相応 наголошує на доречності й співмірності.",
+          "examples": [
+            "責任ある立場には、それに相応する覚悟と行動が求められる。",
+            "収入に相応した生活を送ることが、家計を守る基本である。"
+          ],
+          "exampleTranslations": [
+            "Від людини на відповідальній посаді очікують рішучості й дій, співмірних із відповідальністю, яку вона несе.",
+            "Жити за доходами — основа збереження сімейного бюджету."
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "v_2734",
+      "kind": "vocab",
+      "sources": [
+        {
+          "commit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+          "path": "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html"
+        },
+        {
+          "commit": "bd36b3a6f3dd0a6d5320e4d33a697329a124b90b",
+          "path": "completion/context-coverage/ir41-example-translation-revisions-draft.json"
+        }
+      ],
+      "fields": {
+        "details": {
+          "w": "来る",
+          "m": "ここでは「きたる」。日付の前で、次に来るという意味を表す。「来るべき」は将来訪れるという意味。",
+          "t": "майбутній, наступний (перед датою); прийти, настати",
+          "usage": "Тут きたる, не звичайне くる. Перед датою 来る＋дата — «наступного», означальне слово в офіційних оголошеннях. 来るべき＋N — майбутній, той, що має настати. Не змішувати дві вимови у вправі.",
+          "examples": [
+            "来る三月一日に、新本社への移転記念式典が開催される。",
+            "来るべき社会の変化に備え、必要な改革について会議で話し合った。"
+          ],
+          "exampleTranslations": [
+            "1 березня відбудеться церемонія з нагоди переїзду до нового головного офісу.",
+            "На нараді обговорили необхідні реформи для підготовки до майбутніх суспільних змін."
+          ]
+        }
+      }
+    }
+  ],
+  "return_template": {
+    "schema_version": 1,
+    "package_id": "IR-20261220-44",
+    "sources_sha256": "e49857559909e5413ca9d08ee6ec28ccdf31c2e0794661da55c2a4b9b40b82c0",
+    "reviewer": {
+      "system": "ChatGPT",
+      "session": "",
+      "reviewed_at": "",
+      "participated_in_authoring": false
+    },
+    "cases": [
+      {
+        "case_id": "v_1631",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.t",
+          "details.usage",
+          "details.examples",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      },
+      {
+        "case_id": "v_2734",
+        "checked_fields": [],
+        "unchecked_fields": [
+          "details.w",
+          "details.m",
+          "details.t",
+          "details.usage",
+          "details.examples",
+          "details.exampleTranslations[0]",
+          "details.exampleTranslations[1]"
+        ],
+        "verdict": "not_reviewed",
+        "findings": []
+      }
+    ],
+    "finding_format": {
+      "field_path": "",
+      "severity": "minor|major|critical",
+      "confidence": "high|medium|low",
+      "claim": "",
+      "evidence": "",
+      "sources": [],
+      "proposed_change": ""
+    },
+    "allowed_verdicts": [
+      "pass",
+      "issues",
+      "uncertain",
+      "not_reviewed"
+    ]
+  },
+  "review_scope": {
+    "v_1631": [
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]"
+    ],
+    "v_2734": [
+      "details.exampleTranslations[0]"
+    ]
+  }
+}
