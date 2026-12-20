@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "case_id": "v_1631",
+      "checked_fields": [
+        "details.exampleTranslations[0]",
+        "details.exampleTranslations[1]"
+      ],
+      "findings": [
+        {
+          "claim": "Переклад зрозумілий, але не показує прямо, чому саме мають відповідати рішучість і дії. Для прикладу на 相応 цей зв’язок варто відновити.",
+          "confidence": "high",
+          "evidence": "それに в それに相応する відсилає до 責任ある立場; означення стосується і 覚悟, і 行動.",
+          "field_path": "details.exampleTranslations[0]",
+          "proposed_change": "Від людини на відповідальній посаді очікують рішучості й дій, співмірних із її відповідальністю.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/26905d5702c34b3f33f6ef8dfef57880849ea157/completion/independent/packages/IR-20261211-41.json",
+            "https://kotobank.jp/word/%E7%9B%B8%E5%BF%9C-89139"
+          ]
+        },
+        {
+          "claim": "«Ощадливого ведення» вводить окрему ідею економності. Джерело говорить про збереження сімейного бюджету завдяки життю відповідно до доходів.",
+          "confidence": "high",
+          "evidence": "収入に相応した生活 уже задає життя за доходами, а 家計を守る називає мету — берегти сімейний бюджет.",
+          "field_path": "details.exampleTranslations[1]",
+          "proposed_change": "Жити відповідно до своїх доходів — основа збереження сімейного бюджету.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/26905d5702c34b3f33f6ef8dfef57880849ea157/completion/independent/packages/IR-20261211-41.json",
+            "https://kotobank.jp/word/%E5%AE%B6%E8%A8%88-43900",
+            "https://kotobank.jp/word/%E5%AE%88%E3%82%8B-635628"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.t",
+        "details.usage",
+        "details.examples"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "v_2734",
+      "checked_fields": [
+        "details.exampleTranslations[0]",
+        "details.exampleTranslations[1]"
+      ],
+      "findings": [
+        {
+          "claim": "«Головна будівля» не передає, що йдеться про головний офіс компанії. Майбутність дати вже зрозуміла з «відбудеться»; додавати рік не потрібно.",
+          "confidence": "high",
+          "evidence": "新本社 — новий головний офіс, а не просто основна будівля; 来る三月一日 вказує на найближче 1 березня без зазначення року.",
+          "field_path": "details.exampleTranslations[0]",
+          "proposed_change": "1 березня відбудеться церемонія з нагоди переїзду до нового головного офісу.",
+          "severity": "minor",
+          "sources": [
+            "https://github.com/tereshchenkopavlo-gif/JLPT-N1/blob/26905d5702c34b3f33f6ef8dfef57880849ea157/completion/independent/packages/IR-20261211-41.json",
+            "https://kotobank.jp/word/%E6%9C%AC%E7%A4%BE-632183",
+            "https://kotobank.jp/word/%E6%9D%A5%E3%82%8B-474513"
+          ]
+        }
+      ],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.t",
+        "details.usage",
+        "details.examples"
+      ],
+      "verdict": "issues"
+    },
+    {
+      "case_id": "v_3337",
+      "checked_fields": [
+        "details.exampleTranslations[0]",
+        "details.exampleTranslations[1]"
+      ],
+      "findings": [],
+      "unchecked_fields": [
+        "details.w",
+        "details.m",
+        "details.t",
+        "details.usage",
+        "details.examples"
+      ],
+      "verdict": "pass"
+    }
+  ],
+  "package_id": "IR-20261211-41",
+  "reviewer": {
+    "participated_in_authoring": false,
+    "reviewed_at": "2026-12-20T00:58:56Z",
+    "session": "heartbeat-separate-review-20261220T005705Z",
+    "system": "ChatGPT"
+  },
+  "schema_version": 1,
+  "sources_sha256": "0d690831898cb7920a6cb6c831b86bcaa0ac38f2818546573634f063ce5728d7"
+}
