@@ -1,0 +1,1304 @@
+{
+  "schemaVersion": 1,
+  "status": "author_evidence_crosswalk",
+  "publishedHtmlSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "c16HtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "registerSha256": "2c4ff9885bee2838ba4d23a4b00a056f51bdc31609df87b247971eb3af1c8b9a",
+  "rows": [
+    {
+      "index": 0,
+      "labels": [
+        "〜ようが",
+        "〜ようが～まいが"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "02783d947c6d869494dc3ed4cf9cc9c4614e015cf981d9e550d5f40e472446f9",
+      "currentPairSha256": "02783d947c6d869494dc3ed4cf9cc9c4614e015cf981d9e550d5f40e472446f9",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 1,
+      "labels": [
+        "〜とはいえ",
+        "〜といえども"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "5ca2d894b0e63c67770cc41db6b5bb5828d8b90c7427936c2b1037623ea42bd0",
+      "currentPairSha256": "5ca2d894b0e63c67770cc41db6b5bb5828d8b90c7427936c2b1037623ea42bd0",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 2,
+      "labels": [
+        "〜たところで",
+        "〜ばそれまで"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "4a59f405b365c348940bd22f3bd81120fc91e9ebf6b623703f0b939f07b98471",
+      "currentPairSha256": "4a59f405b365c348940bd22f3bd81120fc91e9ebf6b623703f0b939f07b98471",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 3,
+      "labels": [
+        "〜を限りに",
+        "〜をもって①"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "dfa230a9cd272e61c0462abebbe747243fe42a93f24529ba80ba1d590bf4629f",
+      "currentPairSha256": "dfa230a9cd272e61c0462abebbe747243fe42a93f24529ba80ba1d590bf4629f",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 4,
+      "labels": [
+        "〜に至っては",
+        "～ときたら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "9267caf12f0410f763e10664ccd66444895151f4080eae34664908fc77ef523d",
+      "currentPairSha256": "9267caf12f0410f763e10664ccd66444895151f4080eae34664908fc77ef523d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 5,
+      "labels": [
+        "〜べく",
+        "〜んがため"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "60989f4db5d7fb12db019f376cad91e95622d68d87fe8647b1ccd3a524996e54",
+      "currentPairSha256": "60989f4db5d7fb12db019f376cad91e95622d68d87fe8647b1ccd3a524996e54",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 6,
+      "labels": [
+        "〜べからず",
+        "〜あるまじき"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "c7a9262b9984da6b135c382eac6cf33d259c84450988499c1a97ea82a4ee0c80",
+      "currentPairSha256": "c7a9262b9984da6b135c382eac6cf33d259c84450988499c1a97ea82a4ee0c80",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 7,
+      "labels": [
+        "〜や否や",
+        "〜が早いか"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "42eb9eab2c1986291415b34d0b4dc16cb2174714fb8f3e4d67331984ee827c75",
+      "currentPairSha256": "42eb9eab2c1986291415b34d0b4dc16cb2174714fb8f3e4d67331984ee827c75",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 8,
+      "labels": [
+        "〜ならまだしも",
+        "〜ならいざしらず"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "efa88b33d4c2e9151c411727a422958d98508ab84aa022b382e096b01e92c208",
+      "currentPairSha256": "efa88b33d4c2e9151c411727a422958d98508ab84aa022b382e096b01e92c208",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 9,
+      "labels": [
+        "〜や否や",
+        "～なり"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "dbbcc476a04cfcbaae1e84cf51c31d933e41c68611ab51b4b7ccdaf2538e9d44",
+      "currentPairSha256": "dbbcc476a04cfcbaae1e84cf51c31d933e41c68611ab51b4b7ccdaf2538e9d44",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 10,
+      "labels": [
+        "〜が早いか",
+        "～なり"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "7aec70fb6ccfc43a66ae6302c6baabda331938893da60d2008c807cf691f2b17",
+      "currentPairSha256": "7aec70fb6ccfc43a66ae6302c6baabda331938893da60d2008c807cf691f2b17",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 11,
+      "labels": [
+        "〜かたがた",
+        "〜がてら"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "ec486eb02ffb282ed66a837ef70428dea3e426df77057b5daf7801dbedd9df52",
+      "currentPairSha256": "ec486eb02ffb282ed66a837ef70428dea3e426df77057b5daf7801dbedd9df52",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 12,
+      "labels": [
+        "〜なくして",
+        "〜ことなしに"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "d8350a554d15e730520c1f445efef3db85a810e9b67ef41c030e41cc1ad557fe",
+      "currentPairSha256": "d8350a554d15e730520c1f445efef3db85a810e9b67ef41c030e41cc1ad557fe",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 13,
+      "labels": [
+        "～をよそに",
+        "〜をものともせず"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "dfe70577cb5cfde24b417e25b2dcfa579109685079824a9f2345eb4563f5cbcb",
+      "currentPairSha256": "dfe70577cb5cfde24b417e25b2dcfa579109685079824a9f2345eb4563f5cbcb",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 14,
+      "labels": [
+        "〜までもない",
+        "〜にあたらない"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "e701f3101fc57f8f43150a17d5939d040a2376dbd5fa70b3e68ef02172982956",
+      "currentPairSha256": "e701f3101fc57f8f43150a17d5939d040a2376dbd5fa70b3e68ef02172982956",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 15,
+      "labels": [
+        "〜に即して",
+        "〜を踏まえて"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "5d182064e0d18edae6d2f6329c573081fb06c7ff224a78b29d0522656b0f6f02",
+      "currentPairSha256": "5d182064e0d18edae6d2f6329c573081fb06c7ff224a78b29d0522656b0f6f02",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 16,
+      "labels": [
+        "〜ずくめ",
+        "〜まみれ"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "4aab18993e5b375f4e8e068bb9badebbc51f873f04c8bc11504e537f1ad5f394",
+      "currentPairSha256": "4aab18993e5b375f4e8e068bb9badebbc51f873f04c8bc11504e537f1ad5f394",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 17,
+      "labels": [
+        "〜といい〜といい",
+        "〜といわず〜といわず"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "d737b014d4f9a46d0d8f81a139f90db897355e5ae5017b6a90480a55a39e080e",
+      "currentPairSha256": "d737b014d4f9a46d0d8f81a139f90db897355e5ae5017b6a90480a55a39e080e",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 18,
+      "labels": [
+        "〜ないでは（ずには）すまない",
+        "～ないでは（ずには）おかない"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "698dbbeaeed3b9a606c8f6b306911508d3237a6b64e7d52a445da219f21efb8f",
+      "currentPairSha256": "698dbbeaeed3b9a606c8f6b306911508d3237a6b64e7d52a445da219f21efb8f",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 19,
+      "labels": [
+        "〜にたえない①",
+        "〜にたえない②"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "e2ec70799f6b8cbd3154849c37ead0aa294edcfc78c08e20976a579461db4028",
+      "currentPairSha256": "e2ec70799f6b8cbd3154849c37ead0aa294edcfc78c08e20976a579461db4028",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 20,
+      "labels": [
+        "お / ご〜くださる",
+        "お / ご〜いただく"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "d92ad55fbca016a68b6f287a015c20db5bc0a252d2aaa8907b107e811460ac4c",
+      "currentPairSha256": "d92ad55fbca016a68b6f287a015c20db5bc0a252d2aaa8907b107e811460ac4c",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 21,
+      "labels": [
+        "〜ようによっては",
+        "〜いかんでは"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "c5053efd10375cdf05008a0f4c9c6dc8bfe4a7a4f09135ef6b9d63b476d4218f",
+      "currentPairSha256": "c5053efd10375cdf05008a0f4c9c6dc8bfe4a7a4f09135ef6b9d63b476d4218f",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 22,
+      "labels": [
+        "〜たが最後",
+        "～ようものなら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "3890c4989743a82c7e67446db916951063a6765f48a0c68b4cc44cafb121f19e",
+      "currentPairSha256": "3890c4989743a82c7e67446db916951063a6765f48a0c68b4cc44cafb121f19e",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 23,
+      "labels": [
+        "〜ないまでも",
+        "〜までもない"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "159213bac4644995f37b6fed5a686ec27ce759105d03db1362b215171bf9f0b9",
+      "currentPairSha256": "159213bac4644995f37b6fed5a686ec27ce759105d03db1362b215171bf9f0b9",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 24,
+      "labels": [
+        "〜とあれば",
+        "～とあっては"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "14f7593b26d6f6be8de5c59c2b5ce1bd8180a4e960ed5ddcbea125d34a4e6755",
+      "currentPairSha256": "14f7593b26d6f6be8de5c59c2b5ce1bd8180a4e960ed5ddcbea125d34a4e6755",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 25,
+      "labels": [
+        "〜たところで",
+        "〜にしたところで"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "6cac132339dcbca5cc0f4db31a21445dc11bc663367308c65bffae6ec60265d0",
+      "currentPairSha256": "6cac132339dcbca5cc0f4db31a21445dc11bc663367308c65bffae6ec60265d0",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 26,
+      "labels": [
+        "〜をもって①",
+        "〜をもって②"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "7fd24c7342ae44350debb4f5666cabb960df9f422cc1776ae1494d9c07a4000a",
+      "currentPairSha256": "7fd24c7342ae44350debb4f5666cabb960df9f422cc1776ae1494d9c07a4000a",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 27,
+      "labels": [
+        "〜ていただく",
+        "お / ご〜いただく"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "b43d1fb0c9fc12b3a0b8813a486f9899a15ea7f1fe52d28f1d60fe1beefef257",
+      "currentPairSha256": "b43d1fb0c9fc12b3a0b8813a486f9899a15ea7f1fe52d28f1d60fe1beefef257",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 28,
+      "labels": [
+        "〜極まりない",
+        "〜にもほどがある"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "ed1bd7444756221ffea315469a13bd184264eef1bf9567ae3f83338586a74cd1",
+      "currentPairSha256": "ed1bd7444756221ffea315469a13bd184264eef1bf9567ae3f83338586a74cd1",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 29,
+      "labels": [
+        "〜に越したことはない",
+        "〜てしかるべき"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "f17945f03698bdbf2855e07d14b11d9f97d8809abc864aac237511c9461d7622",
+      "currentPairSha256": "f17945f03698bdbf2855e07d14b11d9f97d8809abc864aac237511c9461d7622",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 30,
+      "labels": [
+        "〜ならまだしも",
+        "〜ではあるまいし"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "eac6331fa9586348c3c5354d975d04fb41e9cd644bf8c692e9b2ac9cabf9cc0d",
+      "currentPairSha256": "eac6331fa9586348c3c5354d975d04fb41e9cd644bf8c692e9b2ac9cabf9cc0d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 31,
+      "labels": [
+        "〜ばこそ",
+        "〜ゆえ"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "81e8fae42f78de8b951fd7c1e35253affbd6571fab0c7df016d7e9c2c72c8890",
+      "currentPairSha256": "81e8fae42f78de8b951fd7c1e35253affbd6571fab0c7df016d7e9c2c72c8890",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 32,
+      "labels": [
+        "〜ゆえ",
+        "〜こととて"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "a7aa3b71b4f460331046c1d11cb37d5db18c62f6edac861ec7ad6d799f414498",
+      "currentPairSha256": "a7aa3b71b4f460331046c1d11cb37d5db18c62f6edac861ec7ad6d799f414498",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 33,
+      "labels": [
+        "〜はおろか",
+        "～すら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "a1deef131bfa719d047405aef91c15381ede98f5f58680fe2e2004deb44ed264",
+      "currentPairSha256": "a1deef131bfa719d047405aef91c15381ede98f5f58680fe2e2004deb44ed264",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 34,
+      "labels": [
+        "〜もさることながら",
+        "〜にとどまらず"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "22f8821f038459f6abc39bdb04d0d5921a0f0476ae8ffcfbf7bdd43fcf6aa6c1",
+      "currentPairSha256": "22f8821f038459f6abc39bdb04d0d5921a0f0476ae8ffcfbf7bdd43fcf6aa6c1",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 35,
+      "labels": [
+        "〜ならではの",
+        "〜をおいて他にはない"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "9cd7b0b617147253f4bee4f2d3942f4b5e6c0b34f9a8cc64d3be9b744c8dfa95",
+      "currentPairSha256": "9cd7b0b617147253f4bee4f2d3942f4b5e6c0b34f9a8cc64d3be9b744c8dfa95",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 36,
+      "labels": [
+        "〜を皮切りに",
+        "〜を経て"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "2fb6f75c66a6241a3233697506b38e90c19784ce3e50fe87ecc41faf0eb55cfa",
+      "currentPairSha256": "2fb6f75c66a6241a3233697506b38e90c19784ce3e50fe87ecc41faf0eb55cfa",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 37,
+      "labels": [
+        "〜にひきかえ",
+        "～にもまして"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "a797b566a6c9372d0512e40c1b6d367dd7ddf141d5891471bfead8ccd6bf1f7a",
+      "currentPairSha256": "a797b566a6c9372d0512e40c1b6d367dd7ddf141d5891471bfead8ccd6bf1f7a",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 38,
+      "labels": [
+        "〜てやまない",
+        "～を禁じ得ない"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "9af24aad8a215acc8e075e3199ae1466fce2f2ff00148e38cea344fb49f2d901",
+      "currentPairSha256": "9af24aad8a215acc8e075e3199ae1466fce2f2ff00148e38cea344fb49f2d901",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 39,
+      "labels": [
+        "〜といったらない",
+        "〜の至り"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "7163520bef258c430e780dcf1e0e2252b87d3a995dbf64fe519bea98c6a0d0aa",
+      "currentPairSha256": "7163520bef258c430e780dcf1e0e2252b87d3a995dbf64fe519bea98c6a0d0aa",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 40,
+      "labels": [
+        "〜であれ〜であれ",
+        "～なり～なり"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "855e019f30f616ef7dfcb0fd3f251d73094d6c8bf0b5f0bc7e3ad6d82ecbb589",
+      "currentPairSha256": "855e019f30f616ef7dfcb0fd3f251d73094d6c8bf0b5f0bc7e3ad6d82ecbb589",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 41,
+      "labels": [
+        "〜にして",
+        "〜たる"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "fbbd644a3680ffb500876d42cc666b02c527c60bef2fb6237965569906dc4fbe",
+      "currentPairSha256": "fbbd644a3680ffb500876d42cc666b02c527c60bef2fb6237965569906dc4fbe",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 42,
+      "labels": [
+        "〜させていただく",
+        "〜ていただく"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "d7a17b629a08e77e2e009d0d013f46b87cb1962240d340c221d60192b0d58939",
+      "currentPairSha256": "d7a17b629a08e77e2e009d0d013f46b87cb1962240d340c221d60192b0d58939",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 43,
+      "labels": [
+        "〜とあって",
+        "〜とあれば"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "e285896ccd5b5b82fe15c3af82ef93c559e0a588edef549786b6e70c7f05bf14",
+      "currentPairSha256": "e285896ccd5b5b82fe15c3af82ef93c559e0a588edef549786b6e70c7f05bf14",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 44,
+      "labels": [
+        "〜とあって",
+        "～とあっては"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "9798c11218b72351b5340ac7974830a0eef689b00d5018eac946d7da562fa961",
+      "currentPairSha256": "9798c11218b72351b5340ac7974830a0eef689b00d5018eac946d7da562fa961",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 45,
+      "labels": [
+        "〜たところで",
+        "〜ようにも〜ない"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "cc85127ae09ee437b31dac95409fd583288c5b81bba8471cc2233f48e063eceb",
+      "currentPairSha256": "cc85127ae09ee437b31dac95409fd583288c5b81bba8471cc2233f48e063eceb",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 46,
+      "labels": [
+        "〜を余儀なくされる",
+        "〜を押して"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "fbc2cbdb87c4d966b7329953352ca5f157e718e32d8f6b10ea2e14c17206eba3",
+      "currentPairSha256": "fbc2cbdb87c4d966b7329953352ca5f157e718e32d8f6b10ea2e14c17206eba3",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 47,
+      "labels": [
+        "〜かたわら",
+        "〜がてら"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "efc35b8f8190d8f8a1454a590a4222e8b788ddc4e2eafef1e991384b3581263e",
+      "currentPairSha256": "efc35b8f8190d8f8a1454a590a4222e8b788ddc4e2eafef1e991384b3581263e",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 48,
+      "labels": [
+        "〜かたがた",
+        "〜かたわら"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "996c03b8cdb007038fa6d35e02e162c3300417a305efa0e4190f2f94e7a53d73",
+      "currentPairSha256": "996c03b8cdb007038fa6d35e02e162c3300417a305efa0e4190f2f94e7a53d73",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 49,
+      "labels": [
+        "〜てやまない",
+        "〜にたえない②"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "4748b61931b608fbb4fdea485785ba7e8d3938aed36bb34f777bbcb79b5632de",
+      "currentPairSha256": "4748b61931b608fbb4fdea485785ba7e8d3938aed36bb34f777bbcb79b5632de",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 50,
+      "labels": [
+        "〜といったらない",
+        "〜極まりない"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "903ee6fa4e4c199e3b4de9259a56a5483c057f8a43fdf1b1cbe1d587f803e375",
+      "currentPairSha256": "903ee6fa4e4c199e3b4de9259a56a5483c057f8a43fdf1b1cbe1d587f803e375",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 51,
+      "labels": [
+        "〜であれ〜であれ",
+        "〜ようが～まいが"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "36a293328747b247e2ae2033159773fff8e51e37571e993a6820adca519cf699",
+      "currentPairSha256": "36a293328747b247e2ae2033159773fff8e51e37571e993a6820adca519cf699",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 52,
+      "labels": [
+        "〜たりとも",
+        "～すら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "38d8263d71ee4c652e94cd02e3e1f33e2ff9b7faf056e31feeb50d05d6093fe8",
+      "currentPairSha256": "38d8263d71ee4c652e94cd02e3e1f33e2ff9b7faf056e31feeb50d05d6093fe8",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 53,
+      "labels": [
+        "〜を皮切りに",
+        "〜からというもの"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "fcc38c64e2a94bce1afe26c39761de4376953db5bf809f1e2fa534ab75a3f841",
+      "currentPairSha256": "fcc38c64e2a94bce1afe26c39761de4376953db5bf809f1e2fa534ab75a3f841",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 54,
+      "labels": [
+        "〜ないでもない",
+        "〜ないものか"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "c5afd1c361f86be5065d97b80d44586455b9928ddb8a9d35718e1937a66eb91b",
+      "currentPairSha256": "c5afd1c361f86be5065d97b80d44586455b9928ddb8a9d35718e1937a66eb91b",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 55,
+      "labels": [
+        "〜んばかり",
+        "～のごとく"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "f13d01b5e419caac2c831883f835a6684913626707609568758271b87dafe82e",
+      "currentPairSha256": "f13d01b5e419caac2c831883f835a6684913626707609568758271b87dafe82e",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 56,
+      "labels": [
+        "〜や否や",
+        "〜そばから"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "acc9d8efc1df9d66df55922bb38cdc87a4203aca8ab23f42cdef10448c25f80b",
+      "currentPairSha256": "acc9d8efc1df9d66df55922bb38cdc87a4203aca8ab23f42cdef10448c25f80b",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 57,
+      "labels": [
+        "〜あっての",
+        "〜なくして"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "90e3e5d0c181566e0eea9f5ac8b0a6df7440be8c3bb98f01ba22e6cccb75a1a9",
+      "currentPairSha256": "90e3e5d0c181566e0eea9f5ac8b0a6df7440be8c3bb98f01ba22e6cccb75a1a9",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 58,
+      "labels": [
+        "〜に至るまで",
+        "〜といわず〜といわず"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "32c82d0d1e305e82ba8e9ca1dfe9838cbbf43d606ca6f223f018be0e8a26294d",
+      "currentPairSha256": "32c82d0d1e305e82ba8e9ca1dfe9838cbbf43d606ca6f223f018be0e8a26294d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 59,
+      "labels": [
+        "〜そばから",
+        "～ては～ては"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "50ebb228168c273282516eaf98bd3a22bf4038ce9a73101cbe805a418f283d2c",
+      "currentPairSha256": "50ebb228168c273282516eaf98bd3a22bf4038ce9a73101cbe805a418f283d2c",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 60,
+      "labels": [
+        "〜のをいいことに",
+        "～にかこつけて"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "92799680b208f9e3298dce03175271b0ae3650992020187c871cf3a16d695238",
+      "currentPairSha256": "92799680b208f9e3298dce03175271b0ae3650992020187c871cf3a16d695238",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 61,
+      "labels": [
+        "〜とあれば",
+        "〜手前"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "434c2cf067e76d84c43681dab9f3c56c08e1015bd04d317a7400e95d96aa0643",
+      "currentPairSha256": "434c2cf067e76d84c43681dab9f3c56c08e1015bd04d317a7400e95d96aa0643",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 62,
+      "labels": [
+        "〜べく",
+        "〜べくして"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "709461866e7d5faa1998e4e015d9d458db71a9f0cc61be220480083d6e1f2482",
+      "currentPairSha256": "709461866e7d5faa1998e4e015d9d458db71a9f0cc61be220480083d6e1f2482",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 63,
+      "labels": [
+        "〜べくもない",
+        "〜ようにも〜ない"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "f1770e06cd1494a1ca0ef621e562c03e357dff7e82fad2da7a9386e69df9ff4d",
+      "currentPairSha256": "f1770e06cd1494a1ca0ef621e562c03e357dff7e82fad2da7a9386e69df9ff4d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 64,
+      "labels": [
+        "〜ものを",
+        "〜たところで"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "d95ace7ce34860b2cd1e01afed80b1c7afe12bda99b7a4affb24c20494254553",
+      "currentPairSha256": "d95ace7ce34860b2cd1e01afed80b1c7afe12bda99b7a4affb24c20494254553",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 65,
+      "labels": [
+        "～きらいがある",
+        "〜始末"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "b012850c7788837bfb35c5745b85a2407a27e8213cff25ff3e078856e5f7774f",
+      "currentPairSha256": "b012850c7788837bfb35c5745b85a2407a27e8213cff25ff3e078856e5f7774f",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 66,
+      "labels": [
+        "〜にたる",
+        "〜にあたらない"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "f385234b4a469f1d8a59629ca87942b3037bd2f465be109722c406f21f058abd",
+      "currentPairSha256": "f385234b4a469f1d8a59629ca87942b3037bd2f465be109722c406f21f058abd",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 67,
+      "labels": [
+        "〜ともなると",
+        "～にあって"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "fe94341b20fc1ccad781527b9a10a12a6d27081b7e1607b4cb416ccd44d6979d",
+      "currentPairSha256": "fe94341b20fc1ccad781527b9a10a12a6d27081b7e1607b4cb416ccd44d6979d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 68,
+      "labels": [
+        "〜にかたくない",
+        "〜べくもない"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "48ab8fbb3e2298fc211446a5240d7df0d293d479d616ff7ae3962b71cfb92efc",
+      "currentPairSha256": "48ab8fbb3e2298fc211446a5240d7df0d293d479d616ff7ae3962b71cfb92efc",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 69,
+      "labels": [
+        "〜なりに",
+        "〜ならではの"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "45220d65ceab459a5a67294ce5e30f4e656fe567e242f5ce6e616dc372cb6294",
+      "currentPairSha256": "45220d65ceab459a5a67294ce5e30f4e656fe567e242f5ce6e616dc372cb6294",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 70,
+      "labels": [
+        "〜だに",
+        "～すら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "e1ed6e1541fc45a210e4ea78a7b93cce68f91189b1c1e109e0f039adc6380002",
+      "currentPairSha256": "e1ed6e1541fc45a210e4ea78a7b93cce68f91189b1c1e109e0f039adc6380002",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 71,
+      "labels": [
+        "～ごとき",
+        "～のごとく"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "3fda1d30f77dbbd27feff3e647c49b4cb81858f45d2c0ec6482b0b057c8b4e5c",
+      "currentPairSha256": "3fda1d30f77dbbd27feff3e647c49b4cb81858f45d2c0ec6482b0b057c8b4e5c",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 72,
+      "labels": [
+        "〜とは",
+        "〜でなくてなんだろう"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "c6fbc04e448d56f4873916ac9493bbb835be2e959776d2f39f100f941c50b318",
+      "currentPairSha256": "c6fbc04e448d56f4873916ac9493bbb835be2e959776d2f39f100f941c50b318",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 73,
+      "labels": [
+        "～と相まって",
+        "〜もさることながら"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "06b0b4c2ef548c19ee4d1af05cd83d5b140c00f0bf2b47ca06b6862a6791080d",
+      "currentPairSha256": "06b0b4c2ef548c19ee4d1af05cd83d5b140c00f0bf2b47ca06b6862a6791080d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 74,
+      "labels": [
+        "〜といおうか〜といおうか",
+        "〜といい〜といい"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "0215d29a1a8adf6abbe33dc066a5f90b6327c5523f2d7cb6fc3d3506d7a0a7e1",
+      "currentPairSha256": "0215d29a1a8adf6abbe33dc066a5f90b6327c5523f2d7cb6fc3d3506d7a0a7e1",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 75,
+      "labels": [
+        "お / ご〜願う",
+        "お / ご〜いただく"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "c0f90df9d6e05657d7a83b82f3ac628f14e1bab48974744a8fdca3bde27b1cae",
+      "currentPairSha256": "c0f90df9d6e05657d7a83b82f3ac628f14e1bab48974744a8fdca3bde27b1cae",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 76,
+      "labels": [
+        "〜ながら",
+        "〜かたわら"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "8b2f1f25b4d8d76513a1469a8a030a7756064583d8edd8404dbf7b00e09bbc0b",
+      "currentPairSha256": "8b2f1f25b4d8d76513a1469a8a030a7756064583d8edd8404dbf7b00e09bbc0b",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 77,
+      "labels": [
+        "～てかなわない",
+        "〜にたえない①"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "867c32c6e3b0f71f08ce86af7595f7e60dfa45bf08819024bebafc7e2f685b99",
+      "currentPairSha256": "867c32c6e3b0f71f08ce86af7595f7e60dfa45bf08819024bebafc7e2f685b99",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 78,
+      "labels": [
+        "～なら～で",
+        "〜ようが～まいが"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "632be3df14b5b532df77e68b7569c8f4ecb15af950c57de54d21970e16a5df8a",
+      "currentPairSha256": "632be3df14b5b532df77e68b7569c8f4ecb15af950c57de54d21970e16a5df8a",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 79,
+      "labels": [
+        "〜かと思いきや",
+        "〜とはいえ"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "d21b9c7ea7a43cc51e2d937c62b6aaa2c469d9d8a595210d381c5629cccbd47b",
+      "currentPairSha256": "d21b9c7ea7a43cc51e2d937c62b6aaa2c469d9d8a595210d381c5629cccbd47b",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 80,
+      "labels": [
+        "ただ～のみ",
+        "〜までのことだ"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "6cce1c4d28f759c6359e56873ad3e5960621171b8212c256e4cf9e5760d07519",
+      "currentPairSha256": "6cce1c4d28f759c6359e56873ad3e5960621171b8212c256e4cf9e5760d07519",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 81,
+      "labels": [
+        "～ところ",
+        "〜や否や"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "cb1bb409e8a49f2c371c6caacb05e8ea64f4bf0483eac16fcab51af7cde6b274",
+      "currentPairSha256": "cb1bb409e8a49f2c371c6caacb05e8ea64f4bf0483eac16fcab51af7cde6b274",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 82,
+      "labels": [
+        "～めく",
+        "～のごとく"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "1ecd2fe194d6068896b8128e3962e2fd66105b9685b9a58b654134bb63fb655f",
+      "currentPairSha256": "1ecd2fe194d6068896b8128e3962e2fd66105b9685b9a58b654134bb63fb655f",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 83,
+      "labels": [
+        "召し上がる",
+        "〜召す"
+      ],
+      "sourceVersion": 149,
+      "sourceHtmlSha256": "4490611521fab2c9b713bfda7a39e327b9923e35ea16df5cca6aa1937b51ed38",
+      "auditSha256": "df6bf0e7051884689a4a83f51e625223382d68fcd1c86d953b1bc0e34ee92a18",
+      "authorPairSha256": "f09c511330431d7bec1a0330a2cf5ec8e72f8bd78ab69a998059ede0ec12da3d",
+      "currentPairSha256": "f09c511330431d7bec1a0330a2cf5ec8e72f8bd78ab69a998059ede0ec12da3d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 84,
+      "labels": [
+        "〜からある・〜からいる・〜からする",
+        "〜たりとも"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "f01622a46ce266cfff24a5a2d1eae92e316196e31ae2a2b8980899c23a269421",
+      "currentPairSha256": "f01622a46ce266cfff24a5a2d1eae92e316196e31ae2a2b8980899c23a269421",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 85,
+      "labels": [
+        "～を禁じ得ない",
+        "〜にたえない②"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "96482087a03d469a806f5c63c554f04b6d733aa068d21995a8e6dd720dacf997",
+      "currentPairSha256": "96482087a03d469a806f5c63c554f04b6d733aa068d21995a8e6dd720dacf997",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 86,
+      "labels": [
+        "〜を押して",
+        "〜をものともせず"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "aa7b829a2a0b0c030abd9cec60e2f923225ed74c18e5b241d753964beb70a5de",
+      "currentPairSha256": "aa7b829a2a0b0c030abd9cec60e2f923225ed74c18e5b241d753964beb70a5de",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 87,
+      "labels": [
+        "〜たる",
+        "〜あるまじき"
+      ],
+      "sourceVersion": 146,
+      "sourceHtmlSha256": "c592db0746c94071ba6fed95bd8abb419b9d97636ffa3aea066d6b7e68703024",
+      "auditSha256": "8ad014cb268ba9f6092c2cab08e60acad8ade7163506ab38b26499298ac85658",
+      "authorPairSha256": "6b17a010127c9ef4d187d887360dde27755c8ae501aa141b143725508da6d1ce",
+      "currentPairSha256": "6b17a010127c9ef4d187d887360dde27755c8ae501aa141b143725508da6d1ce",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 88,
+      "labels": [
+        "〜ながら",
+        "〜とはいえ"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "d2a6f9a8db45d00973c487a2f6a314691beeb142adef1c18cfbb71daeb32b35d",
+      "currentPairSha256": "d2a6f9a8db45d00973c487a2f6a314691beeb142adef1c18cfbb71daeb32b35d",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 89,
+      "labels": [
+        "〜ばそれまで",
+        "〜たが最後"
+      ],
+      "sourceVersion": 145,
+      "sourceHtmlSha256": "80cc4a3d35ad2257b1b38afc1ad566066db0797409892b10697a84e35cf21d47",
+      "auditSha256": "c71c4a50a9399c5ad3c9dabd1cfc4b7462b2997ea87925e82a0b815c1aebd96f",
+      "authorPairSha256": "1d86ee9d79501a1a7cf249cb92c8242c53b2b87d321aa86323a6beb7d6d5f476",
+      "currentPairSha256": "1d86ee9d79501a1a7cf249cb92c8242c53b2b87d321aa86323a6beb7d6d5f476",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 90,
+      "labels": [
+        "〜そばから",
+        "〜が早いか"
+      ],
+      "sourceVersion": 147,
+      "sourceHtmlSha256": "35dc026700a64df05df04ea6303bcdf5524f94d7bdeb150685f5b2b0df8854f0",
+      "auditSha256": "7399263d4fcd35b6f5ed3c6e95c68c6e4e2c434a2757422210d627b381da463c",
+      "authorPairSha256": "855610dd35a00d92ec7facc737b816391559023f1e562606ca41272991beb091",
+      "currentPairSha256": "855610dd35a00d92ec7facc737b816391559023f1e562606ca41272991beb091",
+      "exact": true,
+      "registerStatus": "reviewed"
+    },
+    {
+      "index": 91,
+      "labels": [
+        "〜なりに",
+        "～なら～で"
+      ],
+      "sourceVersion": 148,
+      "sourceHtmlSha256": "eedf3b91ec0fe31ec6a51414b36b4fbbab229b9feb6065402088fc6ccd6af60e",
+      "auditSha256": "0f6ce681b1c8afa7b08a743efda87a2de686dc3e9172dc9ab407ce318bfb49ca",
+      "authorPairSha256": "5f1d58d5a0cf56cd0d83f9b1357a937d85fb18a24189474dd51daeb57e842d5c",
+      "currentPairSha256": "5f1d58d5a0cf56cd0d83f9b1357a937d85fb18a24189474dd51daeb57e842d5c",
+      "exact": true,
+      "registerStatus": "reviewed"
+    }
+  ],
+  "mainCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+  "c16ArtifactId": 15351173927,
+  "counts": {
+    "exact": 92,
+    "unresolved": 0,
+    "newIndependentCredits": 0
+  }
+}
