@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "status": "offline_diagnostic_confirmed_links_only",
+  "mainCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+  "contextCommit": "f258803848577a4487c200422d3d2cecd9ca3985",
+  "c16ArtifactId": 15351173927,
+  "sourceHtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "eligibleCards": 4027,
+  "corpusSizes": {
+    "combined-full": 200,
+    "combined-independent": 27
+  },
+  "sessionsPerProfile": 120,
+  "positionsPerSession": 10,
+  "baselineProof": "combined-fallback-simulation-20261223.json",
+  "inputSha256": {
+    "links.json": "2ec2a3ffc1a3b5cb1c92471b3b869f6d4b2624ed9ae7f64fe633e0a3f172e930",
+    "profile-fallback-20261223.json": "984cbc24f1fec242779f54b0861a456390dd5ad6f6e73e8f9f2cf9bba838071e",
+    "independent-reading-simulation-input.json": "e89d3a1adf7daa23f88fc7b925774e5851215915121a0dc621f63de0375a6705",
+    "simulate-profiles.py": "68eabc7e53563fc58fe987d74d709750838958ba30477048c8415b4441e002eb",
+    "combined-fallback-simulation-20261223.json": "5709b4dd26a1dfe7c5dc42e10f9c2e10a19afcf13e73b7eddea6ccadcddb06c9"
+  },
+  "results": {
+    "combined-full": [
+      {
+        "profile": "early",
+        "mastery": 0.15,
+        "history": 0,
+        "counts": {
+          "fixed_text": 116,
+          "no_confirmed_link_in_full_bank": 916,
+          "confirmed_in_another_available_text": 159,
+          "covered_by_selected_text": 125
+        },
+        "byCardKind": {
+          "grammar": {
+            "confirmed_in_another_available_text": 124,
+            "covered_by_selected_text": 55,
+            "no_confirmed_link_in_full_bank": 61
+          },
+          "vocab": {
+            "confirmed_in_another_available_text": 35,
+            "covered_by_selected_text": 70,
+            "no_confirmed_link_in_full_bank": 855
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "confirmed_in_another_available_text": 8,
+            "covered_by_selected_text": 61,
+            "no_confirmed_link_in_full_bank": 171
+          },
+          "required": {
+            "confirmed_in_another_available_text": 151,
+            "covered_by_selected_text": 64,
+            "no_confirmed_link_in_full_bank": 745
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "8": 5,
+          "9": 115
+        },
+        "noFullBankLinkUniqueCards": 776,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:49",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:54",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1035",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1447",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2226",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3706",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:524",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:101",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:29",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:50",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:57",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:61",
+            "uncoveredPositions": 2
+          }
+        ]
+      },
+      {
+        "profile": "intermediate",
+        "mastery": 0.5,
+        "history": 40,
+        "counts": {
+          "fixed_text": 106,
+          "no_confirmed_link_in_full_bank": 933,
+          "confirmed_in_another_available_text": 105,
+          "covered_by_selected_text": 119,
+          "all_confirmed_texts_already_read": 43
+        },
+        "byCardKind": {
+          "grammar": {
+            "all_confirmed_texts_already_read": 36,
+            "confirmed_in_another_available_text": 85,
+            "covered_by_selected_text": 56,
+            "no_confirmed_link_in_full_bank": 63
+          },
+          "vocab": {
+            "all_confirmed_texts_already_read": 7,
+            "confirmed_in_another_available_text": 20,
+            "covered_by_selected_text": 63,
+            "no_confirmed_link_in_full_bank": 870
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "all_confirmed_texts_already_read": 2,
+            "confirmed_in_another_available_text": 3,
+            "covered_by_selected_text": 50,
+            "no_confirmed_link_in_full_bank": 185
+          },
+          "required": {
+            "all_confirmed_texts_already_read": 41,
+            "confirmed_in_another_available_text": 102,
+            "covered_by_selected_text": 69,
+            "no_confirmed_link_in_full_bank": 748
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "8": 3,
+          "9": 113,
+          "10": 4
+        },
+        "noFullBankLinkUniqueCards": 799,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:79",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:41",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:85",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1447",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1878",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2236",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2407",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2916",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:367",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3706",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3723",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:739",
+            "uncoveredPositions": 3
+          }
+        ]
+      },
+      {
+        "profile": "advanced",
+        "mastery": 0.85,
+        "history": 120,
+        "counts": {
+          "fixed_text": 78,
+          "no_confirmed_link_in_full_bank": 939,
+          "confirmed_in_another_available_text": 60,
+          "covered_by_selected_text": 103,
+          "all_confirmed_texts_already_read": 98
+        },
+        "byCardKind": {
+          "grammar": {
+            "all_confirmed_texts_already_read": 83,
+            "confirmed_in_another_available_text": 46,
+            "covered_by_selected_text": 48,
+            "no_confirmed_link_in_full_bank": 63
+          },
+          "vocab": {
+            "all_confirmed_texts_already_read": 15,
+            "confirmed_in_another_available_text": 14,
+            "covered_by_selected_text": 55,
+            "no_confirmed_link_in_full_bank": 876
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "all_confirmed_texts_already_read": 3,
+            "confirmed_in_another_available_text": 2,
+            "covered_by_selected_text": 48,
+            "no_confirmed_link_in_full_bank": 187
+          },
+          "required": {
+            "all_confirmed_texts_already_read": 95,
+            "confirmed_in_another_available_text": 58,
+            "covered_by_selected_text": 55,
+            "no_confirmed_link_in_full_bank": 752
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "8": 6,
+          "9": 91,
+          "10": 23
+        },
+        "noFullBankLinkUniqueCards": 811,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:119",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:41",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:61",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1035",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:271",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3899",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:739",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:81",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:976",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:101",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:127",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:16",
+            "uncoveredPositions": 2
+          }
+        ]
+      }
+    ],
+    "combined-independent": [
+      {
+        "profile": "early",
+        "mastery": 0.15,
+        "history": 0,
+        "counts": {
+          "fixed_text": 15,
+          "no_confirmed_link_in_full_bank": 958,
+          "covered_by_selected_text": 27,
+          "confirmed_only_outside_this_corpus": 215
+        },
+        "byCardKind": {
+          "grammar": {
+            "confirmed_only_outside_this_corpus": 167,
+            "covered_by_selected_text": 12,
+            "no_confirmed_link_in_full_bank": 61
+          },
+          "vocab": {
+            "confirmed_only_outside_this_corpus": 48,
+            "covered_by_selected_text": 15,
+            "no_confirmed_link_in_full_bank": 897
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "confirmed_only_outside_this_corpus": 13,
+            "covered_by_selected_text": 14,
+            "no_confirmed_link_in_full_bank": 213
+          },
+          "required": {
+            "confirmed_only_outside_this_corpus": 202,
+            "covered_by_selected_text": 13,
+            "no_confirmed_link_in_full_bank": 745
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "8": 1,
+          "9": 25,
+          "10": 94
+        },
+        "noFullBankLinkUniqueCards": 809,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:49",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:54",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1035",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1143",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1447",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2226",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3706",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:524",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:739",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:101",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:29",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:50",
+            "uncoveredPositions": 2
+          }
+        ]
+      },
+      {
+        "profile": "intermediate",
+        "mastery": 0.5,
+        "history": 40,
+        "counts": {
+          "fixed_text": 16,
+          "no_confirmed_link_in_full_bank": 974,
+          "covered_by_selected_text": 21,
+          "confirmed_only_outside_this_corpus": 205
+        },
+        "byCardKind": {
+          "grammar": {
+            "confirmed_only_outside_this_corpus": 166,
+            "covered_by_selected_text": 11,
+            "no_confirmed_link_in_full_bank": 63
+          },
+          "vocab": {
+            "confirmed_only_outside_this_corpus": 39,
+            "covered_by_selected_text": 10,
+            "no_confirmed_link_in_full_bank": 911
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "confirmed_only_outside_this_corpus": 9,
+            "covered_by_selected_text": 5,
+            "no_confirmed_link_in_full_bank": 226
+          },
+          "required": {
+            "confirmed_only_outside_this_corpus": 196,
+            "covered_by_selected_text": 16,
+            "no_confirmed_link_in_full_bank": 748
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "9": 21,
+          "10": 99
+        },
+        "noFullBankLinkUniqueCards": 831,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:79",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:41",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:85",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1447",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1878",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2236",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2407",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:271",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2916",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:367",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3706",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3723",
+            "uncoveredPositions": 3
+          }
+        ]
+      },
+      {
+        "profile": "advanced",
+        "mastery": 0.85,
+        "history": 120,
+        "counts": {
+          "fixed_text": 4,
+          "no_confirmed_link_in_full_bank": 975,
+          "confirmed_only_outside_this_corpus": 201,
+          "covered_by_selected_text": 13,
+          "all_confirmed_texts_already_read": 11
+        },
+        "byCardKind": {
+          "grammar": {
+            "all_confirmed_texts_already_read": 8,
+            "confirmed_only_outside_this_corpus": 166,
+            "covered_by_selected_text": 3,
+            "no_confirmed_link_in_full_bank": 63
+          },
+          "vocab": {
+            "all_confirmed_texts_already_read": 3,
+            "confirmed_only_outside_this_corpus": 35,
+            "covered_by_selected_text": 10,
+            "no_confirmed_link_in_full_bank": 912
+          }
+        },
+        "bySessionRole": {
+          "flexible": {
+            "all_confirmed_texts_already_read": 1,
+            "confirmed_only_outside_this_corpus": 7,
+            "covered_by_selected_text": 9,
+            "no_confirmed_link_in_full_bank": 223
+          },
+          "required": {
+            "all_confirmed_texts_already_read": 10,
+            "confirmed_only_outside_this_corpus": 194,
+            "covered_by_selected_text": 4,
+            "no_confirmed_link_in_full_bank": 752
+          }
+        },
+        "uncoveredPositionsPerSession": {
+          "9": 13,
+          "10": 107
+        },
+        "noFullBankLinkUniqueCards": 838,
+        "frequentUnlinkedCards": [
+          {
+            "cardId": "g:118",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:37",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:55",
+            "uncoveredPositions": 4
+          },
+          {
+            "cardId": "g:119",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:41",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:58",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:61",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:63",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:78",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:93",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:1035",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:2502",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:271",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:3899",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:739",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:81",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "v:976",
+            "uncoveredPositions": 3
+          },
+          {
+            "cardId": "g:101",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:103",
+            "uncoveredPositions": 2
+          },
+          {
+            "cardId": "g:127",
+            "uncoveredPositions": 2
+          }
+        ]
+      }
+    ]
+  },
+  "newCredits": 0
+}
