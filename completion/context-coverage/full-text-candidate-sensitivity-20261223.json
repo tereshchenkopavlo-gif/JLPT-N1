@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "conditional_candidate_sensitivity_no_acceptance_credit",
+  "sourceContextCommit": "4494f006d7e5750385f5852442309bc914cb9842",
+  "artifactId": 15351173927,
+  "sourceHtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "inputsSha256": {
+    "links.json": "2ec2a3ffc1a3b5cb1c92471b3b869f6d4b2624ed9ae7f64fe633e0a3f172e930",
+    "simulate-profiles.py": "68eabc7e53563fc58fe987d74d709750838958ba30477048c8415b4441e002eb",
+    "full-text-gap-candidate-triage-20261223.json": "13018ad893ac8a465770050cf1bfc47b10b81729c993c7e58a284e534e75c2bc",
+    "profile-fallback-20261223.json": "984cbc24f1fec242779f54b0861a456390dd5ad6f6e73e8f9f2cf9bba838071e"
+  },
+  "hypotheticalAddedPairs": {
+    "confirmed_only": 0,
+    "conditional_lexical_surface": 71,
+    "conditional_all_shortlisted": 174
+  },
+  "sessionsPerCohort": 120,
+  "results": [
+    {
+      "scenario": "confirmed_only",
+      "cohort": "original",
+      "seedStart": 0,
+      "fullTextPositions": 103,
+      "prereadingAvailable": 3191,
+      "prereadingOpportunities": 9600
+    },
+    {
+      "scenario": "confirmed_only",
+      "cohort": "holdout",
+      "seedStart": 120,
+      "fullTextPositions": 107,
+      "prereadingAvailable": 3212,
+      "prereadingOpportunities": 9600
+    },
+    {
+      "scenario": "conditional_lexical_surface",
+      "cohort": "original",
+      "seedStart": 0,
+      "fullTextPositions": 109,
+      "prereadingAvailable": 3650,
+      "prereadingOpportunities": 9600
+    },
+    {
+      "scenario": "conditional_lexical_surface",
+      "cohort": "holdout",
+      "seedStart": 120,
+      "fullTextPositions": 107,
+      "prereadingAvailable": 3528,
+      "prereadingOpportunities": 9600
+    },
+    {
+      "scenario": "conditional_all_shortlisted",
+      "cohort": "original",
+      "seedStart": 0,
+      "fullTextPositions": 114,
+      "prereadingAvailable": 4171,
+      "prereadingOpportunities": 9600
+    },
+    {
+      "scenario": "conditional_all_shortlisted",
+      "cohort": "holdout",
+      "seedStart": 120,
+      "fullTextPositions": 109,
+      "prereadingAvailable": 3844,
+      "prereadingOpportunities": 9600
+    }
+  ],
+  "newCredits": 0
+}
