@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "offline_simulation",
+  "sourceContextCommit": "1cf85f341fda54d8e0d879e22e10d0736de5c756",
+  "sourceHtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "artifactId": 15351173927,
+  "linksBlob": "bcec2b4ba18a472db4a428364a0d5a0d30cc47b5",
+  "confirmedManualLinks": 67,
+  "eligibleCards": 4027,
+  "readingTexts": 200,
+  "sessionsPerProfile": 120,
+  "addedGrammarExerciseKeys": 130,
+  "exerciseKeysBefore": 277,
+  "exerciseKeysAfter": 407,
+  "inputSha256": {
+    "profile-fallback-20261212.json": "abfbc3e06d52b45fc33314245fb8d9fb37b7afdf40e72e1ef1a3d824c6af4173",
+    "fallback-expanded.json": "7ab5344641db64b1d32ee5f4780395cb32b02c2f85af1fbcf26dafdce360d71a",
+    "grammar-evidence.json": "31d302cdd2c50165b7cb9006a9e80bd77fdda008718c21478bb3fbc529fa09e9",
+    "scan.cjs": "eec469d3845c70abe516c1322d1ebec662d3765129a4458671fdf7ec6e0315e7",
+    "prepare-simulation-index.py": "0ecfcb7fcad5d752fe151073892c06b0f727155c51d7cdb1ecf02f5a904e63df",
+    "simulate-profiles.py": "68eabc7e53563fc58fe987d74d709750838958ba30477048c8415b4441e002eb"
+  },
+  "outputSha256": {
+    "profiles-base.json": "250ff6f048d37e298c570519469b6f63745a42ddffa4ca5eb8aa49e6dbbcd133",
+    "profiles-expanded.json": "af44d31bbabe0006ccd386af754eadcdf403ce409e7d043d039fb00ccd6f8851"
+  },
+  "results": [
+    {
+      "profile": "early",
+      "exerciseBefore": 86,
+      "exerciseAfter": 271,
+      "exampleBefore": 989,
+      "exampleAfter": 804,
+      "fixedText": 116,
+      "adaptedText": 125,
+      "prereadingIdentical": true
+    },
+    {
+      "profile": "intermediate",
+      "exerciseBefore": 86,
+      "exerciseAfter": 270,
+      "exampleBefore": 995,
+      "exampleAfter": 811,
+      "fixedText": 106,
+      "adaptedText": 119,
+      "prereadingIdentical": true
+    },
+    {
+      "profile": "advanced",
+      "exerciseBefore": 82,
+      "exerciseAfter": 274,
+      "exampleBefore": 1015,
+      "exampleAfter": 823,
+      "fixedText": 78,
+      "adaptedText": 103,
+      "prereadingIdentical": true
+    }
+  ],
+  "totalCoveredBefore": 3600,
+  "totalCoveredAfter": 3600,
+  "newCredits": 0
+}

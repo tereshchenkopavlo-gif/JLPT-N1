@@ -1,0 +1,1 @@
+Retry v184 after adjusting the UI assertion for semicolon-separated translation segments rendered as separate lines.

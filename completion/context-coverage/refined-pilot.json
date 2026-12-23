@@ -1,0 +1,546 @@
+{
+  "sourceSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "validation": {
+    "context-review:medium": {
+      "count": 1162,
+      "sample": [
+        {
+          "key": "m129-02:v:52",
+          "id": "v:52",
+          "textId": "m129-02",
+          "word": "基準",
+          "quote": "基準",
+          "index": 34,
+          "basis": "token-aligned surface"
+        },
+        {
+          "key": "m-c12-20261121-06:v:185",
+          "id": "v:185",
+          "textId": "m-c12-20261121-06",
+          "word": "準備",
+          "quote": "準備",
+          "index": 61,
+          "basis": "token-aligned surface"
+        },
+        {
+          "key": "m131-07:v:3892",
+          "id": "v:3892",
+          "textId": "m131-07",
+          "word": "大変",
+          "quote": "大変",
+          "index": 260,
+          "basis": "token-aligned surface"
+        }
+      ]
+    },
+    "grammar-review:medium": {
+      "count": 519,
+      "sample": [
+        {
+          "key": "m-c12-20261124-28:g:4",
+          "id": "g:4",
+          "textId": "m-c12-20261124-28",
+          "word": "〜ようにも〜ない",
+          "quote": "ない",
+          "index": 101,
+          "basis": "grammar fragment"
+        },
+        {
+          "key": "m-c12-20261123-23:g:63",
+          "id": "g:63",
+          "textId": "m-c12-20261123-23",
+          "word": "〜ながら",
+          "quote": "ながら",
+          "index": 378,
+          "basis": "grammar fragment"
+        },
+        {
+          "key": "m-c12-20261121-11:g:4",
+          "id": "g:4",
+          "textId": "m-c12-20261121-11",
+          "word": "〜ようにも〜ない",
+          "quote": "ない",
+          "index": 134,
+          "basis": "grammar fragment"
+        }
+      ]
+    },
+    "different-kanji-review:medium": {
+      "count": 508,
+      "sample": [
+        {
+          "key": "m132-07:v:1659",
+          "id": "v:1659",
+          "textId": "m132-07",
+          "word": "対照",
+          "quote": "対象",
+          "index": 239,
+          "basis": "reading or spelling variant",
+          "lemma": "対象",
+          "reading": "タイショウ",
+          "pos": "名詞,一般,*,*"
+        },
+        {
+          "key": "m132-09:v:3913",
+          "id": "v:3913",
+          "textId": "m132-09",
+          "word": "弊店",
+          "quote": "閉店",
+          "index": 7,
+          "basis": "reading or spelling variant",
+          "lemma": "閉店",
+          "reading": "ヘイテン",
+          "pos": "名詞,サ変接続,*,*"
+        },
+        {
+          "key": "m129-02:v:1225",
+          "id": "v:1225",
+          "textId": "m129-02",
+          "word": "好評",
+          "quote": "公表",
+          "index": 277,
+          "basis": "reading or spelling variant",
+          "lemma": "公表",
+          "reading": "コウヒョウ",
+          "pos": "名詞,サ変接続,*,*"
+        }
+      ]
+    },
+    "affix-review:medium": {
+      "count": 764,
+      "sample": [
+        {
+          "key": "m130-02:v:3705",
+          "id": "v:3705",
+          "textId": "m130-02",
+          "word": "〜家",
+          "quote": "か",
+          "index": 116,
+          "basis": "dictionary lemma",
+          "lemma": "か",
+          "reading": "カ",
+          "pos": "助詞,副助詞／並立助詞／終助詞,*,*"
+        },
+        {
+          "key": "m131-03:v:3716",
+          "id": "v:3716",
+          "textId": "m131-03",
+          "word": "〜派",
+          "quote": "は",
+          "index": 15,
+          "basis": "dictionary lemma",
+          "lemma": "は",
+          "reading": "ハ",
+          "pos": "助詞,係助詞,*,*"
+        },
+        {
+          "key": "m131-06:v:3708",
+          "id": "v:3708",
+          "textId": "m131-06",
+          "word": "〜師",
+          "quote": "し",
+          "index": 258,
+          "basis": "reading or spelling variant",
+          "lemma": "する",
+          "reading": "シ",
+          "pos": "動詞,自立,*,*"
+        }
+      ]
+    },
+    "lemma-review:medium": {
+      "count": 226,
+      "sample": [
+        {
+          "key": "m-c12-20261121-05:v:2979",
+          "id": "v:2979",
+          "textId": "m-c12-20261121-05",
+          "word": "詳しい",
+          "quote": "詳しく",
+          "index": 321,
+          "basis": "dictionary lemma",
+          "lemma": "詳しい",
+          "reading": "クワシク",
+          "pos": "形容詞,自立,*,*"
+        },
+        {
+          "key": "m-c12-20261124-27:v:2799",
+          "id": "v:2799",
+          "textId": "m-c12-20261124-27",
+          "word": "繰り返す",
+          "quote": "繰り返し",
+          "index": 63,
+          "basis": "dictionary lemma",
+          "lemma": "繰り返す",
+          "reading": "クリカエシ",
+          "pos": "動詞,自立,*,*"
+        },
+        {
+          "key": "m131-02:v:446",
+          "id": "v:446",
+          "textId": "m131-02",
+          "word": "経る",
+          "quote": "経",
+          "index": 214,
+          "basis": "dictionary lemma",
+          "lemma": "経る",
+          "reading": "ヘ",
+          "pos": "動詞,自立,*,*"
+        }
+      ]
+    },
+    "nonlexical-token:medium": {
+      "count": 61,
+      "sample": [
+        {
+          "key": "legacy:559e03d610b3d7e83c1a:v:791",
+          "id": "v:791",
+          "textId": "legacy:559e03d610b3d7e83c1a",
+          "word": "矢",
+          "quote": "や",
+          "index": 12,
+          "basis": "dictionary lemma",
+          "lemma": "や",
+          "reading": "ヤ",
+          "pos": "助詞,並立助詞,*,*"
+        },
+        {
+          "key": "m132-03:v:791",
+          "id": "v:791",
+          "textId": "m132-03",
+          "word": "矢",
+          "quote": "や",
+          "index": 313,
+          "basis": "dictionary lemma",
+          "lemma": "や",
+          "reading": "ヤ",
+          "pos": "助詞,並立助詞,*,*"
+        },
+        {
+          "key": "m130-13:v:791",
+          "id": "v:791",
+          "textId": "m130-13",
+          "word": "矢",
+          "quote": "や",
+          "index": 310,
+          "basis": "dictionary lemma",
+          "lemma": "や",
+          "reading": "ヤ",
+          "pos": "助詞,並立助詞,*,*"
+        }
+      ]
+    },
+    "context-review:long": {
+      "count": 1684,
+      "sample": [
+        {
+          "key": "l130-08:v:131",
+          "id": "v:131",
+          "textId": "l130-08",
+          "word": "再現",
+          "quote": "再現",
+          "index": 367,
+          "basis": "token-aligned surface"
+        },
+        {
+          "key": "l131-02:v:1438",
+          "id": "v:1438",
+          "textId": "l131-02",
+          "word": "終日",
+          "quote": "終日",
+          "index": 48,
+          "basis": "token-aligned surface"
+        },
+        {
+          "key": "l-c12-20261120-01:v:387",
+          "id": "v:387",
+          "textId": "l-c12-20261120-01",
+          "word": "様子",
+          "quote": "様子",
+          "index": 312,
+          "basis": "token-aligned surface"
+        }
+      ]
+    },
+    "grammar-review:long": {
+      "count": 440,
+      "sample": [
+        {
+          "key": "legacy:3495e4dc8fb67b7b4d8b:g:53",
+          "id": "g:53",
+          "textId": "legacy:3495e4dc8fb67b7b4d8b",
+          "word": "〜とは",
+          "quote": "とは",
+          "index": 240,
+          "basis": "grammar fragment"
+        },
+        {
+          "key": "l-c12-20261121-14:g:116",
+          "id": "g:116",
+          "textId": "l-c12-20261121-14",
+          "word": "〜つ〜つ",
+          "quote": "つ",
+          "index": 58,
+          "basis": "grammar fragment"
+        },
+        {
+          "key": "l129-09:g:4",
+          "id": "g:4",
+          "textId": "l129-09",
+          "word": "〜ようにも〜ない",
+          "quote": "ない",
+          "index": 40,
+          "basis": "grammar fragment"
+        }
+      ]
+    },
+    "affix-review:long": {
+      "count": 678,
+      "sample": [
+        {
+          "key": "l129-06:v:3708",
+          "id": "v:3708",
+          "textId": "l129-06",
+          "word": "〜師",
+          "quote": "し",
+          "index": 80,
+          "basis": "reading or spelling variant",
+          "lemma": "する",
+          "reading": "シ",
+          "pos": "動詞,自立,*,*"
+        },
+        {
+          "key": "l-c12-20261120-01:v:3708",
+          "id": "v:3708",
+          "textId": "l-c12-20261120-01",
+          "word": "〜師",
+          "quote": "し",
+          "index": 46,
+          "basis": "reading or spelling variant",
+          "lemma": "する",
+          "reading": "シ",
+          "pos": "動詞,自立,*,*"
+        },
+        {
+          "key": "l135-02:v:3708",
+          "id": "v:3708",
+          "textId": "l135-02",
+          "word": "〜師",
+          "quote": "史",
+          "index": 5,
+          "basis": "reading or spelling variant",
+          "lemma": "史",
+          "reading": "シ",
+          "pos": "名詞,接尾,一般,*"
+        }
+      ]
+    },
+    "different-kanji-review:long": {
+      "count": 564,
+      "sample": [
+        {
+          "key": "l132-06:v:958",
+          "id": "v:958",
+          "textId": "l132-06",
+          "word": "乾燥",
+          "quote": "感想",
+          "index": 585,
+          "basis": "reading or spelling variant",
+          "lemma": "感想",
+          "reading": "カンソウ",
+          "pos": "名詞,一般,*,*"
+        },
+        {
+          "key": "l-c12-20261125-33:v:1434",
+          "id": "v:1434",
+          "textId": "l-c12-20261125-33",
+          "word": "修了",
+          "quote": "終了",
+          "index": 30,
+          "basis": "reading or spelling variant",
+          "lemma": "終了",
+          "reading": "シュウリョウ",
+          "pos": "名詞,サ変接続,*,*"
+        },
+        {
+          "key": "l129-10:v:1233",
+          "id": "v:1233",
+          "textId": "l129-10",
+          "word": "甲斐",
+          "quote": "会",
+          "index": 8,
+          "basis": "reading or spelling variant",
+          "lemma": "会",
+          "reading": "カイ",
+          "pos": "名詞,接尾,一般,*"
+        }
+      ]
+    },
+    "lemma-review:long": {
+      "count": 303,
+      "sample": [
+        {
+          "key": "l-c12-20261126-38:v:465",
+          "id": "v:465",
+          "textId": "l-c12-20261126-38",
+          "word": "収まる",
+          "quote": "収まら",
+          "index": 88,
+          "basis": "dictionary lemma",
+          "lemma": "収まる",
+          "reading": "オサマラ",
+          "pos": "動詞,自立,*,*"
+        },
+        {
+          "key": "l131-03:v:439",
+          "id": "v:439",
+          "textId": "l131-03",
+          "word": "驚く",
+          "quote": "驚い",
+          "index": 376,
+          "basis": "dictionary lemma",
+          "lemma": "驚く",
+          "reading": "オドロイ",
+          "pos": "動詞,自立,*,*"
+        },
+        {
+          "key": "l131-06:v:432",
+          "id": "v:432",
+          "textId": "l131-06",
+          "word": "疑う",
+          "quote": "疑っ",
+          "index": 269,
+          "basis": "dictionary lemma",
+          "lemma": "疑う",
+          "reading": "ウタガッ",
+          "pos": "動詞,自立,*,*"
+        }
+      ]
+    },
+    "nonlexical-token:long": {
+      "count": 62,
+      "sample": [
+        {
+          "key": "l130-07:v:1351",
+          "id": "v:1351",
+          "textId": "l130-07",
+          "word": "歯科",
+          "quote": "しか",
+          "index": 134,
+          "basis": "dictionary lemma",
+          "lemma": "しか",
+          "reading": "シカ",
+          "pos": "助詞,係助詞,*,*"
+        },
+        {
+          "key": "l130-07:v:791",
+          "id": "v:791",
+          "textId": "l130-07",
+          "word": "矢",
+          "quote": "や",
+          "index": 891,
+          "basis": "dictionary lemma",
+          "lemma": "や",
+          "reading": "ヤ",
+          "pos": "助詞,並立助詞,*,*"
+        },
+        {
+          "key": "legacy:5d0e9a371e0378b52e22:v:791",
+          "id": "v:791",
+          "textId": "legacy:5d0e9a371e0378b52e22",
+          "word": "矢",
+          "quote": "や",
+          "index": 64,
+          "basis": "dictionary lemma",
+          "lemma": "や",
+          "reading": "ヤ",
+          "pos": "助詞,並立助詞,*,*"
+        }
+      ]
+    }
+  },
+  "density": {
+    "medium": {
+      "vocabulary": {
+        "0": 44,
+        "1": 4,
+        "2": 7,
+        "3": 40,
+        "4": 20,
+        "5": 5
+      },
+      "grammar": {
+        "0": 47,
+        "1": 49,
+        "2": 23,
+        "3": 1
+      },
+      "total": {
+        "0": 34,
+        "1": 9,
+        "2": 6,
+        "3": 10,
+        "4": 32,
+        "5": 13,
+        "6": 15,
+        "7": 1
+      },
+      "breadth": {
+        "vocabulary": 169,
+        "grammar": 76
+      }
+    },
+    "long": {
+      "vocabulary": {
+        "0": 42,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 20,
+        "5": 10,
+        "6": 1,
+        "7": 1
+      },
+      "grammar": {
+        "0": 47,
+        "1": 21,
+        "2": 10,
+        "3": 2
+      },
+      "total": {
+        "0": 37,
+        "1": 2,
+        "2": 4,
+        "3": 3,
+        "4": 9,
+        "5": 12,
+        "6": 7,
+        "7": 3,
+        "8": 2,
+        "10": 1
+      },
+      "breadth": {
+        "vocabulary": 112,
+        "grammar": 38
+      }
+    }
+  },
+  "fixed": {
+    "0": 6,
+    "1": 110,
+    "2": 4
+  },
+  "adapted": {
+    "0": 3,
+    "1": 107,
+    "2": 10
+  },
+  "fallbackProvided": true,
+  "totals": {
+    "fixed": 118,
+    "adapted": 127,
+    "micro": 0,
+    "exercise": 0,
+    "example": 0,
+    "unaccounted": 1073
+  }
+}
