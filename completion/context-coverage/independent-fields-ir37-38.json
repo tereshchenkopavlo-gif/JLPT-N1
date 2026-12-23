@@ -1,0 +1,52 @@
+{
+  "sourceCommit": "1856174650c42ac8aca4f8d5e5b28ae867d8dfd6",
+  "adjudication": "adjudications/20261130/IR36-IR38.json",
+  "candidateSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "fields": {
+    "407": {
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37"
+      ]
+    },
+    "1026": {
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37"
+      ]
+    },
+    "1074": {
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37"
+      ]
+    },
+    "1088": {
+      "details.t": [
+        "IR-20261129-37"
+      ],
+      "details.usage": [
+        "IR-20261129-37"
+      ],
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37"
+      ],
+      "details.exampleTranslations[1]": [
+        "IR-20261129-37"
+      ]
+    },
+    "1889": {
+      "details.exampleTranslations[1]": [
+        "IR-20261129-37"
+      ]
+    },
+    "2119": {
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37",
+        "IR-20261130-38"
+      ]
+    },
+    "3670": {
+      "details.exampleTranslations[0]": [
+        "IR-20261129-37"
+      ]
+    }
+  }
+}

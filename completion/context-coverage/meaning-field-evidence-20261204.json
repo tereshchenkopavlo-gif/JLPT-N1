@@ -1,0 +1,154 @@
+{
+  "candidateSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "rows": {
+    "v_1178": {
+      "cardEvidence": "completion/v203-acceptance.tsv; JLPT_N1_v203_audit.md",
+      "version": "v203",
+      "snapshotSha256": "81b4e4fbda3be91325493c95c3c28324deac52f69cc230f16bd630db20929339",
+      "exactChangedFields": [
+        "exampleTranslations",
+        "examples"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_1985": {
+      "cardEvidence": "completion/v216-acceptance.tsv; JLPT_N1_v216_audit.md",
+      "version": "v216",
+      "snapshotSha256": "9166c9c55fac5478dda8768da705986ce9ba42d7f8fb43ae259848d17df156ec",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_2408": {
+      "cardEvidence": "completion/v160-acceptance.tsv#2408; changed fields rechecked; unchanged author evidence carried; not independent",
+      "version": "v160",
+      "snapshotSha256": "2806c4733c2e203a5a5ec5a2fd5d3535e5fc5559a77d65b4c7f6ade6be6b9f21",
+      "exactChangedFields": [
+        "t",
+        "usage"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_2717": {
+      "cardEvidence": "completion/v162-acceptance.tsv#2717. Author linguistic review of corrected fields and prior evidence.",
+      "version": "v162",
+      "snapshotSha256": "0e0ea03abafcf2ddbf29fcec723cc73a9833e953b0198521ed5f4f06a4ce3155",
+      "exactChangedFields": [
+        "m"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_2942": {
+      "cardEvidence": "completion/v164-acceptance.tsv#2942. Author linguistic review of corrected fields and prior evidence.",
+      "version": "v164",
+      "snapshotSha256": "c8623709a796bf531a5d227b511de5ee3bfa2b43636a06cc1842efb0ac318252",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3076": {
+      "cardEvidence": "completion/v164-acceptance.tsv#3076. Author linguistic review of corrected fields and prior evidence.",
+      "version": "v164",
+      "snapshotSha256": "c8623709a796bf531a5d227b511de5ee3bfa2b43636a06cc1842efb0ac318252",
+      "exactChangedFields": [
+        "exampleTranslations",
+        "usage"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3164": {
+      "cardEvidence": "JLPT_N1_v218_audit.md; completion/v218-acceptance.tsv; completion/v218-c10-review.tsv; author review, not independent; provenance/physical excluded",
+      "version": "v218",
+      "snapshotSha256": "adc7376d13a74d6d2f9ed00a5d35a9695f4728066aa66659b1ab01218433e425",
+      "exactChangedFields": [
+        "m",
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3191": {
+      "cardEvidence": "completion/v168-acceptance.tsv#3191. Author linguistic review of corrected fields and prior evidence.",
+      "version": "v168",
+      "snapshotSha256": "61c4bae8e7d210698aed48b08675ca90c876d0d992a61042ab8341846e4a49fe",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3434": {
+      "cardEvidence": "JLPT_N1_v222_audit.md; completion/v222-acceptance.tsv; completion/v222-c10-review.tsv; author review only; no v153 pilot rows for IDs above 320",
+      "version": "v222",
+      "snapshotSha256": "a05e32438c6eb1866d33395ec3eac62922df70dbf9af9befb7fa4362efebb6da",
+      "exactChangedFields": [
+        "m",
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3747": {
+      "cardEvidence": "completion/v172-acceptance.tsv#3747; author recheck and browser regression",
+      "version": "v172",
+      "snapshotSha256": "f2c21e50ba650151b038a0642026fdeaacc8ed3581f6fd3b48cc03f915cf188a",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3766": {
+      "cardEvidence": "JLPT_N1_v228_audit.md; completion/v228-acceptance.tsv; completion/v228-c10-review.tsv; author review of exact v227 fields; post-change regression",
+      "version": "v228",
+      "snapshotSha256": "189e4f570d61556cbc9073cf67cc106958e44706b9feeecd1c51abbc096ff5e8",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    },
+    "v_3810": {
+      "cardEvidence": "completion/v175-acceptance.tsv#3810; author review and Chromium regression; v175 SHA-256=c3083a18181429e29fb1d63dcc4e9d39c5d68ccde49253b4f572820b27e1fb86",
+      "version": "v175",
+      "snapshotSha256": "c3083a18181429e29fb1d63dcc4e9d39c5d68ccde49253b4f572820b27e1fb86",
+      "exactChangedFields": [
+        "t"
+      ],
+      "wholeCardDataMatch": true,
+      "sameMeaningBlock": true,
+      "sameTargetRows": true,
+      "exerciseCredit": "pending combined context and choice check"
+    }
+  }
+}

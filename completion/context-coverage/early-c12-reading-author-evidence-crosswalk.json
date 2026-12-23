@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "scope": "five early C12 author records missing from base reuse inventory, with already accepted scoped revisions",
+  "sourcesQueueCommit": "02327e0a824933f857ffa0c036a089310028b98d",
+  "publishedHtmlSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "c16HtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "registerSha256": "2c4ff9885bee2838ba4d23a4b00a056f51bdc31609df87b247971eb3af1c8b9a",
+  "sourceCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+  "counts": {
+    "texts": 5,
+    "exactAuthorQuestions": 10,
+    "scopedIndependentRevisions": 3,
+    "newCredits": 0
+  },
+  "texts": {
+    "m-c12-20261119-01": {
+      "sourcePath": "completion/c12-work/reading-candidates.json",
+      "sourceCommit": "ec540a90da28f2ae20076deec516dad7daba3677",
+      "sourceSha256": "fa382bc1fe7cb94e01a27e5f7c50c136aca1db6bbf7701176ee02de66969b9a2",
+      "authorRecord": "completion/c12-work/acceptance-20261119.md",
+      "exactAuthorFields": {
+        "contextNotes": "fe3eac0623adee1dbeaaec93a0eda74ea0cf93d543f144425bde899bd39b7313",
+        "id": "08c5bbbf03a2289793befc2612984e3837816ced2e33b76d6bb184c22c730c73",
+        "ja": "192d19df4a6490fb929e8b8c7618fa7d33b523a6cf565d69d6c221d64b475024",
+        "title": "54c56abf4d00e69d986d95a641e59627b5cf57c09191be79b8ea9dba91daee53",
+        "uk": "9b83599d439d363dc78c38d9add4b0989dd42f7731a374c3b28ff47196673060"
+      },
+      "exactAuthorQuestions": {
+        "0": "361519d00efe5cced8d10c88498a8b843a624d74289c042a2ea4bc99ae962012",
+        "1": "9c572868c80bc807a46aa33ff8966060dbdfc08b4cb454fd8849b04effdd9b50"
+      },
+      "changedSinceAuthorSource": {},
+      "alreadyInIndependentSimulationInput": false
+    },
+    "m-c12-20261119-02": {
+      "sourcePath": "completion/c12-work/reading-candidates.json",
+      "sourceCommit": "ec540a90da28f2ae20076deec516dad7daba3677",
+      "sourceSha256": "fa382bc1fe7cb94e01a27e5f7c50c136aca1db6bbf7701176ee02de66969b9a2",
+      "authorRecord": "completion/c12-work/acceptance-20261119.md",
+      "exactAuthorFields": {
+        "contextNotes": "9a0ffc42d810b6c0a9d6ea63498a0da2966b59cb39e752c26717acbdcec700f8",
+        "id": "80c15ed82e6f2e8476a4410d4727537f0e62406097c795e04309d4f792bb1e0a",
+        "ja": "10664a7cc20c4e3e67d18cb24ae48157a7cbea7dfbe385ee46fee10f9c77b6f5",
+        "title": "0263cff39ec0776dd029deeba6b39b3185a5d955d96ccfda09dd3e3fef7ef4c2",
+        "uk": "1b25cbc3a7d2c5f7e5899cafeac483a43496251fcb05da8bc03a16c1ea65b83d"
+      },
+      "exactAuthorQuestions": {
+        "0": "d395129ffacacd460aa0c9358be0f59f0983baa3d53d5491879deeaafb4a62ab",
+        "1": "55389d24aef6b36d83e7fa4e19a491ac49645d670e7a8a224414edd112e493f0"
+      },
+      "changedSinceAuthorSource": {},
+      "alreadyInIndependentSimulationInput": false
+    },
+    "l-c12-20261121-13": {
+      "sourcePath": "completion/c12-batch8/drafts.json",
+      "sourceCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+      "sourceSha256": "64d92564f8839f2023be25235db6306bcba1da23e20b42eee05d6e29f8a61001",
+      "authorRecord": "completion/c12-batch8/acceptance.md",
+      "exactAuthorFields": {
+        "contextNotes": "510c04615b0dcb7958df932325e5e5c30e231f3cd487a8447bc964e9c3690765",
+        "id": "ec1252ec59bc118d8191031c540976afa2b1eb1bad434acdf710e7581ddd815e",
+        "ja": "d05294d98b44aef7749bd69dc5a93d8e8c854dd73281bbaa1a179cf8b874e8e3",
+        "title": "00837a0e85819a66bd233d6422a0219b266868c29a667e4ca5976870497d3d10",
+        "uk": "ddd2c4bf9ca65fa215abfbed418f77b197996735dbdeafe72a4a96f2c3ddca45"
+      },
+      "exactAuthorQuestions": {
+        "0": "dad0d09354457534821931a10b68619f669e2d444e4071b7b090fdde100a567c",
+        "2": "f381fd28ae1a533ab93d984e64788dfc491fbe6d0321d7393f95e8bcd636b8f8"
+      },
+      "changedSinceAuthorSource": {
+        "questions[1]": [
+          "choices",
+          "explain"
+        ]
+      },
+      "alreadyInIndependentSimulationInput": true,
+      "scopedIndependentReplacement": {
+        "package": "IR-20261122-14",
+        "scope": "questions[1]",
+        "sha256": "cd7f09414f90c996e44f0018b1e99bf52fc228058ece017be0b04387d50f1a5e"
+      }
+    },
+    "l-c12-20261122-21": {
+      "sourcePath": "completion/c12-batch13/drafts.json",
+      "sourceCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+      "sourceSha256": "aef312303f479513ff659c10c8b00b670bb6b65bce79397c398ae2d3f33e6039",
+      "authorRecord": "completion/c12-batch13/acceptance.md",
+      "exactAuthorFields": {
+        "contextNotes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "id": "a88dd7171b388e16cb406a1e5bed510ec9b3e7bce21ebbeb14cd7f5a2e196212",
+        "ja": "96a4f0d9a06a592c16f1fd9c128d76e851365123f6f91cdde1ba053e4d452289",
+        "title": "1df99d0626a2ce153b701b410206912f0228ab14b64290e9dbd540e290684a50"
+      },
+      "exactAuthorQuestions": {
+        "0": "914d7445b1154584e535d5e83298bfa10797af68eaaaecbdbfab25daa94026a2",
+        "1": "3657c1d53efd0eb1195e3127a700ba0396eb426e74b3bd64cf74be8626fae4fe",
+        "2": "b68955588ac1a6f739f788489a7bc147e08b93fde15e00c2250deacdc670ff3b"
+      },
+      "changedSinceAuthorSource": {
+        "uk": []
+      },
+      "alreadyInIndependentSimulationInput": true,
+      "scopedIndependentReplacement": {
+        "package": "IR-20261122-18",
+        "scope": "uk",
+        "sha256": "db48960a1448b50f880277ad3078b59ee0a7d5c5807c76f463f86772d41f8139"
+      }
+    },
+    "m-c12-20261123-23": {
+      "sourcePath": "completion/c12-batch14/drafts.json",
+      "sourceCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+      "sourceSha256": "c6bb4ddfa1aa82803f071a30a42bf7f266de3733dd26521c36b5316f069a5ae0",
+      "authorRecord": "completion/c12-batch14/acceptance.md",
+      "exactAuthorFields": {
+        "contextNotes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "id": "5a273fc7c0a051b33235a3ae1fb67e4f9d517547449bad0547e15aeec74572c4",
+        "ja": "361ff1c57622cdb4d44731d4e9307e26e6baac4484d45f6aa93c04e823656016",
+        "title": "0caf479ab8dade5032c48e778ade736e52a591134a9f8f62e772541ab72798ca",
+        "uk": "e2dca196c95da8b736152e8f5954eaae2be5cb0bd0ebcda0743e46b3468ef2a2"
+      },
+      "exactAuthorQuestions": {
+        "1": "fe205bea42467840ca1c1da31f365839d7c4a7e501e3c44b9379235b7f21aedf"
+      },
+      "changedSinceAuthorSource": {
+        "questions[0]": [
+          "explain"
+        ]
+      },
+      "alreadyInIndependentSimulationInput": true,
+      "scopedIndependentReplacement": {
+        "package": "IR-20261125-26",
+        "scope": "questions[0].explain",
+        "sha256": "43f3440584cf2c4b19511cbbf239c015b6342754bc85d24200541e1ab9f0e01f"
+      }
+    }
+  }
+}

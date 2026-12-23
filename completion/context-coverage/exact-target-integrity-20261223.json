@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "scope": "exact target lookup integrity in current vocabulary and grammar card examples",
+  "sourceMainCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+  "sourceC16Commit": "767376a48652471426bbb5757cce7c3dfcdb49d8",
+  "sourceC16ArtifactId": 15351173927,
+  "protocol": "exact lookup by kind + headword + Japanese sentence, with expected ID and example index for explicit rows",
+  "previewEvidence": "id436-highlight-preview-20261223.json",
+  "results": {
+    "JLPT_N1_ukrainian_reading_v229_C12ab_Study.html": {
+      "htmlSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+      "explicitTargets": 267,
+      "explicitMatches": 266,
+      "unmatchedExplicitTargets": [
+        {
+          "kind": "v",
+          "id": 436,
+          "exampleIndex": 1,
+          "word": "許す",
+          "storedSentenceSha256": "c70a5ee8b788a94d67c2ba8e70672da4b74380925b17a70b28feeda15ccb8d0d",
+          "currentSentenceSha256": "1efd34319fccdd12db2e1b3b74a10107f65fa063cad0ff1e402cd4d758a24c74",
+          "hasQuiz": false
+        }
+      ],
+      "kanaTargets": 415,
+      "ambiguousTargets": 0,
+      "cardExamples": 8089
+    },
+    "integrated.html": {
+      "htmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+      "explicitTargets": 267,
+      "explicitMatches": 266,
+      "unmatchedExplicitTargets": [
+        {
+          "kind": "v",
+          "id": 436,
+          "exampleIndex": 1,
+          "word": "許す",
+          "storedSentenceSha256": "c70a5ee8b788a94d67c2ba8e70672da4b74380925b17a70b28feeda15ccb8d0d",
+          "currentSentenceSha256": "1efd34319fccdd12db2e1b3b74a10107f65fa063cad0ff1e402cd4d758a24c74",
+          "hasQuiz": false
+        }
+      ],
+      "kanaTargets": 415,
+      "ambiguousTargets": 0,
+      "cardExamples": 8089
+    }
+  },
+  "newCredits": 0
+}

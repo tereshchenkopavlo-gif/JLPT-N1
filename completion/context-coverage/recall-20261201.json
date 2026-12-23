@@ -1,0 +1,156 @@
+{
+  "sourceSha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "count": 21,
+  "surfaceFound": 17,
+  "morphologyFound": 21,
+  "misses": [],
+  "rows": [
+    {
+      "text": "m-c12-20261122-17",
+      "card": "v:2282",
+      "quote": "見通しを立てて",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:eb966b9f3dceb5b1121b",
+      "card": "v:164",
+      "quote": "実践に移す",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "l-c12-20261121-02",
+      "card": "v:133",
+      "quote": "採用できない理由",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "m131-07",
+      "card": "v:2531",
+      "quote": "視線が交わらない",
+      "surface": false,
+      "morphology": "dictionary lemma"
+    },
+    {
+      "text": "l-c12-20261125-33",
+      "card": "v:2864",
+      "quote": "実際の動きを振り返れば",
+      "surface": false,
+      "morphology": "dictionary lemma"
+    },
+    {
+      "text": "l-c12-20261122-18",
+      "card": "g:3",
+      "quote": "少し寂しいとはいえ",
+      "surface": true,
+      "morphology": "grammar fragment"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:2315",
+      "quote": "オンラインで手続きができる",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:3276",
+      "quote": "かえって負担が増す",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:329",
+      "quote": "負担が増す",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:1663",
+      "quote": "対面で相談できる",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:246",
+      "quote": "移動時間を短縮する",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:2137",
+      "quote": "入り込む余地がなくなってしまう",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:2972",
+      "quote": "思いがけない結びつき",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:1282",
+      "quote": "常に最善とは限らない",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:428",
+      "quote": "操作に慣れていない",
+      "surface": false,
+      "morphology": "dictionary lemma"
+    },
+    {
+      "text": "legacy:40ca060b4e73f828a623",
+      "card": "v:435",
+      "quote": "用意することが求められている",
+      "surface": false,
+      "morphology": "dictionary lemma"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:1458",
+      "quote": "作業を代わりに処理する",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:1058",
+      "quote": "節約した時間を休息や学び",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:170",
+      "quote": "生活の質を高める手段になる",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:385",
+      "quote": "生活に余裕が生まれたとは言いにくい",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    },
+    {
+      "text": "legacy:02bcf3b221e5f560b9e6",
+      "card": "v:311",
+      "quote": "効率化そのものを否定する必要はない",
+      "surface": true,
+      "morphology": "token-aligned surface"
+    }
+  ]
+}
