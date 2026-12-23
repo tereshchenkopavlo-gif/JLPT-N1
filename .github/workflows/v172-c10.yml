@@ -1,9 +1,0 @@
-name: JLPT N1 v172 C10 manual diagnostic
-on:
-  workflow_dispatch:
-jobs:
-  note:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Active verifier
-        run: echo "The active v172 C10 verification and guarded publisher are in v171-grammar-order-ci.yml (verify-v172)."

@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_triage_only_no_coverage_credit",
+  "mainCommit": "cc3266ebfe48423fe90caaa0420c4d9e6432b87a",
+  "contextCommit": "f258803848577a4487c200422d3d2cecd9ca3985",
+  "c16ArtifactId": 15351173927,
+  "sourceHtmlSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "eligibleCards": 4027,
+  "corpusSizes": {
+    "combined-full": 200,
+    "combined-independent": 27
+  },
+  "sessionsPerProfile": 120,
+  "positionsPerSession": 10,
+  "baselineProof": "full-text-gap-attribution-20261223.json",
+  "inputSha256": {
+    "links.json": "2ec2a3ffc1a3b5cb1c92471b3b869f6d4b2624ed9ae7f64fe633e0a3f172e930",
+    "profile-fallback-20261223.json": "984cbc24f1fec242779f54b0861a456390dd5ad6f6e73e8f9f2cf9bba838071e",
+    "independent-reading-simulation-input.json": "e89d3a1adf7daa23f88fc7b925774e5851215915121a0dc621f63de0375a6705",
+    "simulate-profiles.py": "68eabc7e53563fc58fe987d74d709750838958ba30477048c8415b4441e002eb",
+    "combined-fallback-simulation-20261223.json": "5709b4dd26a1dfe7c5dc42e10f9c2e10a19afcf13e73b7eddea6ccadcddb06c9"
+  },
+  "results": {
+    "combined-full": [
+      {
+        "profile": "early",
+        "mastery": 0.15,
+        "history": 0,
+        "counts": {
+          "no_candidate_observed": 814,
+          "candidate_in_available_text": 102
+        },
+        "uniqueUnlinkedCards": 776,
+        "uniqueCardsWithObservedCandidates": 85,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 4
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:1222",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m-c12-20261121-06": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1518",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m129-09": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:154",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2224",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m-c12-20261124-29": "token-aligned surface",
+              "m129-09": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2687",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m-c12-20261124-26": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3050",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-08": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "m132-08": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3243",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "legacy:5166364cf8eee52d0921": "token-aligned surface",
+              "legacy:63e2e7d28bc27273515d": "token-aligned surface",
+              "legacy:9cb47a2a0b7b5a551b22": "token-aligned surface",
+              "legacy:f7bc7abd00ca02e84e96": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3251",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-01": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:335",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-01": "token-aligned surface",
+              "l130-04": "token-aligned surface",
+              "l132-05": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "m-c12-20261121-11": "token-aligned surface",
+              "m135-11": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3462",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261126-36": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          }
+        ]
+      },
+      {
+        "profile": "intermediate",
+        "mastery": 0.5,
+        "history": 40,
+        "counts": {
+          "no_candidate_observed": 835,
+          "candidate_in_available_text": 82,
+          "candidate_only_in_unavailable_text": 16
+        },
+        "uniqueUnlinkedCards": 799,
+        "uniqueCardsWithObservedCandidates": 86,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:739",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "l130-03": "token-aligned surface",
+              "l131-06": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:81",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "m-c12-20261119-02": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3243",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "legacy:5166364cf8eee52d0921": "token-aligned surface",
+              "legacy:63e2e7d28bc27273515d": "token-aligned surface",
+              "legacy:9cb47a2a0b7b5a551b22": "token-aligned surface",
+              "legacy:f7bc7abd00ca02e84e96": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3462",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261126-36": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1205",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "legacy:c5c9d792132ff49b0725": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1272",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m130-13": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1307",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l129-01": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1323",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m-c12-20261119-01": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1464",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l129-03": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1481",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          }
+        ]
+      },
+      {
+        "profile": "advanced",
+        "mastery": 0.85,
+        "history": 120,
+        "counts": {
+          "no_candidate_observed": 832,
+          "candidate_only_in_unavailable_text": 44,
+          "candidate_in_available_text": 63
+        },
+        "uniqueUnlinkedCards": 811,
+        "uniqueCardsWithObservedCandidates": 94,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:2502",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l132-03": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:326",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "legacy:857efbe14a814563457a": "token-aligned surface",
+              "legacy:eb966b9f3dceb5b1121b": "token-aligned surface",
+              "legacy:f7bc7abd00ca02e84e96": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:81",
+            "frequency": {
+              "candidate_in_available_text": 2,
+              "candidate_only_in_unavailable_text": 1
+            },
+            "candidateTexts": {
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "m-c12-20261119-02": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "g:16",
+            "frequency": {
+              "candidate_only_in_unavailable_text": 1,
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m130-09": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "g:64",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "grammar fragment",
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261121-08": "grammar fragment",
+              "l-c12-20261121-13": "grammar fragment",
+              "l-c12-20261121-14": "grammar fragment",
+              "l-c12-20261122-18": "grammar fragment",
+              "l-c12-20261122-20": "grammar fragment",
+              "l-c12-20261122-21": "grammar fragment",
+              "l-c12-20261125-32": "grammar fragment",
+              "l-c12-20261125-33": "grammar fragment",
+              "l-c12-20261126-38": "grammar fragment",
+              "l129-01": "grammar fragment",
+              "l129-04": "grammar fragment",
+              "l129-06": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-01": "grammar fragment",
+              "l130-02": "grammar fragment",
+              "l130-05": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-01": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l131-04": "grammar fragment",
+              "l132-02": "grammar fragment",
+              "l132-03": "grammar fragment",
+              "l132-06": "grammar fragment",
+              "l132-07": "grammar fragment",
+              "l132-08": "grammar fragment",
+              "l135-02": "grammar fragment",
+              "l135-04": "grammar fragment",
+              "legacy:eb966b9f3dceb5b1121b": "grammar fragment",
+              "m-c12-20261119-01": "grammar fragment",
+              "m-c12-20261119-02": "grammar fragment",
+              "m-c12-20261120-03": "grammar fragment",
+              "m-c12-20261121-06": "grammar fragment",
+              "m-c12-20261122-17": "grammar fragment",
+              "m-c12-20261123-24": "grammar fragment",
+              "m-c12-20261124-28": "grammar fragment",
+              "m129-04": "grammar fragment",
+              "m129-05": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-08": "grammar fragment",
+              "m129-10": "grammar fragment",
+              "m129-11": "grammar fragment",
+              "m129-12": "grammar fragment",
+              "m129-14": "grammar fragment",
+              "m129-19": "grammar fragment",
+              "m129-20": "grammar fragment",
+              "m130-01": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-04": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-07": "grammar fragment",
+              "m130-08": "grammar fragment",
+              "m130-14": "grammar fragment",
+              "m131-01": "grammar fragment",
+              "m131-04": "grammar fragment",
+              "m131-05": "grammar fragment",
+              "m131-07": "grammar fragment",
+              "m131-09": "grammar fragment",
+              "m132-07": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m132-11": "grammar fragment",
+              "m132-12": "grammar fragment",
+              "m135-09": "grammar fragment",
+              "m135-10": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:1250",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l131-05": "token-aligned surface",
+              "m129-18": "token-aligned surface",
+              "m130-02": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1272",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m130-13": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1307",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l129-01": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1348",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "legacy:15a356a0b9e1dee85823": "token-aligned surface",
+              "legacy:eb966b9f3dceb5b1121b": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1481",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          }
+        ]
+      }
+    ],
+    "combined-independent": [
+      {
+        "profile": "early",
+        "mastery": 0.15,
+        "history": 0,
+        "counts": {
+          "no_candidate_observed": 851,
+          "candidate_only_in_unavailable_text": 72,
+          "candidate_in_available_text": 35
+        },
+        "uniqueUnlinkedCards": 809,
+        "uniqueCardsWithObservedCandidates": 88,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 4
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:154",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:189",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261122-18": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-02": "token-aligned surface",
+              "m-c12-20261122-16": "token-aligned surface",
+              "m129-17": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2224",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m-c12-20261124-29": "token-aligned surface",
+              "m129-09": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2687",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "m-c12-20261124-26": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:335",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l129-01": "token-aligned surface",
+              "l130-04": "token-aligned surface",
+              "l132-05": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "m-c12-20261121-11": "token-aligned surface",
+              "m135-11": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3462",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261126-36": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "g:64",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "grammar fragment",
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261121-08": "grammar fragment",
+              "l-c12-20261121-13": "grammar fragment",
+              "l-c12-20261121-14": "grammar fragment",
+              "l-c12-20261122-18": "grammar fragment",
+              "l-c12-20261122-20": "grammar fragment",
+              "l-c12-20261122-21": "grammar fragment",
+              "l-c12-20261125-32": "grammar fragment",
+              "l-c12-20261125-33": "grammar fragment",
+              "l-c12-20261126-38": "grammar fragment",
+              "l129-01": "grammar fragment",
+              "l129-04": "grammar fragment",
+              "l129-06": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-01": "grammar fragment",
+              "l130-02": "grammar fragment",
+              "l130-05": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-01": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l131-04": "grammar fragment",
+              "l132-02": "grammar fragment",
+              "l132-03": "grammar fragment",
+              "l132-06": "grammar fragment",
+              "l132-07": "grammar fragment",
+              "l132-08": "grammar fragment",
+              "l135-02": "grammar fragment",
+              "l135-04": "grammar fragment",
+              "legacy:eb966b9f3dceb5b1121b": "grammar fragment",
+              "m-c12-20261119-01": "grammar fragment",
+              "m-c12-20261119-02": "grammar fragment",
+              "m-c12-20261120-03": "grammar fragment",
+              "m-c12-20261121-06": "grammar fragment",
+              "m-c12-20261122-17": "grammar fragment",
+              "m-c12-20261123-24": "grammar fragment",
+              "m-c12-20261124-28": "grammar fragment",
+              "m129-04": "grammar fragment",
+              "m129-05": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-08": "grammar fragment",
+              "m129-10": "grammar fragment",
+              "m129-11": "grammar fragment",
+              "m129-12": "grammar fragment",
+              "m129-14": "grammar fragment",
+              "m129-19": "grammar fragment",
+              "m129-20": "grammar fragment",
+              "m130-01": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-04": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-07": "grammar fragment",
+              "m130-08": "grammar fragment",
+              "m130-14": "grammar fragment",
+              "m131-01": "grammar fragment",
+              "m131-04": "grammar fragment",
+              "m131-05": "grammar fragment",
+              "m131-07": "grammar fragment",
+              "m131-09": "grammar fragment",
+              "m132-07": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m132-11": "grammar fragment",
+              "m132-12": "grammar fragment",
+              "m135-09": "grammar fragment",
+              "m135-10": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:10",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m-c12-20261123-23": "token-aligned surface",
+              "m129-18": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1146",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l131-05": "token-aligned surface",
+              "m-c12-20261122-15": "token-aligned surface",
+              "m131-11": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1340",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261126-37": "token-aligned surface",
+              "l129-03": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "legacy:0a078f7fac2864bef4b1": "token-aligned surface",
+              "legacy:1f0f5f1b3cb8ca9383fd": "token-aligned surface",
+              "legacy:265930468c7206e370e0": "token-aligned surface",
+              "legacy:3495e4dc8fb67b7b4d8b": "token-aligned surface",
+              "legacy:eb966b9f3dceb5b1121b": "token-aligned surface",
+              "m-c12-20261119-01": "token-aligned surface",
+              "m129-03": "token-aligned surface"
+            }
+          }
+        ]
+      },
+      {
+        "profile": "intermediate",
+        "mastery": 0.5,
+        "history": 40,
+        "counts": {
+          "no_candidate_observed": 873,
+          "candidate_only_in_unavailable_text": 82,
+          "candidate_in_available_text": 19
+        },
+        "uniqueUnlinkedCards": 831,
+        "uniqueCardsWithObservedCandidates": 88,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:189",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261122-18": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-02": "token-aligned surface",
+              "m-c12-20261122-16": "token-aligned surface",
+              "m129-17": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3462",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261126-36": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:1481",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:154",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2224",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m-c12-20261124-29": "token-aligned surface",
+              "m129-09": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:3692",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261122-21": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-06": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:386",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l129-10": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "m-c12-20261119-02": "token-aligned surface",
+              "m-c12-20261121-09": "token-aligned surface",
+              "m-c12-20261121-12": "token-aligned surface",
+              "m-c12-20261122-15": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m130-01": "token-aligned surface",
+              "m130-09": "token-aligned surface",
+              "m130-14": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:564",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261124-31": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-09": "token-aligned surface",
+              "l130-04": "token-aligned surface",
+              "legacy:02bcf3b221e5f560b9e6": "token-aligned surface",
+              "legacy:07062b015dde442587f9": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:0ace76ac312abd591a17": "token-aligned surface",
+              "legacy:0cdb3e9d7b2a5a0a7d5a": "token-aligned surface",
+              "legacy:15a356a0b9e1dee85823": "token-aligned surface",
+              "legacy:265930468c7206e370e0": "token-aligned surface",
+              "legacy:295c643a32f124522400": "token-aligned surface",
+              "legacy:2e3cd8c80c3b308ef371": "token-aligned surface",
+              "legacy:48798edada275537bc5a": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:5166364cf8eee52d0921": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:5d0e9a371e0378b52e22": "token-aligned surface",
+              "legacy:63e2e7d28bc27273515d": "token-aligned surface",
+              "legacy:82fb8eb27bac8c059251": "token-aligned surface",
+              "legacy:9cb47a2a0b7b5a551b22": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:de25cb60f4f3ec22a40b": "token-aligned surface",
+              "legacy:e3d62d065e75bee9e407": "token-aligned surface",
+              "legacy:eb966b9f3dceb5b1121b": "token-aligned surface",
+              "legacy:f3aff07de2c435218e25": "token-aligned surface",
+              "m-c12-20261121-11": "token-aligned surface",
+              "m-c12-20261124-27": "token-aligned surface",
+              "m129-09": "token-aligned surface",
+              "m129-20": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:727",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface",
+              "m130-14": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:754",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261122-21": "token-aligned surface",
+              "l135-05": "token-aligned surface"
+            }
+          }
+        ]
+      },
+      {
+        "profile": "advanced",
+        "mastery": 0.85,
+        "history": 120,
+        "counts": {
+          "no_candidate_observed": 866,
+          "candidate_only_in_unavailable_text": 94,
+          "candidate_in_available_text": 15
+        },
+        "uniqueUnlinkedCards": 838,
+        "uniqueCardsWithObservedCandidates": 95,
+        "shortlistForManualReview": [
+          {
+            "cardId": "g:63",
+            "frequency": {
+              "candidate_in_available_text": 3
+            },
+            "candidateTexts": {
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261124-30": "grammar fragment",
+              "l129-02": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l132-05": "grammar fragment",
+              "l135-03": "grammar fragment",
+              "legacy:07062b015dde442587f9": "grammar fragment",
+              "legacy:265930468c7206e370e0": "grammar fragment",
+              "legacy:295c643a32f124522400": "grammar fragment",
+              "legacy:45ebf0c7cf674ef469f1": "grammar fragment",
+              "legacy:48798edada275537bc5a": "grammar fragment",
+              "legacy:59db656f2d6c8449c645": "grammar fragment",
+              "legacy:82fb8eb27bac8c059251": "grammar fragment",
+              "legacy:9711ec04aeb89c8f192b": "grammar fragment",
+              "legacy:9cb47a2a0b7b5a551b22": "grammar fragment",
+              "legacy:a5e2142929b047b61260": "grammar fragment",
+              "legacy:e8919dc19d29ddfc78a6": "grammar fragment",
+              "legacy:eae13a57b3d69000280c": "grammar fragment",
+              "legacy:f0a0b78427ce403f388d": "grammar fragment",
+              "m-c12-20261121-11": "grammar fragment",
+              "m-c12-20261123-22": "grammar fragment",
+              "m-c12-20261123-23": "grammar fragment",
+              "m-c12-20261124-27": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-13": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-15": "grammar fragment",
+              "m131-06": "grammar fragment",
+              "m132-01": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m135-03": "grammar fragment",
+              "m135-06": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:552",
+            "frequency": {
+              "candidate_in_available_text": 2
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261121-07": "token-aligned surface",
+              "l-c12-20261122-19": "token-aligned surface",
+              "l-c12-20261122-21": "token-aligned surface",
+              "l-c12-20261124-30": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l-c12-20261126-38": "token-aligned surface",
+              "l129-01": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-05": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-07": "token-aligned surface",
+              "l130-03": "token-aligned surface",
+              "l131-03": "token-aligned surface",
+              "l131-04": "token-aligned surface",
+              "l131-06": "token-aligned surface",
+              "l132-03": "token-aligned surface",
+              "l132-04": "token-aligned surface",
+              "l132-06": "token-aligned surface",
+              "l132-07": "token-aligned surface",
+              "l132-08": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "l135-06": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:45ebf0c7cf674ef469f1": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:59db656f2d6c8449c645": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:b9281667cd9972b463f1": "token-aligned surface",
+              "legacy:f0a0b78427ce403f388d": "token-aligned surface",
+              "m-c12-20261121-06": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m-c12-20261123-25": "token-aligned surface",
+              "m129-05": "token-aligned surface",
+              "m129-14": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m130-04": "token-aligned surface",
+              "m130-05": "token-aligned surface",
+              "m130-06": "token-aligned surface",
+              "m130-13": "token-aligned surface",
+              "m131-02": "token-aligned surface",
+              "m131-04": "token-aligned surface",
+              "m131-09": "token-aligned surface",
+              "m132-01": "token-aligned surface",
+              "m132-02": "token-aligned surface",
+              "m132-11": "token-aligned surface",
+              "m132-12": "token-aligned surface",
+              "m132-13": "token-aligned surface",
+              "m132-15": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface",
+              "m135-12": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "g:64",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "grammar fragment",
+              "l-c12-20261121-02": "grammar fragment",
+              "l-c12-20261121-08": "grammar fragment",
+              "l-c12-20261121-13": "grammar fragment",
+              "l-c12-20261121-14": "grammar fragment",
+              "l-c12-20261122-18": "grammar fragment",
+              "l-c12-20261122-20": "grammar fragment",
+              "l-c12-20261122-21": "grammar fragment",
+              "l-c12-20261125-32": "grammar fragment",
+              "l-c12-20261125-33": "grammar fragment",
+              "l-c12-20261126-38": "grammar fragment",
+              "l129-01": "grammar fragment",
+              "l129-04": "grammar fragment",
+              "l129-06": "grammar fragment",
+              "l129-09": "grammar fragment",
+              "l130-01": "grammar fragment",
+              "l130-02": "grammar fragment",
+              "l130-05": "grammar fragment",
+              "l130-06": "grammar fragment",
+              "l131-01": "grammar fragment",
+              "l131-03": "grammar fragment",
+              "l131-04": "grammar fragment",
+              "l132-02": "grammar fragment",
+              "l132-03": "grammar fragment",
+              "l132-06": "grammar fragment",
+              "l132-07": "grammar fragment",
+              "l132-08": "grammar fragment",
+              "l135-02": "grammar fragment",
+              "l135-04": "grammar fragment",
+              "legacy:eb966b9f3dceb5b1121b": "grammar fragment",
+              "m-c12-20261119-01": "grammar fragment",
+              "m-c12-20261119-02": "grammar fragment",
+              "m-c12-20261120-03": "grammar fragment",
+              "m-c12-20261121-06": "grammar fragment",
+              "m-c12-20261122-17": "grammar fragment",
+              "m-c12-20261123-24": "grammar fragment",
+              "m-c12-20261124-28": "grammar fragment",
+              "m129-04": "grammar fragment",
+              "m129-05": "grammar fragment",
+              "m129-06": "grammar fragment",
+              "m129-08": "grammar fragment",
+              "m129-10": "grammar fragment",
+              "m129-11": "grammar fragment",
+              "m129-12": "grammar fragment",
+              "m129-14": "grammar fragment",
+              "m129-19": "grammar fragment",
+              "m129-20": "grammar fragment",
+              "m130-01": "grammar fragment",
+              "m130-03": "grammar fragment",
+              "m130-04": "grammar fragment",
+              "m130-05": "grammar fragment",
+              "m130-07": "grammar fragment",
+              "m130-08": "grammar fragment",
+              "m130-14": "grammar fragment",
+              "m131-01": "grammar fragment",
+              "m131-04": "grammar fragment",
+              "m131-05": "grammar fragment",
+              "m131-07": "grammar fragment",
+              "m131-09": "grammar fragment",
+              "m132-07": "grammar fragment",
+              "m132-09": "grammar fragment",
+              "m132-10": "grammar fragment",
+              "m132-11": "grammar fragment",
+              "m132-12": "grammar fragment",
+              "m135-09": "grammar fragment",
+              "m135-10": "grammar fragment"
+            }
+          },
+          {
+            "cardId": "v:1481",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:189",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261120-01": "token-aligned surface",
+              "l-c12-20261122-18": "token-aligned surface",
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261126-36": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-02": "token-aligned surface",
+              "m-c12-20261122-16": "token-aligned surface",
+              "m129-17": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:2224",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "m-c12-20261124-29": "token-aligned surface",
+              "m129-09": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:318",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261124-31": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:33",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-32": "token-aligned surface",
+              "l129-02": "token-aligned surface",
+              "legacy:283d7f42e20c41086177": "token-aligned surface",
+              "m-c12-20261120-04": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:386",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l129-10": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "m-c12-20261119-02": "token-aligned surface",
+              "m-c12-20261121-09": "token-aligned surface",
+              "m-c12-20261121-12": "token-aligned surface",
+              "m-c12-20261122-15": "token-aligned surface",
+              "m-c12-20261123-23": "token-aligned surface",
+              "m130-01": "token-aligned surface",
+              "m130-09": "token-aligned surface",
+              "m130-14": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:564",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261124-31": "token-aligned surface",
+              "l129-04": "token-aligned surface",
+              "l129-06": "token-aligned surface",
+              "l129-09": "token-aligned surface",
+              "l130-04": "token-aligned surface",
+              "legacy:02bcf3b221e5f560b9e6": "token-aligned surface",
+              "legacy:07062b015dde442587f9": "token-aligned surface",
+              "legacy:0921f6c992f25681f357": "token-aligned surface",
+              "legacy:09b950a77c59ce6e2125": "token-aligned surface",
+              "legacy:0ace76ac312abd591a17": "token-aligned surface",
+              "legacy:0cdb3e9d7b2a5a0a7d5a": "token-aligned surface",
+              "legacy:15a356a0b9e1dee85823": "token-aligned surface",
+              "legacy:265930468c7206e370e0": "token-aligned surface",
+              "legacy:295c643a32f124522400": "token-aligned surface",
+              "legacy:2e3cd8c80c3b308ef371": "token-aligned surface",
+              "legacy:48798edada275537bc5a": "token-aligned surface",
+              "legacy:4aa4d86317feb1c63d69": "token-aligned surface",
+              "legacy:5166364cf8eee52d0921": "token-aligned surface",
+              "legacy:559e03d610b3d7e83c1a": "token-aligned surface",
+              "legacy:5d0e9a371e0378b52e22": "token-aligned surface",
+              "legacy:63e2e7d28bc27273515d": "token-aligned surface",
+              "legacy:82fb8eb27bac8c059251": "token-aligned surface",
+              "legacy:9cb47a2a0b7b5a551b22": "token-aligned surface",
+              "legacy:a5e2142929b047b61260": "token-aligned surface",
+              "legacy:de25cb60f4f3ec22a40b": "token-aligned surface",
+              "legacy:e3d62d065e75bee9e407": "token-aligned surface",
+              "legacy:eb966b9f3dceb5b1121b": "token-aligned surface",
+              "legacy:f3aff07de2c435218e25": "token-aligned surface",
+              "m-c12-20261121-11": "token-aligned surface",
+              "m-c12-20261124-27": "token-aligned surface",
+              "m129-09": "token-aligned surface",
+              "m129-20": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:730",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261125-34": "token-aligned surface",
+              "l-c12-20261125-35": "token-aligned surface",
+              "l135-01": "token-aligned surface",
+              "l135-03": "token-aligned surface",
+              "l135-05": "token-aligned surface",
+              "legacy:0ace76ac312abd591a17": "token-aligned surface",
+              "legacy:0cdb3e9d7b2a5a0a7d5a": "token-aligned surface",
+              "legacy:2e3cd8c80c3b308ef371": "token-aligned surface",
+              "legacy:3495e4dc8fb67b7b4d8b": "token-aligned surface",
+              "legacy:3d4174c32341d74106cd": "token-aligned surface",
+              "legacy:48798edada275537bc5a": "token-aligned surface",
+              "legacy:857efbe14a814563457a": "token-aligned surface",
+              "m129-20": "token-aligned surface",
+              "m131-12": "token-aligned surface",
+              "m135-02": "token-aligned surface",
+              "m135-06": "token-aligned surface"
+            }
+          },
+          {
+            "cardId": "v:754",
+            "frequency": {
+              "candidate_in_available_text": 1
+            },
+            "candidateTexts": {
+              "l-c12-20261122-21": "token-aligned surface",
+              "l135-05": "token-aligned surface"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "newCredits": 0
+}

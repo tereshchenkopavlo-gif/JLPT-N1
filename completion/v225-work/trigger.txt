@@ -1,1 +1,0 @@
-Run deterministic v225 C10 audit, registry update, syntax checks, and Chromium acceptance.
