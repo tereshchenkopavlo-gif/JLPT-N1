@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "technical_reconciliation",
+  "mainCommit": "3c1da3ce700b5a6afa2e9442fe749d04dc15fa1b",
+  "contextCommit": "58c494b74019ec91a6fa6a55cca3a60d7cace774",
+  "c16Commit": "d7025bc0f78d7d166b9a8f32e53849771818d2c1",
+  "registerSha256": "2c4ff9885bee2838ba4d23a4b00a056f51bdc31609df87b247971eb3af1c8b9a",
+  "indexSha256": "101912f0c1a76d4983c2a9fa1564bf36ba4ff2be06d091daaf76b72b005be392",
+  "studySha256": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+  "candidateSha256": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+  "sourceCount": 11,
+  "counts": {
+    "reviewed": 3412,
+    "fixed_rechecked": 485,
+    "pending": 1,
+    "blocked": 16
+  },
+  "duplicates": 0,
+  "candidateFields": {
+    "407": [
+      "details.exampleTranslations[0]"
+    ],
+    "1026": [
+      "details.exampleTranslations[0]"
+    ],
+    "1074": [
+      "details.exampleTranslations[0]"
+    ],
+    "1088": [
+      "details.exampleTranslations[0]",
+      "details.exampleTranslations[1]",
+      "details.t",
+      "details.usage"
+    ],
+    "1889": [
+      "details.exampleTranslations[1]"
+    ],
+    "2119": [
+      "details.exampleTranslations[0]"
+    ],
+    "3670": [
+      "details.exampleTranslations[0]"
+    ]
+  },
+  "newCredits": 0
+}
