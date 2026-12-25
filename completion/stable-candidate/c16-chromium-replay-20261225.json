@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-25",
+  "scope": "technical_linux_chromium",
+  "physicalAcceptance": "pending",
+  "archiveId": 15351173927,
+  "runtime": {
+    "os": "Linux",
+    "node": "v24.24.0",
+    "playwright": "1.56.1",
+    "chromium": "141.0.7390.37"
+  },
+  "hashes": {
+    "candidate.zip": "d9d54fabe2245185ff61e2fc259c7b6cc2ee161c05eb36f248043aaf8a1071e7",
+    "integrated.html": "a6b234771c97c53e19a25ccabb73ef0239ac5d8b008bce089bfbf68639ff14af",
+    "study.html": "1218cdd41645dfaa7d8e87f719ff3593f70744812bc1ce753183def7465415c3",
+    "mobile.cjs": "b7f5dd487cc98f231a85d9c09964b407530d5b0e5d71dc8433fcc2dc476ebf35",
+    "offline.cjs": "55ca9a41cf909bc4870d52f8d423a4a9333f7aa53faf1557e0035503fdf36845",
+    "regression.cjs": "f38a799f0c1af687c0ac657146b152df2817877b58c58f382c2bf7e2d4278280",
+    "full-pools.cjs": "7ac5f582eac2b1579ba28c2e2991f00b9d11bb52ef93cd25dc99cd2735194ff3",
+    "backup.cjs": "fd3d60a4dde09f42029a3546917da0f90ae820e5d59045ee8a2fd91876bc8cbb"
+  },
+  "tests": {
+    "mobile": {
+      "exit": 0,
+      "result": [
+        "360 passed",
+        "390 passed",
+        "412 passed"
+      ]
+    },
+    "offline": {
+      "exit": 0,
+      "result": {
+        "pass": true,
+        "localFile": true,
+        "offline": true,
+        "viewport": 412,
+        "total": 3,
+        "answered": 3,
+        "targets": [
+          "g:9",
+          "v:3005"
+        ],
+        "networkRequests": [
+          "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap",
+          "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap"
+        ],
+        "pageErrors": []
+      }
+    },
+    "regression": {
+      "exit": 0,
+      "result": {
+        "registered": 3914,
+        "grammar": 130,
+        "eligible": 3897,
+        "excluded": 17,
+        "leakingTargets": 0,
+        "short": 0,
+        "due": "1",
+        "mastered": "0",
+        "target": "3,897",
+        "accessible": true,
+        "widths": [
+          360,
+          412,
+          1280
+        ],
+        "excludedPoolProbe": true,
+        "savedProgressUnchanged": true,
+        "browserErrors": []
+      }
+    },
+    "full-pools": {
+      "exit": 0,
+      "result": {
+        "passed": true,
+        "checkedVocabulary": 3897,
+        "deferred": 17,
+        "compared": [
+          "ordered meaning candidates",
+          "ordered cloze candidates",
+          "ordered reading candidates"
+        ],
+        "reference": "published engine with only deferred IDs removed from exercise inventory",
+        "pageErrors": []
+      }
+    },
+    "backup": {
+      "exit": 0,
+      "result": {
+        "pass": true,
+        "backupVersion": 2,
+        "identicalAfterImportAndReload": true,
+        "invalidBackupPreservedProgress": true,
+        "originalTarget": 3914,
+        "displayedTarget": 3897,
+        "deferredProgressRetained": [
+          1510,
+          3363
+        ],
+        "comparisonKeys": [
+          "v_1510",
+          "g_1"
+        ],
+        "errors": []
+      }
+    }
+  }
+}
